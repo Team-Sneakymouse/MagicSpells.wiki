@@ -1,4 +1,4 @@
-[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/HomingMissileSpell.java)
+[Source Code](https://github.com/MomoPewpew/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/HomingMissileSpell.java)
 
 ```yml
 spell-class: ".targeted.HomingMissileSpell"

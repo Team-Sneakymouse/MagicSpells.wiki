@@ -1,4 +1,4 @@
-[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/ConversationSpell.java)
+[Source Code](https://github.com/MomoPewpew/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/ConversationSpell.java)
 
 ```yml
 spell-class: ".targeted.ConversationSpell"
@@ -28,7 +28,7 @@ Opens a chat prompt that can be used to store the target's response in a variabl
 
 | Option | Description |
 |--------|-------------|
-| `prompt-type` | Accepts the values regex, fixed-set, or enum. More info [here](https://github.com/TheComputerGeek2/MagicSpells/blob/3.6/MagicSpells%20Config%20Objects.md#conversationfactory). |
+| `prompt-type` | Accepts the values regex, fixed-set, or enum. More info [here](https://github.com/MomoPewpew/MagicSpells/blob/3.6/MagicSpells%20Config%20Objects.md#conversationfactory). |
 | `prompt-text` | Accepts a string. The message that will be sent to the player upon the spell being cast. |
 | `variable-name` | The variable to save the response to. |
 

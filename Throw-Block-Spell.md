@@ -1,4 +1,4 @@
-[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/instant/ThrowBlockSpell.java)
+[Source Code](https://github.com/MomoPewpew/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/instant/ThrowBlockSpell.java)
 
 ```yml
 spell-class: ".instant.ThrowBlockSpell"
