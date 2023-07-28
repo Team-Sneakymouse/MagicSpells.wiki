@@ -1,4 +1,4 @@
-[Source Code](https://github.com/MomoPewpew/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/instant/PurgeSpell.java)
+[Source Code](https://github.com/MomoPewpew/MagicSpells/blob/DvZ/core/src/main/java/com/nisovin/magicspells/spells/instant/PurgeSpell.java)
 
 ```yml
 spell-class: ".instant.PurgeSpell"

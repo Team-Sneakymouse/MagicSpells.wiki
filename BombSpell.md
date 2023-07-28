@@ -1,4 +1,4 @@
-[Source Code](https://github.com/MomoPewpew/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/BombSpell.java)
+[Source Code](https://github.com/MomoPewpew/MagicSpells/blob/DvZ/core/src/main/java/com/nisovin/magicspells/spells/targeted/BombSpell.java)
 
 ```yml
 spell-class: ".targeted.BombSpell"

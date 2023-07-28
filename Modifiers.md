@@ -188,6 +188,6 @@ When `[operator]` is mentioned in the **ConditionVar**, the following operators 
 | `variable` | If the condition passes, the variable modification specified in **Value** will be done. | [[VarMod\|Variable-Modification#variable-modifier-action]] |
 | `string` | If the condition passes, the string variable specified in **Value** will be set to the value also specified there. This action is a shorthand for: `variable stringVar;=newValue` | Format: `stringVar newValue`. |
 
-[Source Code](https://github.com/MomoPewpew/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/castmodifiers/ModifierType.java)
+[Source Code](https://github.com/MomoPewpew/MagicSpells/blob/DvZ/core/src/main/java/com/nisovin/magicspells/castmodifiers/ModifierType.java)
 
 #### [**Back To Top**](#configuration)

@@ -1,4 +1,4 @@
-[Source Code](https://github.com/MomoPewpew/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/PassiveSpell.java)
+[Source Code](https://github.com/MomoPewpew/MagicSpells/blob/DvZ/core/src/main/java/com/nisovin/magicspells/spells/PassiveSpell.java)
 
 ```yml
 spell-class: ".PassiveSpell"
@@ -78,7 +78,7 @@ triggers:
 | `leftclickblocktype` | Fires whenever a player left-clicks a block. | Comma-separated list of block [materials](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html). | `true` | `false` | `true` |
 | `leftclickitem` | Fires whenever a player left-clicks. | `item1\|item2\|...` where `item` follows the [[Cast Items]] format. | `true` | `false` | `false` |
 | `magicspellsloaded` | Fires whenever the plugin finishes loading. | | `false` | `false` | `false` |
-| `manachange` | Fires whenever a player's mana changes. | Comma-separated list of [mana change reasons](https://github.com/MomoPewpew/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/mana/ManaChangeReason.java) | `true` | `false` | `false` |
+| `manachange` | Fires whenever a player's mana changes. | Comma-separated list of [mana change reasons](https://github.com/MomoPewpew/MagicSpells/blob/DvZ/core/src/main/java/com/nisovin/magicspells/mana/ManaChangeReason.java) | `true` | `false` | `false` |
 | `missarrow` | Fires whenever an entity misses an arrow shot. | `item1\|item2\|...` where `item` follows the [[Cast Items]] format. | `false` | `true` | `false` |
 | `mount` | Fires whenever the caster mounts an entity. | | `true` | `false` | `false` |
 | `offhandswap` | Fires whenever a player swaps their items between their main hand and offhand. | | `true` | `false` | `false` |

@@ -27,7 +27,7 @@ The map keys `1` and `2` are the names of the effects. The name of the effect do
 # Configuration
 For a spell effect to load successfully, it needs to have at least a defined [`position`](#effect-positions-and-their-options) and [`effect`](#effect-types) with valid values.
 
-[Source Code](https://github.com/MomoPewpew/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spelleffects/SpellEffect.java)
+[Source Code](https://github.com/MomoPewpew/MagicSpells/blob/DvZ/core/src/main/java/com/nisovin/magicspells/spelleffects/SpellEffect.java)
 
 ## General Configuration:
 
