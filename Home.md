@@ -3,7 +3,7 @@
 
 > This wiki is a clone of the official magicspells wiki, that will be edited to include the features that were added specifically for Dwarves vs Zombies 2023 and Lords of Minecraft 2
 
-> MagicSpells only works with [PaperMC](https://papermc.io/) or its forks. Join our [Discord server](https://discord.magicspells.dev/) for help!
+> [Please follow this link to find the official wiki](https://github.com/TheComputerGeek2/MagicSpells/wiki)
 
 ## Where to start:
 - MagicSpells is configured in [[YAML\|YAML-Guide]].
