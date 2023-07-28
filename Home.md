@@ -1,4 +1,7 @@
-# Welcome to the MagicSpells wiki! 
+# !!!THIS IS NOT THE OFFICIAL MAGICSPELLS WIKI!!!
+# Welcome to wiki of the DvZ fork of MagicSpells
+
+> This wiki is a clone of the official magicspells wiki, that will be edited to include the features that were added specifically for Dwarves vs Zombies 2023 and Lords of Minecraft 2
 
 > MagicSpells only works with [PaperMC](https://papermc.io/) or its forks. Join our [Discord server](https://discord.magicspells.dev/) for help!
 
