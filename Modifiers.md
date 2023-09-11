@@ -2,7 +2,7 @@
 
 Modifiers allow an action to take place when a condition is met upon a spell being cast. For example, spells can require a condition to pass to be cast successfully.
 
-[Source Code](https://github.com/MomoPewpew/MagicSpells/tree/main/core/src/main/java/com/nisovin/magicspells/castmodifiers)
+[Source Code](https://github.com/MomoPewpew/MagicSpells/tree/DvZ/core/src/main/java/com/nisovin/magicspells/castmodifiers)
 
 
 
