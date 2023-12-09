@@ -1,14 +1,21 @@
 **Description:** Play an animation on the player's screen using a resource pack font and a rapidly updating Title effect.
 
-[Source Code](https://github.com/MomoPewpew/MagicSpells/blob/DvZ/core/src/main/java/com/nisovin/magicspells/spelleffects/effecttypes/FontAnimation.java)
+[Source Code](https://github.com/MomoPewpew/MagicSpells/blob/DvZ/core/src/main/java/com/nisovin/magicspells/spelleffects/effecttypes/FontAnimationEffect.java)
 
 ### Configuration:
 | Option | Description | Variable Type | Default Value |
 |---|---|---|---|
-| `type` | A material to drop. | String | "" |
-| `amount` | Defines the number of items to drop. | Integer | 15 |
-| `duration` | Defines the lifetime of the dropped items. | Integer | 10 |
-| `force` | Defines the spread of the dropped items. | Double | 1 |
+| `name` | The namespaced name of the font. This supports variable replacement. | String | "" |
+| `title-part` | Whether the animation should play out on the Title, Subtitle or Actionbar. This determines zoom level and y-offset of the animation. | String | "subtitle" |
+| `prefix` | A text prefix that can be used for color codes. | String | null |
+| `interval` | How fast the animation plays. Animation fps = 20 / interval. | Integer | 1 |
+| `duration` | How long the animation should last in ticks. Total played frames = duration / interval. | Integer | 20 |
+| `start-frame` | The starting frame of the animation. | Integer | 0 |
+| `floor-frame` | The frame number where the animation should start over if it loops. | Integer | 0 |
+| `ceiling-frame` | The frame number where the animation should loop back to the floor-frame. | Integer | 999 |
+| `reverse` | Whether the animation should play in reverse. This also flips the functions of the floor frame and ceiling frame. | Boolean | false |
+| `fade-in` | A fade-in time in ticks. The first frame will be held in place until the fade-in is over. | Integer | 0 |
+| `fade-out` | A fade-out time in ticks. The last frame will be held in place until the fade-out is over. | Integer | 0 |
 
 ### Example:
 ```yaml
