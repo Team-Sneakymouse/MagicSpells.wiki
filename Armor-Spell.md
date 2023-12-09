@@ -19,6 +19,7 @@ Buff spell **Uses** increment whenever the entity receives damage while wearing 
 |---|---|---|
 | `permanent` | Whether the armor is permanent, or temporary. If permanent, it will be removable, and if temporary, it will not be able to be taken off for the duration. | false |
 | `replace` | Whether the conjured armor should replace any armor the caster currently has on. If this is not enabled, and there is ANY armor currently equipped, the spell will not be able to be cast. | false |
+| `revert` | Whether the previous item should be returned to the caster after the buff expires. | false |
 | `helmet` | The helmet to conjure to the player. Supports [[Magic Items]] and [[Cast-Items]] format. | "" |
 | `chestplate` | The chestplate to conjure to the player. | "" |
 | `leggings` | The leggings to conjure to the player. | "" |
