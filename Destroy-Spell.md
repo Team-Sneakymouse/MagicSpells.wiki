@@ -19,6 +19,7 @@ Targeted spell. This spell causes major destruction at the target location by th
 | `throw-chance` | The chance that the block is thrown. If a block does not pass this chance, it will get removed instead. Use this to reduce the latency on bigger DestroySpells. | `100` |
 | `velocity-type` | Options: `up`, `random`, `randomup`, `down`, `toward`, `away`, `none` | `none` |
 | `prevent-landing-blocks` | If this is true, blocks will disappear rather than land on the ground. | `false` |
+| `power-affects-radius` | Should spell power affect radius? | false |
 | `block-types-to-throw` | A list of [block materials](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) to throw. If this is not defined, it will throw all solid blocks except bedrock. | `null` |
 | `block-types-to-remove` | A list of [block materials](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) to remove completely. If this is not defined, it will remove all non-solid blocks. | `null` |
 
