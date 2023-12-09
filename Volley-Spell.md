@@ -19,6 +19,7 @@ A targeted spell that shoots a large number of arrows at a targeted block.
 | `knockback-strength` | Strength of the knockback. | 0 |
 | `damage` | Damage dealt by arrows. | 4 |
 | `y-offset` | Start height offset of the location. | 3 |
+| `add-pitch` | How much extra pitch should be added to the fired arrows. | 0 |
 | `gravity` | Whether to apply gravity to the arrows or not. | true |
 | `critical` | Should the arrow have a critical effect? | false |
 | `no-target` | Whether to require a target for the spell. | false |
