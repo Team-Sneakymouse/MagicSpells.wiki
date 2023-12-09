@@ -51,6 +51,10 @@
 
 ---
 # [Instant Spells:](Instant-Spell)
+## External:
+* [Warp Spell](WarpSpell)
+
+## Internal:
 * [Beam Spell](BeamSpell)
 * [Block Beam Spell](BlockBeamSpell)
 * [Cast At Mark Spell](CastAtMarkSpell)
@@ -88,7 +92,6 @@
 * [Variable Cast Spell](VariableCastSpell)
 * [[Velocity Spell]]
 * [[Wall Spell]]
-* [Warp Spell](WarpSpell)
 
 #### [**Back To Top**](#table-of-contents)
 
