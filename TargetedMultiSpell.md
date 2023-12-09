@@ -18,7 +18,7 @@ This is a special type of [Multi Spell](MultiSpell) that only works with targete
 | `cast-random-spell-instead` | Casts a random spell from the list instead of casting all the spells. | false |
 | `stop-on-fail` | If this is true, the spell will stop executing spells if one of them fails. | true |
 | `spells` | A list of [sub-spells](Spell-chaining#sub-spells) to cast, in order. You can also use the special “DELAY #” fake spell to add a delay between spell casts (see below). | empty |
-| `pass-targeting` | Whether or not the target validity gets passed on to the cast spells. | true |
+| `pass-targeting`| If `true`, the spell's can-target list will be passed down to targeted entity spells in spells when casting. | Boolean | `true` |
 
 ## Delays:
 
