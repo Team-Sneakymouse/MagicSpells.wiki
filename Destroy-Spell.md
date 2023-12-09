@@ -16,6 +16,7 @@ Targeted spell. This spell causes major destruction at the target location by th
 | `horiz-radius` | Horizontal radius | `3` |
 | `falling-block-damage` | The amount of damage caused when a falling block lands on a player. | `0` |
 | `velocity` | Velocity | `0` |
+| `throw-chance` | The chance that the block is thrown. If a block does not pass this chance, it will get removed instead. Use this to reduce the latency on bigger DestroySpells. | `100` |
 | `velocity-type` | Options: `up`, `random`, `randomup`, `down`, `toward`, `away`, `none` | `none` |
 | `prevent-landing-blocks` | If this is true, blocks will disappear rather than land on the ground. | `false` |
 | `block-types-to-throw` | A list of [block materials](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) to throw. If this is not defined, it will throw all solid blocks except bedrock. | `null` |
