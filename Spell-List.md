@@ -157,6 +157,7 @@
 * [Regrow Spell](RegrowSpell)
 * [Remove Marks Spell](RemoveMarksSpell)
 * [Replace Spell](ReplaceSpell)
+* [Replace BlockData Spell](ReplaceBlockDataSpell)
 * [Resource Pack Spell](ResourcePackSpell)
 * [Rewind Spell](RewindSpell)
 * [Riptide Spell](RiptideSpell)
