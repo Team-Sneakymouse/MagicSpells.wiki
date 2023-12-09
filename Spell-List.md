@@ -84,6 +84,7 @@
 * [[Throw Block Spell]]
 * [Time Spell](TimeSpell)
 * [Unconjure Spell](UnconjureSpell)
+* [Undo Paste Spell](UndoPasteSpell)
 * [Variable Cast Spell](VariableCastSpell)
 * [[Velocity Spell]]
 * [[Wall Spell]]
