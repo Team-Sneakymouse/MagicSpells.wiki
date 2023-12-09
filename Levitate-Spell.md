@@ -21,6 +21,7 @@ A targeted spell that levitates the targeted player, following your mouse moveme
 | `cancel-on-item-switch` | Whether to cancel the levitation if you switch items. | true |
 | `cancel-on-take-damage` | Whether to cancel the levitation if you take damage. | true |
 | `cancel-on-spell-cast` | Whether to cancel the levitation if you cast another spell (see below). | false |
+| `toggle` | Whether to cancel the levitation if you cast this spell a second time. | true |
 || This spell supports [[Spell Filter]] options. ||
 
 # Example:
