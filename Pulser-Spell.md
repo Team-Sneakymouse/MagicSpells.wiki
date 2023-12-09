@@ -19,6 +19,7 @@ A targeted spell creates a block at the targeted location, which then casts spel
 | `cap-per-player` | How many pulsers each player can have at once. | 10 |
 | `max-distance` | The maximum amount of blocks the player can be from their pulser block before it vanishes. | 30 |
 | `unbreakable` | Should the pulser block be unbreakable? | false |
+| `cancel-on-death` | Should the pulser end when the caster dies? | true |
 | `only-count-on-success` | If true, only successfully casted spells (requiring targets, as an example) will count towards `total-pulses`. Useful in making trap-style spells. | false |
 | `spell-on-break` | [Sub-spell](Spell-chaining#sub-spells) the pulser should cast if it is broken. | "" |
 | `spells` | The [sub-spells](Spell-chaining#sub-spells) the pulser should cast. Must be able to target a radius or the ground. | null |
