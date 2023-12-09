@@ -32,8 +32,8 @@ A targeted spell that shoots a homing missile made of particles.
 | `vertical-hit-radius` | How far vertically from the center of the missile to look for entities to hit. | 1.5 |
 | `projectile-inertia` | Missile's inertia. | 1.5 |
 | `projectile-velocity` | How fast the missile moves, roughly in blocks per second. | 5 |
-| `height-from-surface` | If `hug-surface` is true, this controls how high off the ground the projectile is. | Float | `0.6` |
-| `hug-surface` | Whether this projectile should hug the surface rather than follow an arc. If this is true, the `projectile-gravity` will be ignored. | Boolean | `false` |
+| `height-from-surface` | If `hug-surface` is true, this controls how high off the ground the projectile is. | `0.6` |
+| `hug-surface` | Whether this projectile should hug the surface rather than follow an arc. If this is true, the `projectile-gravity` will be ignored. | `false` |
 | `tick-interval` | How often to play the particle effect and check hitboxes (in ticks) | 2 |
 | `spell-interval` | Used with the `hit-air-during` option, casts the `spell-on-hit-air` each defined ticks | 20 |
 | `special-effect-interval` | How often to play the particle effects (in ticks) | 2 |
