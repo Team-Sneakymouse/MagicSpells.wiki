@@ -189,6 +189,7 @@
 * [Totem Spell](TotemSpell)
 * [Transmute Spell](TransmuteSpell)
 * [Tree Spell](TreeSpell)
+* [Update Clone Spell](UpdateCloneSpell)
 * [Vines Spell](VinesSpell)
 * [[Volley Spell]]
 * [[Zap Spell]]
