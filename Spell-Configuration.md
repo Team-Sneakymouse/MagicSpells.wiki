@@ -114,7 +114,7 @@ You can also make something called "mini spell config", but it's highly restrict
 | `interrupt-on-move` | If `cast-time` is defined above 0, this interrupts the cast-time for the spell when the player moves. The spell then fails to cast. | Boolean | true |
 | `interrupt-on-teleport` | Same as above, but this listens for any kind of teleport event to cancel the warm-up. | Boolean | true |
 | `interrupt-on-damage` | Same as above, but this listens for when the caster receives damage to cancel the warm-up. | Boolean | false |
-| `interrupt-on-cast` | Same as above, but this listens for whenever a spell is casted to cancel warm-up. | Boolean | true |
+| `interrupt-on-cast` | Same as above, but this listens for whenever a spell is casted to cancel warm-up. | Boolean | false |
 | `spell-on-interrupt` | Spell to cast if `cast-time` fails for the above mentioned reasons. | String | null |
 
 #### [**Back To Top**](#general-spell-options)
