@@ -88,6 +88,7 @@
 * [Variable Cast Spell](VariableCastSpell)
 * [[Velocity Spell]]
 * [[Wall Spell]]
+* [Warp Spell](WarpSpell)
 
 #### [**Back To Top**](#table-of-contents)
 
