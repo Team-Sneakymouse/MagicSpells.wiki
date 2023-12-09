@@ -81,6 +81,7 @@
 * [[Projectile Spell]]
 * [[Purge Spell]]
 * [[Recall Spell]]
+* [Remove Clones Spell](RemoveClonesSpell)
 * [[Repair Spell]]
 * [[Ritual Spell]]
 * [[Roar Spell]]
