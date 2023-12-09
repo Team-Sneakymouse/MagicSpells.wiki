@@ -218,6 +218,7 @@
 * [[Reflect Spell]]
 * [[Resist Spell]]
 * [[See Health Spell]]
+* [See Invisibility Spell](SeeInvisibilitySpell)
 * [[Spell Haste Spell]]
 * [[Stealth Spell]]
 * [Stone Vision Spell](Stonevision-Spell)
