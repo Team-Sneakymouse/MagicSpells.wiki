@@ -23,7 +23,7 @@ The 'Area of Effect' spell is used for converting or applying, all spells listed
 | `point-blank` | While set to true, when casted the start location of the AOE will be the caster's location. When it's set to false, the AOE center will be the block the caster was pointing at while casting the spell. | Boolean | `true` |
 | `fail-if-no-targets` | If set to false, if the AOE fails to find targets, it won't play any effects specified on it. | Boolean | `true` |
 | `spell-source-in-center` | If `point-blank` is set to false and this to true, it will attempt to make the source of all targeted spells the center of the AOE. For example, if the AOE casts a HomingMissileSpell, the missile will spawn in the center of the AOE. | Boolean | `false` |
-| `pass-targeting` | Whether or not the target validity gets passed on to the cast spells. | true |
+| `pass-targeting`| If `true`, the spell's can-target list will be passed down to targeted entity spells in spells when casting. | Boolean | `true` |
 
 # Examples:
 ```yaml
