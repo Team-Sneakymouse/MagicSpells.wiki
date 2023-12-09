@@ -117,4 +117,4 @@ The effect types that have a hyperlink include special options that are specific
 * [`effectlib`](Effectlib-Effect) - Plays the effect on `position` like normal.
 * `effectlibline` - Use this when you're using `position: line`.
 * `effectlibentity` - Use this effect when you want the effect to follow the entity while playing.
-* [`fontanimation`](FontAnimation-Effect)
+* [`fontanimation`](FontAnimation-Effect) - Use this effect to play a titlebar animation using a resource pack font.
