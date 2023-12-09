@@ -30,6 +30,7 @@ Spawns items in different ways.
 | `power-affects-quantity` | Whether the spell power affects the number of items dropped. | false |
 | `force-update-inventory` | Whether the spell should force an inventory update. | true |
 | `calculate-drops-individually` | If this is true, each drop will be handled individually, meaning its random chance will be calculated separately, and it will be possible for everything to drop.  If this is false, the drops will be handled together and it will assume that all of the changes add up to 100%, so only one of the items will drop. | true |
+| `save-conjurer-name` | Whether the name of the conjurer should be stored in the conjured item's NBT tags. If the conjured item does not stack, then this is always true. | false |
 | `items` | A list of item(s) that will be spawned. (See below for formatting information) | null |
 
 ## Item Formatting:
