@@ -81,7 +81,6 @@
 * [[Projectile Spell]]
 * [[Purge Spell]]
 * [[Recall Spell]]
-* [Remove Clones Spell](RemoveClonesSpell)
 * [[Repair Spell]]
 * [[Ritual Spell]]
 * [[Roar Spell]]
@@ -164,6 +163,7 @@
 * [Projectile Modify Spell](ProjectileModifySpell)
 * [[Pulser Spell]]
 * [Regrow Spell](RegrowSpell)
+* [Remove Clones Spell](RemoveClonesSpell)
 * [Remove Marks Spell](RemoveMarksSpell)
 * [Replace Spell](ReplaceSpell)
 * [Replace BlockData Spell](ReplaceBlockDataSpell)
