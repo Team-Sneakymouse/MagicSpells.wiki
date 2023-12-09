@@ -31,6 +31,8 @@ Targeted Spell. Spawns an entity at the targeted location.
 | `target-interval` | Interval between targeting. | -1 |
 | `target-range` | Target range. | 20 |
 | `retarget-range` | Retarget range. | 50 |
+| `target-priority-range` | If a valid target is found within this radius, attack the closest target instead of a random one. | 10 |
+| `target-priority-limit` | If a priority target was found, ignore them if they are already being targeted by at least this amount of mobs. | 5 |
 | `location` | Location where the mob should be spawned (`focus`, `target`, `caster`, `random`, `casteroffset:y`), random will spawn the mob randomly in a radius (radius determined by spell power) | target |
 | `nameplate-text` | Name above the mob | "" |
 | `no-ai` | Should the mob spawn with no ai? | false |
@@ -41,7 +43,13 @@ Targeted Spell. Spawns an entity at the targeted location.
 | `add-look-at-player-ai` | Should the mob look at players? | false |
 | `allow-spawn-in-midair` | Can the mob spawn in midair? | false |
 | `nameplate-formatting` | Allow nameplate formatting? | false |
+| `set-owner` | If the entity is tameable, the caster will be its owner. | false |
 | `attack-spell` | [Sub-spell](Spell-chaining#sub-spells) which is casted when the mob attacks. | "" |
+| `spell-on-spawn` | [Sub-spell](Spell-chaining#sub-spells) which is casted when the mob spawns. | "" |
+| `spell-on-death` | [Sub-spell](Spell-chaining#sub-spells) which is casted when the mob dies. | "" |
+| `interval-spell` | [Sub-spell](Spell-chaining#sub-spells) which is casted by the mob every once in a while. | "" |
+| `spell-interval` | Interval in ticks for the `interval-spell` to be cast. | 20 |
+| `synchronise-interval-spells` | If `true`, all entities spawned by this spell will cast their interval-spell at the exact same time. | false |
 | `attributes` | [Attribute list](Other-Data-Types#attributes) for the mob. | null |
 | `potion-effects` | Potion effect list for the mob | null |
 
