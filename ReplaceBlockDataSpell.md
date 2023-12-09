@@ -13,9 +13,9 @@ A targeted spell - replace specific block data using strings.
 | Option | Description | Default Value |
 |---|---|---|
 | `y-offset` | Modifies the start height location. | 0 |
-| `radius-up` | Radius of the spell up. | 1 |
-| `radius-down` | Radius of the spell down. | 1 |
-| `radius-horiz` | Horizontal radius of the spell. | 1 |
+| `radius-up` | Radius of the spell up. | 0 |
+| `radius-down` | Radius of the spell down. | 0 |
+| `radius-horiz` | Horizontal radius of the spell. | 0 |
 | `point-blank` | Should it target blocks at the caster's location? | false |
 | `power-affects-radius` | Should spell power affect radius? | false |
 | `replace` | List of BlockData strings to replace. | null |
