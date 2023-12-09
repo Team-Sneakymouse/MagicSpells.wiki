@@ -115,6 +115,7 @@
 * [Carpet Spell](Targeted-Carpet-Spell)
 * [[Chain Spell]]
 * [Cleanse Spell](CleanseSpell)
+* [Clone Spell](CloneSpell)
 * [[Close Inventory Spell]]
 * [Collision Spell](CollisionSpell)
 * [[Combust Spell]]
