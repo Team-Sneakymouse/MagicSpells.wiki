@@ -1,0 +1,37 @@
+[Source Code](https://github.com/MomoPewpew/MagicSpells/blob/DvZ/core/src/main/java/com/nisovin/magicspells/spells/targeted/ReplaceBlockDataSpell.java)
+
+```yml
+spell-class: ".targeted.ReplaceBlockDataSpell"
+```
+
+# Description:
+
+A targeted spell - replace specific block data using strings.
+
+# Configuration:
+
+| Option | Description | Default Value |
+|---|---|---|
+| `y-offset` | Modifies the start height location. | 0 |
+| `radius-up` | Radius of the spell up. | 1 |
+| `radius-down` | Radius of the spell down. | 1 |
+| `radius-horiz` | Horizontal radius of the spell. | 1 |
+| `point-blank` | Should it target blocks at the caster's location? | false |
+| `power-affects-radius` | Should spell power affect radius? | false |
+| `replace` | List of BlockData strings to replace. | null |
+| `replace-with` | The new string to replace the old one with. | null |
+
+# Example:
+
+```yml
+replaceBlockDataSpell:
+    spell-class: ".targeted.ReplaceBlockDataSpell"
+    radius-up: 1
+    radius-down: 1
+    replace:
+        - "open=false"
+        - "lit=false"
+    replace-with:
+        - "open=true"
+        - "lit=true"
+```
