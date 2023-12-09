@@ -133,6 +133,7 @@
 * [Entomb Spell](EntombSpell)
 * [Explode Spell](ExplodeSpell)
 * [Farm Spell](FarmSpell)
+* [Fill Spell](FillSpell)
 * [[Fireball Spell]]
 * [[Fly Spell]]
 * [Forcebomb Spell](Forcebomb-Spell)
