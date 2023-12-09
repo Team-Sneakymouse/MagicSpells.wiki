@@ -14,6 +14,7 @@
 * [[External Command Spell]]
 * [Location Spell](LocationSpell)
 * [[Menu Spell]]
+* [Magic Item Menu Spell](MagicItemMenuSpell)
 * [Multi Spell](MultiSpell)
 * [Offhand Cooldown Spell](OffhandCooldownSpell)
 * [[Passive Spell]]
