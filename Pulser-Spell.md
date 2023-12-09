@@ -23,6 +23,7 @@ A targeted spell creates a block at the targeted location, which then casts spel
 | `only-count-on-success` | If true, only successfully casted spells (requiring targets, as an example) will count towards `total-pulses`. Useful in making trap-style spells. | false |
 | `spell-on-break` | [Sub-spell](Spell-chaining#sub-spells) the pulser should cast if it is broken. | "" |
 | `spells` | The [sub-spells](Spell-chaining#sub-spells) the pulser should cast. Must be able to target a radius or the ground. | null |
+| `spells-on-right-click` | The [sub-spells](Spell-chaining#sub-spells) that will be cast when the pulser is right-clicked. This will use up a pulse. | null |
 | `str-at-cap` | String message for if the player has the maximum amount of pulsers out already. | "You have too many effects at once." |
 
 # Example:
