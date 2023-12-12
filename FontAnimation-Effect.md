@@ -6,7 +6,7 @@
 | Option | Description | Variable Type | Default Value |
 |---|---|---|---|
 | `name` | The namespaced name of the font. This supports variable replacement. | String | "" |
-| `title-part` | Whether the animation should play out on the Title, Subtitle or Actionbar. This determines zoom level and y-offset of the animation. | String | "subtitle" |
+| `title-part` | Whether the animation should play out on the title, subtitle or actionbar. These have zoom levels of 4x, 2x and 1x respectively. | String | "subtitle" |
 | `prefix` | A text prefix that can be used for color codes. | String | null |
 | `interval` | How fast the animation plays. Animation fps = 20 / interval. | Integer | 1 |
 | `duration` | How long the animation should last in ticks. Total played frames = duration / interval. | Integer | 20 |
