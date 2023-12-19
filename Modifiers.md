@@ -110,7 +110,7 @@ Some conditions don't require a condition variable. If they do it will be specif
 | `onteam` | Passes if the player is in the scoreboard team that matches **ConditionVar**. |
 | `openslots` | Check the player's empty inventory slots using the **ConditionVar** format:  [`[operator]`](#operator)`[number]` |
 | `outside` | Passes if the entity or location has no blocks above it. |
-| `overblock` | Passes if the entity or location has blocks specified in **ConditionVar** using the format: `block;height`. `block` refers to [block data](Other-Data-Types#block-data), and it can be multiple block types separated by a comma, no space after. |
+| `overblock` | Passes if the entity or location has blocks specified in **ConditionVar** using the format: `block;height`. `block` refers to [block data](Other-Data-Types#block-data), and it can be multiple block types separated by a comma, no space after. If the height is negative, it will check the blocks above you instead. |
 | `ownedbuffactive` | Passes if the entity has a buff spell active cast by the caster of this modifier. **ConditionVar** accepts an internal name of a buff spell. |
 | `ownedloopactive` | Checks if the target currently has a loop active that was cast by the caster in the spell specified in the **ConditionVar**. |
 | `oxygen` | Check's the entity's oxygen level using the **ConditionVar** format:  [`[operator]`](#operator)`[number]` |
