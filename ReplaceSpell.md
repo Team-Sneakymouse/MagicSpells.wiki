@@ -22,6 +22,7 @@ A targeted spell - replaces the targeted block.
 | `replace-random` | Should it replace blocks with random blocks from replace-with? | true |
 | `power-affects-radius` | Should spell power affect radius? | false |
 | `circle-shape` | Whether the horizontal radius of the AOE should be circular.  | Boolean | `false` |
+| `merge-block-data` | Should the new block take over some of the block data from the original block? This may prevent you from setting block data manually. | true |
 | `replace-blocks` | List of [blocks](Other-Data-Types#block-data) which can be replaced by other blocks. List `all` to allow all blocks. | null |
 | `replace-blacklist` | List of [blocks](Other-Data-Types#block-data) which are irreplaceable. | null |
 | `replace-with` | List of [blocks](Other-Data-Types#block-data) which should replace blocks from the `replace-blocks` list. | null |
