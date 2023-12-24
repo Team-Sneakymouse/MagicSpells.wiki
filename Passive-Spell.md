@@ -46,6 +46,7 @@ triggers:
 | Listener Name | Description | TriggerVar | Cancellable | Has Entity Target | Has Location Target |
 |---------------|-------------|------------|-------------|-------------------|---------------------|
 | `anvil` | Fires whenever a player puts an item in a slot of an anvil and attempts to repair it. | `(first) (second) (result)` where arguments can be `any` or an item with the [[Cast Items]] format. | `true` | `false` | `false` |
+| `blockdamage` | | `item1\|item2\|...` where `item` follows the [[Cast Items]] format. | `true` | `false` | `false` |
 | `blockbreak` | Fires whenever a player breaks a block. | Comma-separated list of block [materials](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html). | `true` | `false` | `true` |
 | `blockplace` | Fires whenever a player places a block. | Comma-separated list of block [materials](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html). | `true` | `false` | `true` |
 | `buff` | Ensures the buff spells specified in `spells` are always active. | | `false` | `false` | `false` |
