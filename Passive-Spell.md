@@ -58,7 +58,7 @@ triggers:
 | `entitytarget` | Fires when an entity targets another entity. | Pipe separated list of [target reasons](https://papermc.io/javadocs/paper/1.18/org/bukkit/event/entity/EntityTargetEvent.TargetReason.html). | `true` | `true` | `false` |
 | `enterbed` | Fires whenever a player enters a bed. | | `true` | `false` | `false` |
 | `equip/unequip` | Fires whenever a player equips or unequips their own armor. | `item1\|item2\|...` where `item` follows the [[Cast Items]] format. | `false` | `false` | `false` |
-| `fataldamage` | Fires whenever an entity is dealt fatal damage. | | `true` | `false` | `false` |
+| `fataldamage` | Fires whenever an entity is dealt fatal damage. | `item1\|item2\|...` (where `item` follows the [[Cast Items]] format). Among items you can put [damage causes](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html). | `true` | `false` | `false` |
 | `fish` | Fires whenever a player is fishing. | Comma separated list of [fishing states](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/player/PlayerFishEvent.State.html) or [entity types](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html). | `true` | `true` | `true` |
 | `foodlevelchange` | Fires whenever a player's food level changes. | `item1\|item2\|...` where `item` follows the [[Cast Items]] format. | `true` | `true` | `false` |
 | `gamemodechange` | Fires whenever a player's game mode changes. | Comma-separated list of [game modes](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/GameMode.html). | `true` | `false` | `false` |
