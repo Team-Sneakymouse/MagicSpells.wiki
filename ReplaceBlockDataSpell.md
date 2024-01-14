@@ -8,6 +8,8 @@ spell-class: ".targeted.ReplaceBlockDataSpell"
 
 A targeted spell - replace specific block data using strings.
 
+> When replacing "open=false" with "open=true" or vice versa, this spell will also force lidded blocks into the open position
+
 # Configuration:
 
 | Option | Description | Default Value |
