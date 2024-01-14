@@ -18,6 +18,7 @@ A targeted spell - replace specific block data using strings.
 | `radius-horiz` | Horizontal radius of the spell. | 0 |
 | `point-blank` | Should it target blocks at the caster's location? | false |
 | `power-affects-radius` | Should spell power affect radius? | false |
+| `check-plugins` | Let plugins recognise the modification of this block by the player. | true |
 | `replace` | List of BlockData strings to replace. | null |
 | `replace-with` | The new string to replace the old one with. | null |
 
