@@ -78,6 +78,7 @@ triggers:
 | `leftclickblockcoord` | Fires whenever a player left-clicks a block at a specified location. | Semicolon-separated list of locations to listen to, with the format  `worldname,x,y,z`. | `true` | `false` | `true` |
 | `leftclickblocktype` | Fires whenever a player left-clicks a block. | Comma-separated list of block [materials](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html). | `true` | `false` | `true` |
 | `leftclickitem` | Fires whenever a player left-clicks. | `item1\|item2\|...` where `item` follows the [[Cast Items]] format. | `true` | `false` | `false` |
+| `loadcharacter` | Requires **SneakyCharacterManager**. Fires whenever a player loads a character. | `true` to only trigger when a characters save file is first created or `false` to only trigger when the characters save file already existed. Leave empty to trigger in both cases. | `true` | `false` | `false` |
 | `magicspellsloaded` | Fires whenever the plugin finishes loading. | | `false` | `false` | `false` |
 | `manachange` | Fires whenever a player's mana changes. | Comma-separated list of [mana change reasons](https://github.com/MomoPewpew/MagicSpells/blob/DvZ/core/src/main/java/com/nisovin/magicspells/mana/ManaChangeReason.java) | `true` | `false` | `false` |
 | `missarrow` | Fires whenever an entity misses an arrow shot. | `item1\|item2\|...` where `item` follows the [[Cast Items]] format. | `false` | `true` | `false` |
