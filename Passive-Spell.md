@@ -50,6 +50,7 @@ triggers:
 | `blockdamage` | Fires whenever an entity blocks incoming damage with a shield | `item1\|item2\|...` where `item` follows the [[Cast Items]] format. | `true` | `true` | `false` |
 | `blockplace` | Fires whenever a player places a block. | Comma-separated list of block [materials](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html). | `true` | `false` | `true` |
 | `buff` | Ensures the buff spells specified in `spells` are always active. | | `false` | `false` | `false` |
+| `conjureitem` | Fires whenever an entity conjures an item with a **ConjureSpell**. | `item1\|item2\|...` where `item` follows the [[Cast Items]] format. | `false` | `false` | `false` |
 | `craft` | Fires whenever a player crafts an item. | `item1\|item2\|...` where `item` can be in the [[Cast Items]] format. | `true` | `false` | `false` |
 | `death` | Fires whenever an entity dies. | | `false` | `false` | `false` |
 | `dismount` | Fires whenever the caster dismounts from an entity. | | `true` | `false` | `false` |
