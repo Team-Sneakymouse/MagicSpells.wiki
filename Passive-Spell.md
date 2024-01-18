@@ -53,7 +53,7 @@ triggers:
 | `conjureitem` | Fires whenever an entity conjures an item with a **ConjureSpell**. | `item1\|item2\|...` where `item` follows the [[Cast Items]] format. | `false` | `false` | `false` |
 | `craft` | Fires whenever a player crafts an item. | `item1\|item2\|...` where `item` can be in the [[Cast Items]] format. | `true` | `false` | `false` |
 | `death` | Fires whenever an entity dies. | | `false` | `false` | `false` |
-| `destroyitem` | Fires whenever a dropped item entity takes fatal damage. The caster is the person who dropped the item. | `item1\|item2\|...` where `item` follows the [[Cast Items]] format. | `true` | `false` | `false` |
+| `destroyitem` | Fires whenever a dropped item entity takes fatal damage to fire, fire_tick or lava. The caster is the person who dropped the item. | `item1\|item2\|...` where `item` follows the [[Cast Items]] format. | `true` | `false` | `false` |
 | `dismount` | Fires whenever the caster dismounts from an entity. | | `true` | `false` | `false` |
 | `dropitem` | Fires whenever a player drops an item. | `item1\|item2\|...` where `item` follows the [[Cast Items]] format. | `true` | `false` | `false` |
 | `enchant` | | `item1\|item2\|...` where `item` follows the [[Cast Items]] format. | `true` | `false` | `false` |
