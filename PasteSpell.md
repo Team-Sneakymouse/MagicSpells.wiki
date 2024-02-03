@@ -22,6 +22,7 @@ Create a .schem file with WorldEdit and put it into MagicSpells/schematics folde
 | `build-interval` | How fast the animated paste should build the schematic. Use 0 for a regular paste. | 0 |
 | `build-interval-randomness` | A random number between 0 and this value will be added to the build-interval. | 7 |
 | `max-working-blocks` | How many blocks is an animated paste allowed to handle at the same time. Reduce this if large pastes are causing lag. | 1000 |
+| `blocks-per-cast` | If this is greater than 0, then an animated paste will stop after this many altered blocks. Pasted air is also counted towards this limit. This lets you effectively split a paste up into several casts. | 0 |
 | `dismantle-first` | If `true`, an animated paste will first paste all of the required air blocks before building out the schematic. If `false`, the blocks and the air will be pasted at the same time. | false |
 | `display-animation` | Whether an animated paste should use BlockDisplays to show moving blocks. | true |
 | `play-block-break-effect` | Whether an animated paste should show block break particles. | true |
