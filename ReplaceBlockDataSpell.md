@@ -18,6 +18,7 @@ A targeted spell - replace specific block data using strings.
 | `radius-up` | Radius of the spell up. | 0 |
 | `radius-down` | Radius of the spell down. | 0 |
 | `radius-horiz` | Horizontal radius of the spell. | 0 |
+| `circle-shape` | Whether the horizontal radius of the AOE should be circular.  | Boolean | `false` |
 | `point-blank` | Should it target blocks at the caster's location? | false |
 | `power-affects-radius` | Should spell power affect radius? | false |
 | `check-plugins` | Let plugins recognise the modification of this block by the player. | true |
