@@ -60,7 +60,7 @@ You can also make something called "mini spell config", but it's highly restrict
 | `spell-power-affects-range` | Defines if the range is affected by Spell Power. | Boolean | false |
 | `ignore-global-cooldown` | Ignores the cooldown set on `server-cooldown`. | Boolean | false |
 | `charges` | (charges - 1) is the amount of times that this spell can be cast when it is already on cooldown. | Integer | 0 |
-| `recharge-sound` | Plays the sound by defined on `charges` decrement at a constant volume and pitch value of 1. | String | null |
+| `~~recharge-sound~~` | ~~Plays the sound by defined on `charges` decrement at a constant volume and pitch value of 1.~~ | String | null |
 | `prerequisites` | A list of spells that the caster is required to already know in order to **learn** this spell. | String List | null |
 | `replaces` | Define a list of spells that this spell would replace upon when it gets learned by the caster. | String List | null |
 | `precludes` | A list of spells the player can no longer **learn** if they know this spell. | String List | null |
