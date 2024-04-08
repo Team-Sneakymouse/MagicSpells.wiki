@@ -33,6 +33,7 @@ You can also make something called "mini spell config", but it's highly restrict
 | `always-granted` | If enabled, all players will be taught this spell. For more about permissions check [[this page\|Permissions]] of our wiki. | Boolean | false |
 | `permission-name` | It defaults to the internal spell name, but it can be changed to any string. Multiple spells can have the same `permission-name`. For more about permissions visit [[this page\|Permissions]]. | String | Internal spell name |
 | `incantations` | A list of strings that would cast the spell when sent in chat by a player. | String list | null |
+| `incantations-regex` | A list of regex patterns that would cast the spell when sent in chat by a player. | String list | null |
 | `description` | A string that would be sent to chat when using the Help spell. | String | null |
 | `broadcast-range` | Distance that spell messages are broadcast from the casting player to other players nearby. This option overwrites the default range specified in your `general.yml` file. | Integer | Defined in `general.yml` |
 | `effects` | Configuration section for [[Spell Effects]]. | Map |  |
