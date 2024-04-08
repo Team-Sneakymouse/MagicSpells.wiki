@@ -29,6 +29,7 @@ Create a .schem file with WorldEdit and put it into MagicSpells/schematics folde
 | `instant-undo` | If `false`, an animated paste will also animate the undo when it expires. | false |
 | `build-start-offsets` | A list of vectors that determine where the animated paste first starts. These are x, y, z offsets compared to the schematic's origin point. If `null`, the paste will start as close to the schematic's origin point as possible. | null |
 | `dismantle-start-offsets` | A list of vectors that determine where the animated pasting of air starts. These are x, y, z offsets compared to the schematic's origin point. If `null`, the pasting of air will start as far away from the schematic's origin point as possible. | null |
+| `only-replace-air` | When `true` and `build-interval` > 0, the animated paste will only fill in air blocks, rather than replacing any block. | false |
 
 
 # Spell Example:
