@@ -1,4 +1,4 @@
-[Source Code](https://github.com/MomoPewpew/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spelleffects/effecttypes/ToastEffect.java)
+[Source Code](https://github.com/MomoPewpew/MagicSpells/blob/dvz/core/src/main/java/com/nisovin/magicspells/spelleffects/effecttypes/ToastEffect.java)
 
 ```yml
 effect: toast
