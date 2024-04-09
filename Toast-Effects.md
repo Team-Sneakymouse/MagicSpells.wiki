@@ -18,5 +18,5 @@ Some of these options support dynamic values through [numeric](Expression#functi
 |:-------|:------------|:----:|:-------:|:--------------------:|
 | `text` | Text of the toast. | [Rich Text](Expression#rich-text) |  | `true` |
 | `frame` |  | [Frame](https://jd.papermc.io/paper/1.20/io/papermc/paper/advancement/AdvancementDisplay.Frame.html#enum-constant-summary) | `"task"` | `true` |
-| `icon` |  | [[Magic Item String]] | `"air"` | `false` |
+| `icon` |  | [[Magic Item String]] | `"air"` | `true` |
 | `broadcast` | Determines whether the toast should be broadcast to all players. | Boolean | `false` | `true` |
