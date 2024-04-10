@@ -63,7 +63,7 @@ Some conditions don't require a condition variable. If they do it will be specif
 | `durability` | Valid slots: `helm`, `helmet`, `chestplate`, `leggings`, `boots`, `offhand`, `hand`, `mainhand`. **ConditionVar** format: `[slot]`[`[operator]`](#operator)`[number],[slot]`[`[operator]`](#operator)`[number]...` |
 | `elevation` | The entity's Y level. **ConditionVar** format: [`[operator]`](#operator)`[number]` |
 | `entitytype` | If the entity's type matches **ConditionVar** (or if it's a list then at least one element in the list). Valid element (types): `player`, `monster`, `animal`, or an entity type. |
-| `expression` | Compares two [expressions](#Expression) using the **ConditionVar** format:  [`[expression]`](#Expression)[`[operator]`](#operator)[`[expression]`](#Expression) |
+| `expression` | Compares two [expressions](Expression) using the **ConditionVar** format:  [`[expression]`](Expression)[`[operator]`](#operator)[`[expression]`](Expression) |
 | `facing` | If the entity is facing one of the valid directions specified by the **ConditionVar**. Valid directions: `south`, `west`, `north`, `east`. |
 | `falling` | If the entity is falling. |
 | `flying` | If the player is flying. |
