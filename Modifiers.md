@@ -50,7 +50,7 @@ Some conditions don't require a condition variable. If they do it will be specif
 | `blocking` | Passes if the player is blocking with a shield. |
 | `buffactive` | Passes if an entity has an active buff spell. **ConditionVar** accepts the internal name of a buff spell. |
 | `canpickupitems` | If the target can pick up items. |
-| `chance` | This generates a random number below 100. If the **ConditionVar** is lower than this number, the condition passes. This condition is in that way random. This **ConditionVar** supports [placeholders](Expression#placeholders). |
+| `chance` | This generates a random number below 100. If the **ConditionVar** is lower than this number, the condition passes. This condition is in that way random. This **ConditionVar** supports [expressions](Expression). |
 | `charactertag` | Requires **SneakyCharacterManager**. Checks whether the player's current character has the tag specified in **ConditionVar**. |
 | `chestcontains` | Passes if the chest at the defined location contains the defined magic item. **ConditionVar** format: `world,x,y,z,itme`. `item` should be written using the [[Cast Items]] format. |
 | `collection` | **ConditionVar** should be the [[modifier collection\|Modifier Collections]] name. |
@@ -64,6 +64,7 @@ Some conditions don't require a condition variable. If they do it will be specif
 | `elevation` | The entity's Y level. **ConditionVar** format: [`[operator]`](#operator)`[number]` |
 | `entitytype` | If the entity's type matches **ConditionVar** (or if it's a list then at least one element in the list). Valid element (types): `player`, `monster`, `animal`, or an entity type. |
 | `expression` | Compares two [expressions](Expression) using the **ConditionVar** format:  [`[expression]`](Expression)[`[operator]`](#operator)[`[expression]`](Expression) |
+| `expressionstringequals` | Passes if the left [expression](Expression) string value equals the right [expression](Expression) string value. **ConditionVar** format: `[expression](Expression)`:`[expression](Expression)`. If you want to compare an expression to a raw string, then the raw string must be surrounded by quotation marks. E.g. `expressionstringequals %papi:sneakycharacters_character_name%:"Old Man Willakers" required`|
 | `facing` | If the entity is facing one of the valid directions specified by the **ConditionVar**. Valid directions: `south`, `west`, `north`, `east`. |
 | `falling` | If the entity is falling. |
 | `flying` | If the player is flying. |
@@ -118,7 +119,6 @@ Some conditions don't require a condition variable. If they do it will be specif
 | `oxygen` | Check's the entity's oxygen level using the **ConditionVar** format:  [`[operator]`](#operator)`[number]` |
 | `permission` | Passes if the player has the permission specified in **ConditionVar**. This passes anyway if they have the wildcard permission. |
 | `pitch` | Checks the entity's pitch using the **ConditionVar** format:  [`[operator]`](#operator)`[number]` |
-| `placeholderstringequals` | Passes if the left [placeholder](Expression#placeholders) string equals the right [placeholder](Expression#placeholders) string. **ConditionVar** format: `[placeholder](Expression#placeholders)`:`[placeholder](Expression#placeholders)`. If you want to compare a placehoder to a raw string, then the raw string must be surrounded by quotation marks. E.g. `placeholderstringequals %papi:sneakycharacters_character_name%:"Old Man Willakers" required`|
 | `playercount` | Checks the server's player count using the **ConditionVar** format:  [`[operator]`](#operator)`[number]` |
 | `playeronline` | Passes if an online player's username matches the **ConditionVar**. |
 | `pluginenabled` | Passes if a presently enabled plugin's name matches **ConditionVar**. |
