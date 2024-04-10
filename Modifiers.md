@@ -118,7 +118,7 @@ Some conditions don't require a condition variable. If they do it will be specif
 | `oxygen` | Check's the entity's oxygen level using the **ConditionVar** format:  [`[operator]`](#operator)`[number]` |
 | `permission` | Passes if the player has the permission specified in **ConditionVar**. This passes anyway if they have the wildcard permission. |
 | `pitch` | Checks the entity's pitch using the **ConditionVar** format:  [`[operator]`](#operator)`[number]` |
-| `placeholderstringequals` | Passes if the left placeholder string equals the right placeholder string. **ConditionVar** format: `[placeholder](Expression#placeholders`:`[placeholder](Expression#placeholders`. If you want to compare a placehoder to a raw string, then the raw string must be surrounded by quotation marks. E.g. `placeholderstringequals %papi:sneakycharacters_character_name%:"Old Man Willakers" required`|
+| `placeholderstringequals` | Passes if the left [placeholder](Expression#placeholders) string equals the right [placeholder](Expression#placeholders) string. **ConditionVar** format: `[placeholder](Expression#placeholders)`:`[placeholder](Expression#placeholders)`. If you want to compare a placehoder to a raw string, then the raw string must be surrounded by quotation marks. E.g. `placeholderstringequals %papi:sneakycharacters_character_name%:"Old Man Willakers" required`|
 | `playercount` | Checks the server's player count using the **ConditionVar** format:  [`[operator]`](#operator)`[number]` |
 | `playeronline` | Passes if an online player's username matches the **ConditionVar**. |
 | `pluginenabled` | Passes if a presently enabled plugin's name matches **ConditionVar**. |
