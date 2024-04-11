@@ -16,7 +16,7 @@ Spawns items in different ways.
 | `pickup-delay` | If add-to-inventory is set to false, this will determine the pickup delay in server ticks. | 0 |
 | `required-slot` | Forces a conjured item to appear in this slot if "add-to-inventory" is set to true. Works even if other items are in the slot. | -1 |
 | `preferred-slot` | Forces a conjured item to appear in this slot, if "add-to-inventory" is set to true, and no other items are in the slot. | -1 |
-| `expiration` | Item expiration. | 0 |
+| `expiration` | Item expiration in miliseconds. | 0 |
 | `random-velocity` | If "add-to-inventory" is false and this is greater than 0, the item(s) will spawn with this velocity in a random direction. | 0 |
 | `offhand` | Whether or not the item should appear in the offhand slot if  "add-to-inventory" is set to true. | false |
 | `auto-equip` | Whether to attempt to automatically equip armor. This will not replace armor if the player is already wearing something. | false |
