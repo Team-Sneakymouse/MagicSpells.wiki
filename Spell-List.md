@@ -165,7 +165,7 @@
 * [Regrow Spell](RegrowSpell)
 * [Remove Clones Spell](RemoveClonesSpell)
 * [Remove Marks Spell](RemoveMarksSpell)
-* [Remove PulsersSpell](RemovePulsersSpell)
+* [Remove Pulsers Spell](RemovePulsersSpell)
 * [Replace Spell](ReplaceSpell)
 * [Replace BlockData Spell](ReplaceBlockDataSpell)
 * [Resource Pack Spell](ResourcePackSpell)
