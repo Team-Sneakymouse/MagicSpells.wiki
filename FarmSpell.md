@@ -21,6 +21,7 @@ Targeted Spell. Make crops grow around the target location.
 | `grow-carrots` | Whether the spell should grow carrots. | true |
 | `grow-potatoes` | Whether the spell should grow potatoes. | true |
 | `grow-beetroot` | Whether the spell should grow beetroot. | false |
+| `grow-pitcher-plants` | Whether the spell should grow pitcher crops. | true |
 
 # Spell Default:
 
