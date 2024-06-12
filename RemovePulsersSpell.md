@@ -39,7 +39,7 @@ removePulsers:
             y-offset: 1
             flight: 1
         fireworks2:
-            position: target # Caster position effects will play at the removed pulsers
+            position: target # Target position effects will play at the removed pulsers
             effect: fireworks
             flicker: yes
             trail: no
