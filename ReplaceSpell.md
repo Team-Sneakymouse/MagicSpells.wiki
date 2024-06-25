@@ -25,7 +25,7 @@ A targeted spell - replaces the targeted block.
 | `merge-block-data` | Should the new block take over some of the block data from the original block? This may prevent you from setting block data manually. | true |
 | `replace-blocks` | List of [blocks](Other-Data-Types#block-data) which can be replaced by other blocks. List `all` to allow all blocks. | null |
 | `replace-blacklist` | List of [blocks](Other-Data-Types#block-data) which are irreplaceable. | null |
-| `replace-with` | List of [blocks](Other-Data-Types#block-data) which should replace blocks from the `replace-blocks` list. Every entry in this list accepts a pipe-separated list of blocks, and uses % as a weighting sign. e.g. '5%dirt\|10%sand'. If 'null' is used as a block, the ReplaceSpell will do nothing. | null |
+| `replace-with` | List of [blocks](Other-Data-Types#block-data) which should replace blocks from the `replace-blocks` list. Every entry in this list accepts a pipe-separated list of blocks, and uses % as a weighting sign. e.g. '5%dirt\|10%sand'. If 'same' is used as a block, the ReplaceSpell will do nothing. | null |
 
 # Example:
 
