@@ -50,6 +50,7 @@ Some conditions don't require a condition variable. If they do it will be specif
 | `blocking` | Passes if the player is blocking with a shield. |
 | `buffactive` | Passes if an entity has an active buff spell. **ConditionVar** accepts the internal name of a buff spell. |
 | `canpickupitems` | If the target can pick up items. |
+| `casting` | Passef if the entity is currently casting a spell with a cast-time. **ConditionVar** can be used to specify a specific spell. |
 | `chance` | This generates a random number below 100. If the **ConditionVar** is lower than this number, the condition passes. This condition is in that way random. This **ConditionVar** supports [expressions](Expression). |
 | `charactertag` | Requires **SneakyCharacterManager**. Checks whether the player's current character has the tag specified in **ConditionVar**. |
 | `chestcontains` | Passes if the chest at the defined location contains the defined magic item. **ConditionVar** format: `world,x,y,z,itme`. `item` should be written using the [[Cast Items]] format. |
