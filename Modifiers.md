@@ -148,7 +148,9 @@ Some conditions don't require a condition variable. If they do it will be specif
 | `testforblock` | Passes if the location specified has a block, all specified using **ConditionVar**'s format: `world,x,y,z=block`. `block` supports [block data](Other-Data-Types#block-data). |
 | `thundering` | Passes if the weather is currently "thunder" at the entity's location or the targeted location. |
 | `time` | Passes if time at the entity's location or the targeted location is within the range specified with **ConditionVar**'s format: `startTime-endTime` |
-| `underblock` | Passes if the entity or location is under a block. **ConditionVar** format: `block;height`. `block` refers to [block data](Other-Data-Types#block-data), and it can be multiple blocks separated by a comma, with no space after. |
+| `underblock` | Passes if the entity or location is under a block. **ConditionVar** format: `block;height`. `block` refers to [block data](Other-Data-
+Types#block-data), and it can be multiple blocks separated by a comma, with no space after. |
+| `underwater` | Passes if the entity is underwater. |
 | `uptime` | Passes if the time in seconds since the server started is greater than the amount specified in **ConditionVar**. |
 | `variable` | Checks the player's variable using the **ConditionVar** format:  `[varName]`[`[operator]`](#operator)`[number/variableName]` |
 | `variablematches` | Passes if the player's value of the variable matches the value of the target's variable. The **ConditionVar** must be the variable name. |
