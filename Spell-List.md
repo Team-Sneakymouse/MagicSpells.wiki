@@ -89,6 +89,7 @@
 * [Time Spell](TimeSpell)
 * [Unconjure Spell](UnconjureSpell)
 * [Undo Paste Spell](UndoPasteSpell)
+* [Undo Replace Spell](UndoReplaceSpell)
 * [Variable Cast Spell](VariableCastSpell)
 * [[Velocity Spell]]
 * [[Wall Spell]]
