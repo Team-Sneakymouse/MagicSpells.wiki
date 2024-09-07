@@ -15,7 +15,7 @@ A targeted spell that undoes DestroySpells near a targeted location.
 | `radius` | Radius of the spell. | 10 |
 | `point-blank` | Should the spell search for Destroyd blocks at the caster's location? | true |
 | `power-affects-radius` | Should the radius be affected by the spell's Power? | true |
-| `search-mode` | Whether the radius of this spell should detect destroyed block sources 'source', landed blocks that were thrown by a DestroySpell 'target', or 'both'. The undo will always affect both the source and the target. This only controls which coordinates will be detected. | both |
+| `search-mode` | Whether the radius of this spell should detect destroyed block sources `source`, landed blocks that were thrown by a DestroySpell `target`, or `both`. The undo will always affect both the source and the target. This only controls which coordinates will be detected. | both |
 | `destroy-spells` | Internal name of the destroy spells. If left blanc, it will affect all DestroySpells. | null |
 
 # Example:
@@ -25,6 +25,7 @@ undoDestroy:
     spell-class: ".targeted.UndoDestroySpell"
     point-blank: true
     radius: 5
+    search-mode: both
     destroy-spells:
         - destroy1
     effects:
