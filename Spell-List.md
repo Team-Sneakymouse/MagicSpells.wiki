@@ -88,6 +88,7 @@
 * [[Throw Block Spell]]
 * [Time Spell](TimeSpell)
 * [Unconjure Spell](UnconjureSpell)
+* [Undo Destroy Spell](UndoDestroySpell)
 * [Undo Paste Spell](UndoPasteSpell)
 * [Undo Replace Spell](UndoReplaceSpell)
 * [Variable Cast Spell](VariableCastSpell)
