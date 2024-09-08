@@ -39,7 +39,7 @@ undoDestroy:
             y-offset: 1
             flight: 1
         fireworks2:
-            position: target # Target position effects will play at the changed block
+            position: target # Target position effects will play the location of the thrown block that's getting removed
             effect: fireworks
             flicker: yes
             trail: no
