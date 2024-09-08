@@ -17,6 +17,7 @@ Targeted spell. This spell causes major destruction at the target location by th
 | `falling-block-damage` | The amount of damage caused when a falling block lands on a player. | `0` |
 | `velocity` | Velocity | `0` |
 | `throw-chance` | The chance that the block is thrown. If a block does not pass this chance, it will get removed instead. Use this to reduce the latency on bigger DestroySpells. | `100` |
+| `duration` | Amount of ticks after which the destroy is undone. This also makes the destroy subjected to the UndoDestroySpell. | `0` |
 | `velocity-type` | Options: `up`, `random`, `randomup`, `down`, `toward`, `away`, `none` | `none` |
 | `prevent-landing-blocks` | If this is true, blocks will disappear rather than land on the ground. | `false` |
 | `power-affects-radius` | Should spell power affect radius? | `false` |
