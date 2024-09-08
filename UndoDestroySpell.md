@@ -6,7 +6,7 @@ spell-class: ".targeted.UndoDestroySpell"
 
 # Description:
 
-A targeted spell that undoes DestroySpells near a targeted location.
+A targeted spell that undoes DestroySpells near a targeted location. This only affects DestroySpells that have a duration.
 
 # Configuration:
 
