@@ -6,7 +6,7 @@ spell-class: ".targeted.UndoReplaceSpell"
 
 # Description:
 
-A targeted spell that undoes ReplaceSpells near a targeted location.
+A targeted spell that undoes ReplaceSpells near a targeted location. This only affects ReplaceSpells that have a duration.
 
 # Configuration:
 
