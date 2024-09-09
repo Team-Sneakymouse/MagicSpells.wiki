@@ -94,6 +94,7 @@ Some conditions don't require a condition variable. If they do it will be specif
 | `leaping` | Passes if the entity is in air because its velocity was changed by the leap spell specified in **ConditionVar** (the internal name). |
 | `level` | Checks the user's level using the **ConditionVar** format:  [`[operator]`](#operator)`[number]` |
 | `lightlevel` | Checks the entity's light level using the **ConditionVar** format:  [`[operator]`](#operator)`[number]` |
+| `locationmatchesschematic` | Checks if the location matches the worldedit schematic specified in the **ConditionVar**. The **ConditionVar** must include the file extension. The schematic must be saved in `plugins/MagicSpells/schematics`. The tested block location will be matched against the origin point of the schematic (the coordinates that you were standing in when you copied the location). Air blocks in the schematic will be ignored, unless you add `;true` to the end of the **ConditionVar**. |
 | `loopactive` | Checks if the target currently has a loop active in the spell specified in the **ConditionVar**. |
 | `lookingatblock` | If the entity is looking at the [block](Other-Data-Types#block-data) specified in **ConditionVar**. This can be one block or multiple separated by a comma, with no space after. |
 | `mana` | Checks the player's mana using the **ConditionVar** format:  [`[operator]`](#operator)`[number](%)` |
