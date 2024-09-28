@@ -20,7 +20,7 @@ Instant spell. Throws a block of the given type (anvil by default), which turns 
 | `apply-spell-power-to-velocity` | Whether to apply the Spell Power for this spell to the velocity. | false |
 | `gravity` | Whether gravity should be applied to the thrown block. | true |
 | `drop-item` | Whether to drop an item if the block is unable to land properly. | false |
-| `remove-blocks` | If this is true, the thrown blocks will be removed shortly after they have landed. | false |
+| `duration` | The duration in ticks after which the falling block (or the landed block) is removed. If this is greater than 0, the thrown block will also be removed on plugin reload. | 0|
 | `prevent-blocks` | Completely prevents blocks from spawning. | false |
 | `call-target-event` | Whether being hit by a falling block should count as being targeted by this spell. | true |
 | `check-plugins` | Whether to attempt to alert other plugins that this damage is actually being caused by the casting player. | false |
