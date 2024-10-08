@@ -57,6 +57,7 @@ For a spell effect to load successfully, it needs to have at least a defined [`p
 | `special` | Plays the effect instantly at the center of an [AreaEffect spell](AreaEffectSpell).  It can also play at the location of these spells: *[Beam](BeamSpell), [BlockBeam](BlockBeamSpell), [Bomb](BombSpell), [HomingMissile](HomingMissileSpell), [HomingProjectile](HomingProjectileSpell), [ItemProjectile](ItemProjectileSpell), [Orbit](OrbitSpell), [ParticleProjectile](Particle-Projectile-Spell), [Projectile](Projectile-Spell)* - on the interval defined by the specific spell option on these spells, until they land or hit something.  Or it can play at the location of entities created by the types of conjure spells until they are picked up or despawned. The interval is also specified by their specific spell options. |
 | `buff` or `active`([Options](#buff-position-specific-options)) | Plays the effect at the affected entity until the buff ends. |
 | `orbit` ([Options](#orbit-position-specific-options)) | Plays the effect at the orbit's location until the buff ends. |
+| `riding` | Makes entity effects ride their caster. On non-entity effects it will only offset them slightly up. |
 
 ### Line position-specific options:
 
