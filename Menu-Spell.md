@@ -41,6 +41,8 @@ A spell that opens a GUI with options.
 | `spell-sneak-right` | [Sub-spell](Spell-chaining#sub-spells) casted if item is right clicked while sneaking. |
 | `power` | The spell power of the clicked spell. |
 | `stay-open` | Defaults to `false`. Determines whether the menu should stay open when an item is clicked. The menu is reopened (refreshed) if the item clicked cast a spell which was cast successfully. If it didn't cast successfully, it doesn't close the menu. |
+| `variable-mods-click` | [[Variable-Modification]] A list of variables to be modified on click. These are processed before the spell is cast. |
+| `variable-mods-clicked` | [[Variable-Modification]] A list of variables to be modified on click. These are processed after the spell is cast, and require the spell cast to be successful. |
 
 # Examples:
 
