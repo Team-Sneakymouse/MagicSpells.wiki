@@ -12,3 +12,4 @@
 - Learn how to [[chain spells here\|Spell-chaining]].
 - Reload the server using the `/ms reload` [[command\|Commands]].
 - Read the rest of our documentation on the Sidebar to the right.
+- Tip: Momo is a cutie and will most likely help you if you reach out!
