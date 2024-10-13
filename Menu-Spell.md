@@ -23,6 +23,9 @@ A spell that opens a GUI with options.
 | `stay-open-non-option` | If set to true, when empty slots or fillers are clicked, the menu will stay open. | false |
 | `min-rows` | If set to true, a menu with pre-set size will be created and filled. If false, the menu rows will automatically expand depending on if an item is located inside it or not. | false |
 | `options` | It's a section with  multiple [menu option](#option-configuration) sections. The key can be named whatever. |  |
+| `auto-arrange` | When this is true, the slot config on your slots will be ignored and the menu is automatically squished into the smallest space (ignoring options that fail their modifiers). This also adds page buttons if the MenuSpell wants to show more than 50 options. | false |
+| `previous-page-item` | The item that is used to display the "Previous Page" button in auto-arrange mode. | |
+| `next-page-item` | The item that is used to display the "Next Page" button in auto-arrange mode. | |
 
 ## Option configuration:
 
@@ -43,9 +46,6 @@ A spell that opens a GUI with options.
 | `stay-open` | Defaults to `false`. Determines whether the menu should stay open when an item is clicked. The menu is reopened (refreshed) if the item clicked cast a spell which was cast successfully. If it didn't cast successfully, it doesn't close the menu. |
 | `variable-mods-click` | [[Variable-Modification]] A list of variables to be modified on click. These are processed before the spell is cast. |
 | `variable-mods-clicked` | [[Variable-Modification]] A list of variables to be modified on click. These are processed after the spell is cast, and require the spell cast to be successful. |
-| `auto-arrange` | When this is true, the slot config on your slots will be ignored and the menu is automatically squished into the smallest space (ignoring options that fail their modifiers). This also adds page buttons if the MenuSpell wants to show more than 50 options. |
-| `previous-page-item` | The item that is used to display the "Previous Page" button in auto-arrange mode. |
-| `next-page-item` | The item that is used to display the "Next Page" button in auto-arrange mode. |
 
 # Examples:
 
