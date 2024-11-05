@@ -26,6 +26,7 @@ A spell that opens a GUI with options.
 | `auto-arrange` | When this is true, the slot config on your options will be ignored and the menu is automatically squished into the smallest space (ignoring options that fail their modifiers). This also adds page buttons if the MenuSpell wants to show more than 50 options. | false |
 | `previous-page-item` | The item that is used to display the "Previous Page" button in auto-arrange mode. | |
 | `next-page-item` | The item that is used to display the "Next Page" button in auto-arrange mode. | |
+| `spacer-item` | The item that is shown in slot 52 in auto-arrange mode. Used to add UI elements or other tooltips. | |
 
 ## Option configuration:
 
