@@ -18,6 +18,7 @@ The variable name (`varName`) should follow a naming convention:
 |---|---|---|---|
 | `type` | Defines the information the variable can contain. Valid types: [`global`](#global-type), [`player`](#player-type), [`globalstring`](#globalstring-type), [`playerstring`](#playerstring-type), [`distancetolocation`](#distancetolocation-type), and [`squareddistancetolocation`](#squareddistancetolocation-type). | String | global |
 | `permanent` | Defines if this variable's value should be saved during reloads/restarts. | Boolean | `true` |
+| `log-in-coreprotect` | Defines whether changes to this variable are logged as command usage in Coreprotect. | Boolean | `true` |
 | `scoreboard-title` | If not defined, this feature will remain being disabled. The scoreboard feature only works for `player` type variables. Now supports color codes. | String | "" |
 | `scoreboard-position` | Defines the position of the scoreboard display. Valid positions: `sidebar`, `nameplate`, or `playerlist`. | String | "" |
 | `exp-bar` | Defines whether to display this variable on the experience bar. This does not modify the real experience. The feature only works for `global` and `player` variable types. | Boolean | `false` |
