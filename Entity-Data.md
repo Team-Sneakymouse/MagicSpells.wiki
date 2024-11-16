@@ -79,3 +79,4 @@
 | `drowned` | - |
 | `falling_block` | `material` - sets the falling block material |
 | `item` | `material` - sets the item material |
+| `display` | `view-range` - Sets the view distance/ range of this display. <br> `shadow-radius` - Sets the shadow radius of this display. <br> `shadow-strength` - Sets the shadow strength of this display. <br> `width` - Sets the width of this display. <br> `height` - Sets the height if this display. <br> `billboard` - Sets the billboard setting of this entity. The billboard setting controls the automatic rotation of the entity to face the player. <br> `glow-color-override` - Sets the scoreboard team overridden glow color of this display. <br> `brightness` - Sets the brightness override of the entity. This is a separate config section that uses the keys `block` and `sky <br> `transformation` - Sets the transformation applied to this display. <br> |
