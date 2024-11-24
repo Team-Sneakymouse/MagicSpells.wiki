@@ -13,16 +13,16 @@ A targeted spell that undoes ReplaceSpells and DestroySpells near a targeted loc
 | Option | Description | Default Value |
 |---|---|---|
 | `radius` | Radius of the spell. | 10 |
-| `point-blank` | Should the spell search for Replaced blocks at the caster's location? | true |
+| `point-blank` | Should the spell search for changed blocks at the caster's location? | true |
 | `power-affects-radius` | Should the radius be affected by the spell's Power? | true |
-| `apply-physics` | Should a block update be forced when the replace is undone? | true |
-| `spells` | Internal name of the replace spells. If left blanc, it will affect all ReplaceSpells. | null |
+| `apply-physics` | Should a block update be forced when the change is undone? | true |
+| `spells` | Internal name of the spells. If left blanc, it will affect all spells. | null |
 
 # Example:
 
 ```yaml
 undo:
-    spell-class: ".targeted.ReplaceSpell"
+    spell-class: ".targeted.UndoSpell"
     point-blank: true
     radius: 5
     spells:
