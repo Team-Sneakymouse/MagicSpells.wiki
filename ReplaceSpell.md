@@ -27,6 +27,7 @@ A targeted spell - replaces the targeted block.
 | `replace-blocks` | List of [blocks](Other-Data-Types#block-data) which can be replaced by other blocks. List `all` to allow all blocks. | null |
 | `replace-blacklist` | List of [blocks](Other-Data-Types#block-data) which are irreplaceable. | null |
 | `replace-with` | List of [blocks](Other-Data-Types#block-data) which should replace blocks from the `replace-blocks` list. Every entry in this list accepts a pipe-separated list of blocks, and uses % as a weighting sign. e.g. '5%dirt\|10%sand'. If 'same' is used as a block, the ReplaceSpell will do nothing. | null |
+| `affects-containers` | If the replace blocks is `all` and this is set to false, this spell will not affect containers. | false |
 
 # Example:
 
