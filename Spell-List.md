@@ -42,6 +42,7 @@
 * [[Spellbook Spell]]
 * [[Sublist Spell]]
 * [[Teach Spell]]
+* [Undo Paste Spell](UndoPasteSpell)
 * [[Tome Spell]]
 * [[Unbind Spell]]
 
@@ -88,9 +89,7 @@
 * [[Throw Block Spell]]
 * [Time Spell](TimeSpell)
 * [Unconjure Spell](UnconjureSpell)
-* [Undo Destroy Spell](UndoDestroySpell)
-* [Undo Paste Spell](UndoPasteSpell)
-* [Undo Replace Spell](UndoReplaceSpell)
+* [Undo Spell](UndoSpell)
 * [Variable Cast Spell](VariableCastSpell)
 * [[Velocity Spell]]
 * [[Wall Spell]]
