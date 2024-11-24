@@ -1,12 +1,12 @@
-[Source Code](https://github.com/MomoPewpew/MagicSpells/blob/DvZ/core/src/main/java/com/nisovin/magicspells/spells/targeted/UndoReplaceSpell.java)
+[Source Code](https://github.com/MomoPewpew/MagicSpells/blob/DvZ/core/src/main/java/com/nisovin/magicspells/spells/targeted/UndoSpell.java)
 
 ```yml
-spell-class: ".targeted.UndoReplaceSpell"
+spell-class: ".targeted.UndoSpell"
 ```
 
 # Description:
 
-A targeted spell that undoes ReplaceSpells near a targeted location. This only affects ReplaceSpells that have a duration.
+A targeted spell that undoes ReplaceSpells and DestroySpells near a targeted location. This only affects spells that have a duration.
 
 # Configuration:
 
@@ -16,16 +16,16 @@ A targeted spell that undoes ReplaceSpells near a targeted location. This only a
 | `point-blank` | Should the spell search for Replaced blocks at the caster's location? | true |
 | `power-affects-radius` | Should the radius be affected by the spell's Power? | true |
 | `apply-physics` | Should a block update be forced when the replace is undone? | true |
-| `replace-spells` | Internal name of the replace spells. If left blanc, it will affect all ReplaceSpells. | null |
+| `spells` | Internal name of the replace spells. If left blanc, it will affect all ReplaceSpells. | null |
 
 # Example:
 
 ```yaml
-undoReplace:
-    spell-class: ".targeted.UndoReplaceSpell"
+undo:
+    spell-class: ".targeted.ReplaceSpell"
     point-blank: true
     radius: 5
-    replace-spells:
+    spells:
         - replace1
     effects:
         fireworks1:
