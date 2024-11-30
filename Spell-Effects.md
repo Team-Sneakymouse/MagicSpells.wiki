@@ -42,6 +42,8 @@ For a spell effect to load successfully, it needs to have at least a defined [`p
 | `relative-offset` | Same as above, but it's relative. | "0,0,0" |
 | `add-pitch` | Adds pitch to the effect location. | "0.0" |
 | `add-yaw` | Adds yaw to the effect location. | "0.0" |
+| `set-pitch` | Sets the pitch of the location. | "0.0" |
+| `set-yaw` | Sets the yaw of the location. | "0.0" |
 | `modifiers` | [[Modifiers]] which determine whether the spell effect should be played or not. |  |
 | `location-modifiers` | Same as above but the conditions check location. |  |
 
