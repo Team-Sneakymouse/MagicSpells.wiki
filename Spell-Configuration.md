@@ -68,6 +68,7 @@ You can also make something called "mini spell config", but it's highly restrict
 | `restrict-to-worlds` | List of worlds this spell would be restricted to. It would not be castable in any other world. | String List | null |
 | `sound-on-cooldown` | Plays the sound by defined if the spell is currently on cooldown, at a constant volume and pitch value of 1. | String | Defined in `general.yml` |
 | `sound-missing-reagents` | Plays the sound by defined if the caster is missing the reagents required, at a constant volume and pitch value of 1. | String | Defined in `general.yml` |
+| `bypass-dippgen` | Makes it so that the events that are called by this spell will be allowed by the DippGen permissions, even when the caster does not have the proper permissions. | Boolean | false |
 
 #### [**Back To Top**](#general-spell-options)
 ---
