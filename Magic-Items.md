@@ -40,6 +40,7 @@ When options specify a format, arguments indicated with angle brackets (`<>`) ar
 | `enchants` | A list of strings representing enchantments. Format: `<enchantment name> <level>`. | List | - |
 | `custom-model-data` | The item's custom model data. | Integer | 0 |
 | `hide-tooltip` | Defines whether all the item's flags should be hidden. | Boolean | false |
+| `invisible-tooltip` | Defines whether the tooltip should be hidden. | Boolean | false |
 | `fake-glint` | Applies a fake enchantment glint to the item if it has no enchantments. | Boolean | false |
 | `repair-cost` | The item's repair cost. | Integer | 0 |
 | `unbreakable` | Whether the item is unbreakable. | Boolean | false |
