@@ -24,6 +24,7 @@ Buff spell **Uses** increment whenever the entity receives damage while wearing 
 | `chestplate` | The chestplate to conjure to the player. | "" |
 | `leggings` | The leggings to conjure to the player. | "" |
 | `boots` | The boots to conjure to the player. | "" |
+| `offhand` | The offhand item to conjure to the player. | "" |
 | `str-has-armor` | String message to send if the caster already has armor on and replace is not set to true. | "You cannot cast this spell if you are wearing armor." |
 
 # Example:
