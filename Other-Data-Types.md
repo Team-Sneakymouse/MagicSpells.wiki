@@ -42,6 +42,7 @@ attributes:
 * `type` can be: `health`, `mana`, `hunger`, `experience`, `levels`, `variable`, `durability`, or `money` (if Vault plugin is present).
 * `data` for all types should be the quantity required (double value, 1 by default), except for `variable` where it should be the variable name before quantity. (e.g. `variable varName 10`)
 * You can also require items as costs. Format for that is `<item> <quantity>`, where `item` should follow [[Cast Items]] format, and quantity is 1 by default.
+* Multiple costs can be specified on the same line, with pipe separators ('|'). This is an "or" statement.
 
 
 
