@@ -43,6 +43,7 @@ A spell that opens a GUI with options.
 | `spell-middle` | [Sub-spell](Spell-chaining#sub-spells) casted if item is middle mouse clicked. |
 | `spell-sneak-left` | [Sub-spell](Spell-chaining#sub-spells) casted if item is left clicked while sneaking. |
 | `spell-sneak-right` | [Sub-spell](Spell-chaining#sub-spells) casted if item is right clicked while sneaking. |
+| `spells-on-drop` | [Sub-spell](Spell-chaining#sub-spells) casted if a specified magic item is dropped on the item. This is a configuration section with magic item names as keys and spell names as values. |
 | `power` | The spell power of the clicked spell. |
 | `stay-open` | Defaults to `false`. Determines whether the menu should stay open when an item is clicked. The menu is reopened (refreshed) if the item clicked cast a spell which was cast successfully. If it didn't cast successfully, it doesn't close the menu. |
 | `variable-mods-click` | [[Variable-Modification]] A list of variables to be modified on click. These are processed before the spell is cast. |
@@ -91,4 +92,26 @@ CoordsMenu: # A simple example yet a great way to use variable replacement in a 
                 - "&9You are now at..."
                 - "&cX: &4%var:meta_bed_location_x:0% &cY: &4%var:meta_bed_location_y:0% &cZ: &4%var:meta_bed_location_z:0%"
             stay-open: true
+```
+
+```yaml
+Menu:
+    spell-class: ".MenuSpell"
+    bypass-normal-cast: false
+    options:
+        option1:
+            slot: 0
+            item: stone
+            quantity: 64
+            stay-open: true
+            spell: 1
+        option2:
+            slot: 1
+            item: stone
+            quantity: 32
+            stay-open: true
+            spell: 2
+            spells-on-drop:
+                item1: test1
+                paladin-runeblade: test2
 ```
