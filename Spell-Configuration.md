@@ -44,7 +44,7 @@ You can also make something called "mini spell config", but it's highly restrict
 | `modifiers` | View further documentation on [[this page\|Modifiers]]. | String List | null |
 | `target-modifiers` | Conditions for the target to consider for the target handler. View further documentation on [[this page\|Modifiers]]. | String List | null |
 | `location-modifiers` | Conditions for the target location to consider for the target handler. View further documentation on [[this page\|Modifiers]]. | String List | null |
-| `modifiers-casted` | Like modifiers, but checked after a successful cast. Deny/Allow do the same thing as Stop/Continue, and the cooldown and reagent actions do not work here since the spell has already been cast. | String List | null |
+| `modifiers-casted` | Like modifiers, but checked after a successful cast. Deny/Allow do the same thing as Stop/Continue. The cooldown, reagent and casttime actions do not work here since the spell has already been cast. | String List | null |
 | `variable-mods-cast` | Variables are modified for the caster whether the spell failed to cast or not. [[Learn how to modify variables here\|Variable-Modification#variable-mods-type]]. | String List | null |
 | `variable-mods-casted` | Variables are modified only if the spell is casted successfully. [[Learn how to modify variables here\|Variable-Modification#variable-mods-type]]. | String List | null |
 | `variable-mods-target` | Can be used in targeted spells to change variable values of targets. [[Learn how to modify variables here\|Variable-Modification#variable-mods-type]]. | String List | null |
