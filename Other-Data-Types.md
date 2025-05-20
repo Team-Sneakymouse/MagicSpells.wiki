@@ -29,7 +29,7 @@ block: "quartz_stairs[waterlogged=true]"
 
 ```yml
 attributes:
-    - generic_movement_speed 1 add_number
+    - movement_speed 1 add_number
 ```
 
 
