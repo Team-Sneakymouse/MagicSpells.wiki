@@ -1,3 +1,31 @@
+# Example:
+
+```yml
+job-lumber-woodPickupBuff:
+    spell-class: ".buff.DummySpell"
+    duration: 180
+    toggle: false
+    effects: 
+      1:
+        position: buff
+        effect: particles
+        particle-name: falling_dripstone_water
+        height-offset: 1.6
+        horiz-spread: .3
+        effect-interval: 20 
+      2:
+        position: buff
+        effect: particles
+        particle-name: rain
+        horiz-spread: .2
+        vert-spread: 0
+        height-offset: .5
+        speed: .4
+        effect-interval: 40
+        count: 10
+```
+
+
 # Configuration:
 
 | Option | Description | Variable Type | Default |
@@ -27,27 +55,3 @@ Most buff spells have special events which define when a buff **Use** happened. 
 | `num-uses` | Number of **Uses** before the buff spell expires. | Integer | 0 |
 | `spell-on-use-increment` | [Sub-spell](Spell-chaining#sub-spells) that will be cast whenever the buff spell **Uses** have been incremented (depends on the buff spell type). This spell will be cast once even if `num-uses` is set to 0. | String | null |
 
-```yml
-job-lumber-woodPickupBuff:
-    spell-class: ".buff.DummySpell"
-    duration: 180
-    toggle: false
-    effects: 
-      1:
-        position: buff
-        effect: particles
-        particle-name: falling_dripstone_water
-        height-offset: 1.6
-        horiz-spread: .3
-        effect-interval: 20 
-      2:
-        position: buff
-        effect: particles
-        particle-name: rain
-        horiz-spread: .2
-        vert-spread: 0
-        height-offset: .5
-        speed: .4
-        effect-interval: 40
-        count: 10
-```
