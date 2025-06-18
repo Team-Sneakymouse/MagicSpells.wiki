@@ -4,6 +4,20 @@
 spell-class: ".PassiveSpell"
 ```
 
+# Example:
+
+```yml
+darkcloak:
+    spell-class: ".PassiveSpell"
+    triggers:
+        - ticks 20
+    spells:
+        - darkcloak_invis
+    modifiers:
+        - lightlevel <7 required
+```
+
+
 # Description:
 
 Passive spells are different from the rest of the spells in a way that they cannot be cast by the cast command, by cast items (clicking) or as sub-spells (by another spell like the Multi spell). Instead, Passive spells are considered as [main spells](Spell-chaining#main-spells) and they are only cast successfully when the listener listed in `triggers` happens. Only then will the Passive spell process its sub-spells listed in `spells`.
@@ -142,15 +156,3 @@ An event priority can be appended to your **TriggerVar**. This will let your ser
 
 
 
-# Example:
-
-```yml
-darkcloak:
-    spell-class: ".PassiveSpell"
-    triggers:
-        - ticks 20
-    spells:
-        - darkcloak_invis
-    modifiers:
-        - lightlevel <7 required
-```
