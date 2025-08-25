@@ -193,7 +193,7 @@ When `[operator]` is mentioned in the **ConditionVar**, the following operators 
 | `continue` | If the condition fails to pass, no other modifiers for the spell will be processed. | None |
 | `cast` | If the condition passes, the spell specified in **Value** will be cast. | Internal Spell Name |
 | `castinstead` | If the condition passes, the spell specified in **Value** will be cast instead of this spell. | Internal Spell Name |
-| `variable` | If the condition passes, the variable modification specified in **Value** will be done. | [[VarMod\|Variable-Modification#variable-modifier-action]] |
+| `variable` | If the condition passes, the variable modification specified in **Value** will be done. Example: - variable test=1 variable test;=2 | [[VarMod\|Variable-Modification#variable-modifier-action]] |
 | `string` | If the condition passes, the string variable specified in **Value** will be set to the value also specified there. This action is a shorthand for: `variable stringVar;=newValue` | Format: `stringVar newValue`. |
 
 [Source Code](https://github.com/MomoPewpew/MagicSpells/blob/DvZ/core/src/main/java/com/nisovin/magicspells/castmodifiers/ModifierType.java)
