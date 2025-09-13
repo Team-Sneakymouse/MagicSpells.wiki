@@ -50,7 +50,7 @@ autoPickupSPell:
             variable: "bank_runeblades"
             multiplier: 2.0
             modifiers:
-                - variable bank_runeblades=1 required
+                - variable should_bank_runeblades=1 required
     effects:
         fireworks:
             position: caster
