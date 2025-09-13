@@ -43,14 +43,14 @@ autoPickupSPell:
     options:
         stone:
             item: "stone"
-            variable: "player"
+            variable: "bank_stone"
             multiplier: 1
         paladin-runeblade:
             item: "paladin-runeblade"
-            variable: "global"
+            variable: "bank_runeblades"
             multiplier: 2.0
             modifiers:
-                - variable player<50 required
+                - variable bank_runeblades=1 required
     effects:
         fireworks:
             position: caster
