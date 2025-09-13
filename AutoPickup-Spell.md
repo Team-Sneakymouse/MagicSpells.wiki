@@ -1,0 +1,64 @@
+[Source Code](https://github.com/MomoPewpew/MagicSpells/blob/DvZ/core/src/main/java/com/nisovin/magicspells/spells/AutoPickupSpell.java)
+
+```yml
+spell-class: ".AutoPickupSpell"
+```
+
+# Description:
+
+A passive spell that automatically converts picked up items into variable values. When a player picks up configured items, they are converted to variable points based on the configured multiplier, respecting the variable's maximum capacity. Items are partially or fully consumed during the conversion process.
+
+**Note:** This spell cannot be cast directly - it only responds to item pickup events. Players must have the spell in their spellbook for it to activate.
+
+# Configuration:
+
+| Option | Description | Default Value |
+|---|---|---|
+| `supress-pickup-sound` | If set to true, suppresses the pickup sound when items are converted. | false |
+| `options` | A section with multiple [pickup option](#option-configuration) sections. The key can be named whatever. | |
+
+## Option configuration:
+
+| Option | Description |
+|---|---|
+| `item` | Magic item that triggers this pickup option. Uses the [[Cast Items]] format. |
+| `variable` | The name of the variable to modify when items are picked up. Must be a PlayerVariable or GlobalVariable. |
+| `multiplier` | Multiplier for converting item count to variable value. For example, a multiplier of 10 means each item adds 10 to the variable. | 1 |
+| `modifiers` | [[Modifiers]] which determine whether this pickup option activates for the player. |
+
+# Behavior:
+
+- **Capacity Checking**: The spell calculates how many items can be converted without exceeding the variable's maximum value
+- **Partial Conversion**: If the variable can't hold the full conversion value, only part of the item stack is converted
+- **Item Consumption**: Converted items are removed from the world or reduced in quantity
+- **Sound Effects**: Plays pickup sound unless suppressed
+- **Spell Effects**: Plays configured spell effects at the pickup location
+- **Priority**: Only the first matching option is processed per pickup event
+
+# Examples:
+```yaml
+autoPickupSPell:
+    spell-class: ".AutoPickupSpell"
+    supress-pickup-sound: false
+    options:
+        stone:
+            item: "stone"
+            variable: "player"
+            multiplier: 1
+        paladin-runeblade:
+            item: "paladin-runeblade"
+            variable: "global"
+            multiplier: 2.0
+            modifiers:
+                - variable player<50 required
+    effects:
+        fireworks:
+            position: caster
+            effect: fireworks
+            flicker: yes
+            trail: no
+            colors: F247BA,F247BA,F247BA
+            fade-colors: 43A8BD,43A8BD,43A8BD
+            y-offset: 1
+            flight: 1
+```

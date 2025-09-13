@@ -14,6 +14,7 @@
 * [[External Command Spell]]
 * [Location Spell](LocationSpell)
 * [[Menu Spell]]
+* [Auto Pickup Spell](AutoPickup-Spell)
 * [Multi Spell](MultiSpell)
 * [Offhand Cooldown Spell](OffhandCooldownSpell)
 * [[Passive Spell]]
