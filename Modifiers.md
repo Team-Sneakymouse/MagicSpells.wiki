@@ -2,7 +2,7 @@
 
 Modifiers allow an action to take place when a condition is met upon a spell being cast. For example, spells can require a condition to pass to be cast successfully.
 
-[Source Code](https://github.com/MomoPewpew/MagicSpells/tree/main/core/src/main/java/com/nisovin/magicspells/castmodifiers)
+[Source Code](https://github.com/MomoPewpew/MagicSpells/tree/DvZ/core/src/main/java/com/nisovin/magicspells/castmodifiers)
 
 
 
@@ -50,7 +50,9 @@ Some conditions don't require a condition variable. If they do it will be specif
 | `blocking` | Passes if the player is blocking with a shield. |
 | `buffactive` | Passes if an entity has an active buff spell. **ConditionVar** accepts the internal name of a buff spell. |
 | `canpickupitems` | If the target can pick up items. |
-| `chance` | This generates a random number below 100. If the **ConditionVar** is lower than this number, the condition passes. This condition is in that way random. |
+| `casting` | Passes if the entity is currently casting a spell with a cast-time. **ConditionVar** can be used to specify a specific spell. |
+| `chance` | This generates a random number below 100. If the **ConditionVar** is lower than this number, the condition passes. This condition is in that way random. This **ConditionVar** supports [expressions](Expression). |
+| `charactertag` | Requires **SneakyCharacterManager**. Checks whether the player's current character has the tag specified in **ConditionVar**. |
 | `chestcontains` | Passes if the chest at the defined location contains the defined magic item. **ConditionVar** format: `world,x,y,z,itme`. `item` should be written using the [[Cast Items]] format. |
 | `collection` | **ConditionVar** should be the [[modifier collection\|Modifier Collections]] name. |
 | `customname` | Passes if the entity's custom name is equal to the **ConditionVar**. This does not work with players. Spaces must be replaced by "\_\_" or you can check it matches the value of an ms string variable value with `%var:stringVar%`. |
@@ -62,6 +64,9 @@ Some conditions don't require a condition variable. If they do it will be specif
 | `durability` | Valid slots: `helm`, `helmet`, `chestplate`, `leggings`, `boots`, `offhand`, `hand`, `mainhand`. **ConditionVar** format: `[slot]`[`[operator]`](#operator)`[number],[slot]`[`[operator]`](#operator)`[number]...` |
 | `elevation` | The entity's Y level. **ConditionVar** format: [`[operator]`](#operator)`[number]` |
 | `entitytype` | If the entity's type matches **ConditionVar** (or if it's a list then at least one element in the list). Valid element (types): `player`, `monster`, `animal`, or an entity type. |
+| `expression` | Compares two [expressions](Expression) using the **ConditionVar** format:  [`[expression]`](Expression)[`[operator]`](#operator)[`[expression]`](Expression). E.g. `expression 5*%papi:sneakydispatch_dispatch_frozen_milis%>rand(0,10) required` |
+| `expressionstringcontains` | Passes if the left [expression](Expression) string value contains the right [expression](Expression) string value. **ConditionVar** format: [`[expression]`](Expression):[`[expression]`](Expression). If you want to compare an expression to a raw string, then the raw string must be surrounded by quotation marks. E.g. `expressionstringcontains %papi:sneakycharacters_character_name%:"Willakers" required`|
+| `expressionstringequals` | Passes if the left [expression](Expression) string value equals the right [expression](Expression) string value. **ConditionVar** format: [`[expression]`](Expression):[`[expression]`](Expression). If you want to compare an expression to a raw string, then the raw string must be surrounded by quotation marks. E.g. `expressionstringequals %papi:sneakycharacters_character_name%:"Old Man Willakers" required`|
 | `facing` | If the entity is facing one of the valid directions specified by the **ConditionVar**. Valid directions: `south`, `west`, `north`, `east`. |
 | `falling` | If the entity is falling. |
 | `flying` | If the player is flying. |
@@ -90,6 +95,7 @@ Some conditions don't require a condition variable. If they do it will be specif
 | `leaping` | Passes if the entity is in air because its velocity was changed by the leap spell specified in **ConditionVar** (the internal name). |
 | `level` | Checks the user's level using the **ConditionVar** format:  [`[operator]`](#operator)`[number]` |
 | `lightlevel` | Checks the entity's light level using the **ConditionVar** format:  [`[operator]`](#operator)`[number]` |
+| `locationmatchesschematic` | Checks if the location matches the worldedit schematic specified in the **ConditionVar**. The **ConditionVar** must include the file extension. The schematic must be saved in `plugins/MagicSpells/schematics`. The tested block location will be matched against the origin point of the schematic (the coordinates that you were standing in when you copied the location). Air blocks in the schematic will be ignored, unless you add `;true` to the end of the **ConditionVar**. |
 | `loopactive` | Checks if the target currently has a loop active in the spell specified in the **ConditionVar**. |
 | `lookingatblock` | If the entity is looking at the [block](Other-Data-Types#block-data) specified in **ConditionVar**. This can be one block or multiple separated by a comma, with no space after. |
 | `mana` | Checks the player's mana using the **ConditionVar** format:  [`[operator]`](#operator)`[number](%)` |
@@ -110,11 +116,12 @@ Some conditions don't require a condition variable. If they do it will be specif
 | `onteam` | Passes if the player is in the scoreboard team that matches **ConditionVar**. |
 | `openslots` | Check the player's empty inventory slots using the **ConditionVar** format:  [`[operator]`](#operator)`[number]` |
 | `outside` | Passes if the entity or location has no blocks above it. |
-| `overblock` | Passes if the entity or location has blocks specified in **ConditionVar** using the format: `block;height`. `block` refers to [block data](Other-Data-Types#block-data), and it can be multiple block types separated by a comma, no space after. |
+| `overblock` | Passes if the entity or location has blocks specified in **ConditionVar** using the format: `block;height`. `block` refers to [block data](Other-Data-Types#block-data), and it can be multiple block types separated by a comma, no space after. If the height is negative, it will check the blocks above you instead. |
 | `ownedbuffactive` | Passes if the entity has a buff spell active cast by the caster of this modifier. **ConditionVar** accepts an internal name of a buff spell. |
 | `ownedloopactive` | Checks if the target currently has a loop active that was cast by the caster in the spell specified in the **ConditionVar**. |
 | `oxygen` | Check's the entity's oxygen level using the **ConditionVar** format:  [`[operator]`](#operator)`[number]` |
 | `permission` | Passes if the player has the permission specified in **ConditionVar**. This passes anyway if they have the wildcard permission. |
+| `pathfinding` | Passes if the player is currently pathfinding with the GPS-PathFinder plugin. |
 | `pitch` | Checks the entity's pitch using the **ConditionVar** format:  [`[operator]`](#operator)`[number]` |
 | `playercount` | Checks the server's player count using the **ConditionVar** format:  [`[operator]`](#operator)`[number]` |
 | `playeronline` | Passes if an online player's username matches the **ConditionVar**. |
@@ -144,6 +151,7 @@ Some conditions don't require a condition variable. If they do it will be specif
 | `thundering` | Passes if the weather is currently "thunder" at the entity's location or the targeted location. |
 | `time` | Passes if time at the entity's location or the targeted location is within the range specified with **ConditionVar**'s format: `startTime-endTime` |
 | `underblock` | Passes if the entity or location is under a block. **ConditionVar** format: `block;height`. `block` refers to [block data](Other-Data-Types#block-data), and it can be multiple blocks separated by a comma, with no space after. |
+| `underwater` | Passes if the entity is underwater. |
 | `uptime` | Passes if the time in seconds since the server started is greater than the amount specified in **ConditionVar**. |
 | `variable` | Checks the player's variable using the **ConditionVar** format:  `[varName]`[`[operator]`](#operator)`[number/variableName]` |
 | `variablematches` | Passes if the player's value of the variable matches the value of the target's variable. The **ConditionVar** must be the variable name. |
@@ -185,7 +193,7 @@ When `[operator]` is mentioned in the **ConditionVar**, the following operators 
 | `continue` | If the condition fails to pass, no other modifiers for the spell will be processed. | None |
 | `cast` | If the condition passes, the spell specified in **Value** will be cast. | Internal Spell Name |
 | `castinstead` | If the condition passes, the spell specified in **Value** will be cast instead of this spell. | Internal Spell Name |
-| `variable` | If the condition passes, the variable modification specified in **Value** will be done. | [[VarMod\|Variable-Modification#variable-modifier-action]] |
+| `variable` | If the condition passes, the variable modification specified in **Value** will be done. Example: - variable test=1 variable test;=2 | [[VarMod\|Variable-Modification#variable-modifier-action]] |
 | `string` | If the condition passes, the string variable specified in **Value** will be set to the value also specified there. This action is a shorthand for: `variable stringVar;=newValue` | Format: `stringVar newValue`. |
 
 [Source Code](https://github.com/MomoPewpew/MagicSpells/blob/DvZ/core/src/main/java/com/nisovin/magicspells/castmodifiers/ModifierType.java)

@@ -12,6 +12,7 @@ This effect only works on the `projectile` effect position. The effect spawns an
 | `silent` | Defines the entity's silent state. | Boolean | false |
 | `gravity` | Defines the entity's gravity state. | Boolean | false |
 | `ai` | Defines the entity's AI state. | Boolean | true |
+| `riding` | Whether the entity spawns riding the caster. Recommended to use with position caster or buff. | Boolean | false |
 
 # Example:
 

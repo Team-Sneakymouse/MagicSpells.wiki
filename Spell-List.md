@@ -15,6 +15,7 @@
 * [Location Spell](LocationSpell)
 * [[Menu Spell]]
 * [Auto Pickup Spell](AutoPickup-Spell)
+* [Magic Item Menu Spell](MagicItemMenuSpell)
 * [Multi Spell](MultiSpell)
 * [Offhand Cooldown Spell](OffhandCooldownSpell)
 * [[Passive Spell]]
@@ -51,6 +52,10 @@
 
 ---
 # [Instant Spells:](Instant-Spell)
+## External:
+* [Warp Spell](WarpSpell)
+
+## Internal:
 * [Beam Spell](BeamSpell)
 * [Block Beam Spell](BlockBeamSpell)
 * [Cast At Mark Spell](CastAtMarkSpell)
@@ -84,6 +89,7 @@
 * [[Throw Block Spell]]
 * [Time Spell](TimeSpell)
 * [Unconjure Spell](UnconjureSpell)
+* [Undo Paste Spell](UndoPasteSpell)
 * [Variable Cast Spell](VariableCastSpell)
 * [[Velocity Spell]]
 * [[Wall Spell]]
@@ -110,6 +116,7 @@
 * [Carpet Spell](Targeted-Carpet-Spell)
 * [[Chain Spell]]
 * [Cleanse Spell](CleanseSpell)
+* [Clone Spell](CloneSpell)
 * [[Close Inventory Spell]]
 * [Collision Spell](CollisionSpell)
 * [[Combust Spell]]
@@ -127,6 +134,7 @@
 * [Entomb Spell](EntombSpell)
 * [Explode Spell](ExplodeSpell)
 * [Farm Spell](FarmSpell)
+* [Fill Spell](FillSpell)
 * [[Fireball Spell]]
 * [[Fly Spell]]
 * [Forcebomb Spell](Forcebomb-Spell)
@@ -156,8 +164,11 @@
 * [Projectile Modify Spell](ProjectileModifySpell)
 * [[Pulser Spell]]
 * [Regrow Spell](RegrowSpell)
+* [Remove Clones Spell](RemoveClonesSpell)
 * [Remove Marks Spell](RemoveMarksSpell)
+* [Remove Pulsers Spell](RemovePulsersSpell)
 * [Replace Spell](ReplaceSpell)
+* [Replace BlockData Spell](ReplaceBlockDataSpell)
 * [Resource Pack Spell](ResourcePackSpell)
 * [Rewind Spell](RewindSpell)
 * [Riptide Spell](RiptideSpell)
@@ -180,6 +191,8 @@
 * [Totem Spell](TotemSpell)
 * [Transmute Spell](TransmuteSpell)
 * [Tree Spell](TreeSpell)
+* [Undo Spell](UndoSpell)
+* [Update Clone Spell](UpdateCloneSpell)
 * [Vines Spell](VinesSpell)
 * [[Volley Spell]]
 * [[Zap Spell]]
@@ -217,6 +230,7 @@
 * [[Reflect Spell]]
 * [[Resist Spell]]
 * [[See Health Spell]]
+* [See Invisibility Spell](SeeInvisibilitySpell)
 * [[Spell Haste Spell]]
 * [[Stealth Spell]]
 * [Stone Vision Spell](Stonevision-Spell)

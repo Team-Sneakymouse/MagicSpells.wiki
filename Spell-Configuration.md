@@ -33,6 +33,7 @@ You can also make something called "mini spell config", but it's highly restrict
 | `always-granted` | If enabled, all players will be taught this spell. For more about permissions check [[this page\|Permissions]] of our wiki. | Boolean | false |
 | `permission-name` | It defaults to the internal spell name, but it can be changed to any string. Multiple spells can have the same `permission-name`. For more about permissions visit [[this page\|Permissions]]. | String | Internal spell name |
 | `incantations` | A list of strings that would cast the spell when sent in chat by a player. | String list | null |
+| `incantations-regex` | A list of regex patterns that would cast the spell when sent in chat by a player. | String list | null |
 | `description` | A string that would be sent to chat when using the Help spell. | String | null |
 | `broadcast-range` | Distance that spell messages are broadcast from the casting player to other players nearby. This option overwrites the default range specified in your `general.yml` file. | Integer | Defined in `general.yml` |
 | `effects` | Configuration section for [[Spell Effects]]. | Map |  |
@@ -43,6 +44,7 @@ You can also make something called "mini spell config", but it's highly restrict
 | `modifiers` | View further documentation on [[this page\|Modifiers]]. | String List | null |
 | `target-modifiers` | Conditions for the target to consider for the target handler. View further documentation on [[this page\|Modifiers]]. | String List | null |
 | `location-modifiers` | Conditions for the target location to consider for the target handler. View further documentation on [[this page\|Modifiers]]. | String List | null |
+| `modifiers-casted` | Like modifiers, but checked after a successful cast. Deny/Allow do the same thing as Stop/Continue. The cooldown, reagent and casttime actions do not work here since the spell has already been cast. | String List | null |
 | `variable-mods-cast` | Variables are modified for the caster whether the spell failed to cast or not. [[Learn how to modify variables here\|Variable-Modification#variable-mods-type]]. | String List | null |
 | `variable-mods-casted` | Variables are modified only if the spell is casted successfully. [[Learn how to modify variables here\|Variable-Modification#variable-mods-type]]. | String List | null |
 | `variable-mods-target` | Can be used in targeted spells to change variable values of targets. [[Learn how to modify variables here\|Variable-Modification#variable-mods-type]]. | String List | null |
@@ -59,14 +61,15 @@ You can also make something called "mini spell config", but it's highly restrict
 | `experience` | Amount of experience given to the caster upon successful cast. | Integer | 0 |
 | `spell-power-affects-range` | Defines if the range is affected by Spell Power. | Boolean | false |
 | `ignore-global-cooldown` | Ignores the cooldown set on `server-cooldown`. | Boolean | false |
-| `charges` | Defines how many times this spell can be casted before the cooldown is applied. | Integer | 0 |
-| `recharge-sound` | Plays the sound by defined on `charges` decrement at a constant volume and pitch value of 1. | String | null |
+| `charges` | (charges - 1) is the amount of times that this spell can still be cast when it is already on cooldown. | Integer | 0 |
+| ~~`recharge-sound`~~ | ~~Plays the sound by defined on `charges` decrement at a constant volume and pitch value of 1.~~ This config does nothing in the dvz branch, since charges no longer decrement one at a time. | String | null |
 | `prerequisites` | A list of spells that the caster is required to already know in order to **learn** this spell. | String List | null |
 | `replaces` | Define a list of spells that this spell would replace upon when it gets learned by the caster. | String List | null |
 | `precludes` | A list of spells the player can no longer **learn** if they know this spell. | String List | null |
 | `restrict-to-worlds` | List of worlds this spell would be restricted to. It would not be castable in any other world. | String List | null |
 | `sound-on-cooldown` | Plays the sound by defined if the spell is currently on cooldown, at a constant volume and pitch value of 1. | String | Defined in `general.yml` |
 | `sound-missing-reagents` | Plays the sound by defined if the caster is missing the reagents required, at a constant volume and pitch value of 1. | String | Defined in `general.yml` |
+| `bypass-dippgen` | Makes it so that the events that are called by this spell will be allowed by the DippGen permissions, even when the caster does not have the proper permissions. | Boolean | false |
 
 #### [**Back To Top**](#general-spell-options)
 ---
@@ -114,7 +117,7 @@ You can also make something called "mini spell config", but it's highly restrict
 | `interrupt-on-move` | If `cast-time` is defined above 0, this interrupts the cast-time for the spell when the player moves. The spell then fails to cast. | Boolean | true |
 | `interrupt-on-teleport` | Same as above, but this listens for any kind of teleport event to cancel the warm-up. | Boolean | true |
 | `interrupt-on-damage` | Same as above, but this listens for when the caster receives damage to cancel the warm-up. | Boolean | false |
-| `interrupt-on-cast` | Same as above, but this listens for whenever a spell is casted to cancel warm-up. | Boolean | true |
+| `interrupt-on-cast` | Same as above, but this listens for whenever a spell is casted to cancel warm-up. | Boolean | false |
 | `spell-on-interrupt` | Spell to cast if `cast-time` fails for the above mentioned reasons. | String | null |
 
 #### [**Back To Top**](#general-spell-options)

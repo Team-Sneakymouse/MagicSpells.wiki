@@ -16,7 +16,7 @@ Spawns items in different ways.
 | `pickup-delay` | If add-to-inventory is set to false, this will determine the pickup delay in server ticks. | 0 |
 | `required-slot` | Forces a conjured item to appear in this slot if "add-to-inventory" is set to true. Works even if other items are in the slot. | -1 |
 | `preferred-slot` | Forces a conjured item to appear in this slot, if "add-to-inventory" is set to true, and no other items are in the slot. | -1 |
-| `expiration` | Item expiration. | 0 |
+| `expiration` | Item expiration in miliseconds. | 0 |
 | `random-velocity` | If "add-to-inventory" is false and this is greater than 0, the item(s) will spawn with this velocity in a random direction. | 0 |
 | `offhand` | Whether or not the item should appear in the offhand slot if  "add-to-inventory" is set to true. | false |
 | `auto-equip` | Whether to attempt to automatically equip armor. This will not replace armor if the player is already wearing something. | false |
@@ -30,6 +30,7 @@ Spawns items in different ways.
 | `power-affects-quantity` | Whether the spell power affects the number of items dropped. | false |
 | `force-update-inventory` | Whether the spell should force an inventory update. | true |
 | `calculate-drops-individually` | If this is true, each drop will be handled individually, meaning its random chance will be calculated separately, and it will be possible for everything to drop.  If this is false, the drops will be handled together and it will assume that all of the changes add up to 100%, so only one of the items will drop. | true |
+| `save-conjurer-name` | Whether the name of the conjurer should be stored in the conjured item's NBT tags. If the conjured item does not stack, then this is always true. | false |
 | `items` | A list of item(s) that will be spawned. (See below for formatting information) | null |
 
 ## Item Formatting:

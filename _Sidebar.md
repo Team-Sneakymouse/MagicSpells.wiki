@@ -14,6 +14,7 @@
 * [[Spell List]]
 * [[Spell chaining]]
 * [[Cast arguments]]
+* [[Expression]]
 * [[Modifiers]]
 * [[Spell Effects]]
 * [[Variables]]

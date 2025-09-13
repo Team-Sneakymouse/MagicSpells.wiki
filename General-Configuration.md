@@ -20,6 +20,7 @@
 | `ignore-grant-perms-fake-value` | Defines if MagicSpells should ignore fake values of grant permissions while checking if a player's spellbook has a spell. | `true` |
 | `ignore-cast-perms` | Defines if a player can cast a spell. | `false` |
 | `enable-tempgrant-perms` | Defines if `tempgrant` permission should be enabled or not. | `true` |
+| `set-default-perm-names` | If this is `true`, then every spell that does not have a `permission-name` specified will generate default permission nodes based on its internal spell name. | `true` |
 | `separate-player-spells-per-world` | Whether to create separate spellbooks for a player per world. This would allow you to have different kinds of spell sets per world. | `false` |
 | `allow-cycle-to-no-spell` | The option to let players cycle to "no spell" on any bound item. | `false` |
 | `reverse-bow-cycle-buttons` | Defines if cycling spells while holding a bow should function with reverse buttons - left to cycle, right to cast. | `false` |

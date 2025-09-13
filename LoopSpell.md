@@ -20,6 +20,7 @@ Targeted spell. The LoopSpell allows for the caster to repeatedly cast spells at
 | `targeted` | If `true`, depending on `require-entity-target` and `point-blank`, the loop will target an entity or location. If `false`, spells will be cast without an entity or location target. | Boolean | `true` |
 | `point-blank` | If `true` and `require-entity-target`, the loop will target the initial location of the caster. | Boolean | `false` |
 | `stop-on-fail` | If `true`, if a spell fails to cast, the loop will stop. | Boolean | `false` |
+| `stop-on-success` | If `true`, if all spells succeed to cast, the loop will stop. | Boolean | `false` |
 | `pass-targeting`| If `true`, the spell's can-target list will be passed down to targeted entity spells in spells when casting. | Boolean | `true` |
 | `cancel-on-death` | If `true`, dying will cancel the loop. Will always cancel if targeting a non-player entity. | Boolean | `false` |
 | `require-entity-target` | If `true`, targets an entity for the loop. | Boolean | `false` |

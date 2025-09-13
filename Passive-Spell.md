@@ -4,6 +4,20 @@
 spell-class: ".PassiveSpell"
 ```
 
+# Example:
+
+```yml
+darkcloak:
+    spell-class: ".PassiveSpell"
+    triggers:
+        - ticks 20
+    spells:
+        - darkcloak_invis
+    modifiers:
+        - lightlevel <7 required
+```
+
+
 # Description:
 
 Passive spells are different from the rest of the spells in a way that they cannot be cast by the cast command, by cast items (clicking) or as sub-spells (by another spell like the Multi spell). Instead, Passive spells are considered as [main spells](Spell-chaining#main-spells) and they are only cast successfully when the listener listed in `triggers` happens. Only then will the Passive spell process its sub-spells listed in `spells`.
@@ -47,17 +61,21 @@ triggers:
 |---------------|-------------|------------|-------------|-------------------|---------------------|
 | `anvil` | Fires whenever a player puts an item in a slot of an anvil and attempts to repair it. | `(first) (second) (result)` where arguments can be `any` or an item with the [[Cast Items]] format. | `true` | `false` | `false` |
 | `blockbreak` | Fires whenever a player breaks a block. | Comma-separated list of block [materials](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html). | `true` | `false` | `true` |
+| `blockdamage` | Fires whenever an entity blocks incoming damage with a shield | `item1\|item2\|...` where `item` follows the [[Cast Items]] format. | `true` | `true` | `false` |
 | `blockplace` | Fires whenever a player places a block. | Comma-separated list of block [materials](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html). | `true` | `false` | `true` |
 | `buff` | Ensures the buff spells specified in `spells` are always active. | | `false` | `false` | `false` |
+| `conjureitem` | Fires whenever an entity conjures an item with a **ConjureSpell**. | `item1\|item2\|...` where `item` follows the [[Cast Items]] format. | `false` | `false` | `false` |
+| `chat` | Fires whenever a player sends a chat message. |  | `false` | `false` | `false` |
 | `craft` | Fires whenever a player crafts an item. | `item1\|item2\|...` where `item` can be in the [[Cast Items]] format. | `true` | `false` | `false` |
 | `death` | Fires whenever an entity dies. | | `false` | `false` | `false` |
+| `destroyitem` | Fires whenever a dropped item entity takes fatal damage to fire, fire_tick or lava. The caster is the person who dropped the item. | `item1\|item2\|...` where `item` follows the [[Cast Items]] format. | `true` | `false` | `true` |
 | `dismount` | Fires whenever the caster dismounts from an entity. | | `true` | `false` | `false` |
 | `dropitem` | Fires whenever a player drops an item. | `item1\|item2\|...` where `item` follows the [[Cast Items]] format. | `true` | `false` | `false` |
 | `enchant` | | `item1\|item2\|...` where `item` follows the [[Cast Items]] format. | `true` | `false` | `false` |
 | `entitytarget` | Fires when an entity targets another entity. | Pipe separated list of [target reasons](https://papermc.io/javadocs/paper/1.18/org/bukkit/event/entity/EntityTargetEvent.TargetReason.html). | `true` | `true` | `false` |
 | `enterbed` | Fires whenever a player enters a bed. | | `true` | `false` | `false` |
 | `equip/unequip` | Fires whenever a player equips or unequips their own armor. | `item1\|item2\|...` where `item` follows the [[Cast Items]] format. | `false` | `false` | `false` |
-| `fataldamage` | Fires whenever an entity is dealt fatal damage. | | `true` | `false` | `false` |
+| `fataldamage` | Fires whenever an entity is dealt fatal damage. | `item1\|item2\|...` (where `item` follows the [[Cast Items]] format). Among items you can put [damage causes](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html). | `true` | `false` | `false` |
 | `fish` | Fires whenever a player is fishing. | Comma separated list of [fishing states](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/player/PlayerFishEvent.State.html) or [entity types](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html). | `true` | `true` | `true` |
 | `foodlevelchange` | Fires whenever a player's food level changes. | `item1\|item2\|...` where `item` follows the [[Cast Items]] format. | `true` | `true` | `false` |
 | `gamemodechange` | Fires whenever a player's game mode changes. | Comma-separated list of [game modes](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/GameMode.html). | `true` | `false` | `false` |
@@ -77,6 +95,7 @@ triggers:
 | `leftclickblockcoord` | Fires whenever a player left-clicks a block at a specified location. | Semicolon-separated list of locations to listen to, with the format  `worldname,x,y,z`. | `true` | `false` | `true` |
 | `leftclickblocktype` | Fires whenever a player left-clicks a block. | Comma-separated list of block [materials](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html). | `true` | `false` | `true` |
 | `leftclickitem` | Fires whenever a player left-clicks. | `item1\|item2\|...` where `item` follows the [[Cast Items]] format. | `true` | `false` | `false` |
+| `loadcharacter` | Requires **SneakyCharacterManager**. Fires whenever a player loads a character. | `true` to only trigger when a characters save file is first created or `false` to only trigger when the characters save file already existed. Leave empty to trigger in both cases. | `true` | `false` | `false` |
 | `magicspellsloaded` | Fires whenever the plugin finishes loading. | | `false` | `false` | `false` |
 | `manachange` | Fires whenever a player's mana changes. | Comma-separated list of [mana change reasons](https://github.com/MomoPewpew/MagicSpells/blob/DvZ/core/src/main/java/com/nisovin/magicspells/mana/ManaChangeReason.java) | `true` | `false` | `false` |
 | `missarrow` | Fires whenever an entity misses an arrow shot. | `item1\|item2\|...` where `item` follows the [[Cast Items]] format. | `false` | `true` | `false` |
@@ -137,15 +156,3 @@ An event priority can be appended to your **TriggerVar**. This will let your ser
 
 
 
-# Example:
-
-```yml
-darkcloak:
-    spell-class: ".PassiveSpell"
-    triggers:
-        - ticks 20
-    spells:
-        - darkcloak_invis
-    modifiers:
-        - lightlevel <7 required
-```

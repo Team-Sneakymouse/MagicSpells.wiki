@@ -40,6 +40,10 @@ For a spell effect to load successfully, it needs to have at least a defined [`p
 | `forward-offset` | Same as above, but for the X-axis. | 0 |
 | `offset` | Vector offset instead of the above properties. Format: "x,y,z". | "0,0,0" |
 | `relative-offset` | Same as above, but it's relative. | "0,0,0" |
+| `add-pitch` | Adds pitch to the effect location. | "0.0" |
+| `add-yaw` | Adds yaw to the effect location. | "0.0" |
+| `set-pitch` | Sets the pitch of the location. | "0.0" |
+| `set-yaw` | Sets the yaw of the location. | "0.0" |
 | `modifiers` | [[Modifiers]] which determine whether the spell effect should be played or not. |  |
 | `location-modifiers` | Same as above but the conditions check location. |  |
 
@@ -117,3 +121,4 @@ The effect types that have a hyperlink include special options that are specific
 * [`effectlib`](Effectlib-Effect) - Plays the effect on `position` like normal.
 * `effectlibline` - Use this when you're using `position: line`.
 * `effectlibentity` - Use this effect when you want the effect to follow the entity while playing.
+* [`fontanimation`](FontAnimation-Effect) - Use this effect to play a titlebar animation using a resource pack font.

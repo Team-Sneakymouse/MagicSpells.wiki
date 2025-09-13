@@ -21,19 +21,27 @@ A targeted spell - replaces the targeted block.
 | `check-plugins` | Let plugins recognise the modification of this block by the player. | true |
 | `replace-random` | Should it replace blocks with random blocks from replace-with? | true |
 | `power-affects-radius` | Should spell power affect radius? | false |
+| `circle-shape` | Whether the horizontal radius of the AOE should be circular.  | Boolean | `false` |
+| `merge-block-data` | Should the new block take over some of the block data from the original block? This may prevent you from setting block data manually. | true |
+| `apply-physics` | Should a block update be forced when the replace occurs or is undone? | false |
 | `replace-blocks` | List of [blocks](Other-Data-Types#block-data) which can be replaced by other blocks. List `all` to allow all blocks. | null |
 | `replace-blacklist` | List of [blocks](Other-Data-Types#block-data) which are irreplaceable. | null |
-| `replace-with` | List of [blocks](Other-Data-Types#block-data) which should replace blocks from the `replace-blocks` list. | null |
+| `replace-with` | List of [blocks](Other-Data-Types#block-data) which should replace blocks from the `replace-blocks` list. Every entry in this list accepts a pipe-separated list of blocks, and uses % as a weighting sign. e.g. '5%dirt\|10%sand'. If 'same' is used as a block, the ReplaceSpell will do nothing. | null |
+| `affects-containers` | If the replace blocks is `all` and this is set to false, this spell will not affect containers. | false |
 
 # Example:
 
 ```yml
-replace:
+replaceSpell:
     spell-class: ".targeted.ReplaceSpell"
     point-blank: true
-    duration: 60
+    radius-up: 5
+    radius-down: 5 
+    radius-horiz: 5
+    replace-random: false
+    duration: 100
     replace-blocks: 
-        - grass_block
+        - sand
     replace-with:
-        - stone
+        - 1%dirt|1%stone|98%null
 ```

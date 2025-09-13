@@ -15,12 +15,14 @@ Targeted Spell. Make crops grow around the target location.
 | `crop-type` | The [crop type](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) to grow if the farmland is empty. | wheat |
 | `radius` | Radius of the growth. | 3 |
 | `growth` | Growth value. | 1 |
+| `requires-farmland` | If set to true, the growth spell will grow crops even if they are in illegal locations. | false |
 | `targeted` | If set to false, the growth location will be set to the player's current location. | false |
 | `grow-wart` | Whether the spell should grow warts. | false |
 | `grow-wheat` | Whether the spell should grow wheat. | true |
 | `grow-carrots` | Whether the spell should grow carrots. | true |
 | `grow-potatoes` | Whether the spell should grow potatoes. | true |
 | `grow-beetroot` | Whether the spell should grow beetroot. | false |
+| `grow-pitcher-plants` | Whether the spell should grow pitcher crops. | true |
 
 # Spell Default:
 
