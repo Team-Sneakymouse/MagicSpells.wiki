@@ -27,6 +27,7 @@ A spell that opens a GUI with options.
 | `previous-page-item` | The item that is used to display the "Previous Page" button in auto-arrange mode. | |
 | `next-page-item` | The item that is used to display the "Next Page" button in auto-arrange mode. | |
 | `spacer-item` | The item that is shown in slot 51 in auto-arrange mode. Used to add UI elements or other tooltips. | |
+| `spells-on-drop` | [Sub-spell](Spell-chaining#sub-spells) casted if a specified magic item is dropped on a non-slot, or shift-clicked into the inventory. This is a configuration section with magic item names as keys and spell names as values. |
 
 ## Option configuration:
 
@@ -114,4 +115,45 @@ Menu:
             spells-on-drop:
                 item1: test1
                 paladin-runeblade: test2
+```
+
+```yaml
+Menu:
+    spell-class: ".MenuSpell"
+    bypass-normal-cast: false
+    min-rows: 4
+    stay-open-non-option: false
+    spells-on-drop:
+        item2: 3
+        paladin-runeblade: 4
+    options:
+        option1:
+            slot: "%var:chance:0%"
+            item: stone
+            quantity: "%var:chance:0%"
+            stay-open: true
+            spell: 1
+        option2:
+            slot: 1
+            item: stone
+            quantity: "3+1+1"
+            stay-open: true
+            spell: 2
+            spells-on-drop:
+                item1: 1
+                paladin-runeblade: 2
+        option3:
+            slot: 5
+            item: stone
+            quantity: 1
+            stay-open: true
+            spell: 3
+        option4:
+            slots:
+                - 10
+                - 12
+            item: dirt
+            quantity: 1
+            stay-open: true
+            spell: 4
 ```
