@@ -23,6 +23,7 @@ Targeted spell. This spell causes major destruction at the target location by th
 | `power-affects-radius` | Should spell power affect radius? | `false` |
 | `block-types-to-throw` | A list of [block materials](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) to throw. If this is not defined, it will throw all solid blocks except bedrock. | `null` |
 | `block-types-to-remove` | A list of [block materials](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) to remove completely. If this is not defined, it will remove all non-solid blocks. | `null` |
+| `block-types-to-ignore` | A list of [block materials](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) to ignore. | `null` |
 | `affects-containers` | If this is false and no material types are specified, this spell will not affect containers. | `false` |
 
 # Example:
