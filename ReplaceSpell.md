@@ -24,6 +24,7 @@ A targeted spell - replaces the targeted block.
 | `circle-shape` | Whether the horizontal radius of the AOE should be circular.  | Boolean | `false` |
 | `merge-block-data` | Should the new block take over some of the block data from the original block? This may prevent you from setting block data manually. | true |
 | `apply-physics` | Should a block update be forced when the replace occurs or is undone? | false |
+| `check-is-supported` | Should a check be made for whether the location is a valid position for this block? | apply-physics |
 | `replace-blocks` | List of [blocks](Other-Data-Types#block-data) which can be replaced by other blocks. List `all` to allow all blocks. | null |
 | `replace-blacklist` | List of [blocks](Other-Data-Types#block-data) which are irreplaceable. | null |
 | `replace-with` | List of [blocks](Other-Data-Types#block-data) which should replace blocks from the `replace-blocks` list. Every entry in this list accepts a pipe-separated list of blocks, and uses % as a weighting sign. e.g. '5%dirt\|10%sand'. If 'same' is used as a block, the ReplaceSpell will do nothing. | null |
