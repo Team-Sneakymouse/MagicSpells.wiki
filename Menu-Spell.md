@@ -44,6 +44,8 @@ A spell that opens a GUI with options.
 | `spell-middle` | [Sub-spell](Spell-chaining#sub-spells) casted if item is middle mouse clicked. |
 | `spell-sneak-left` | [Sub-spell](Spell-chaining#sub-spells) casted if item is left clicked while sneaking. |
 | `spell-sneak-right` | [Sub-spell](Spell-chaining#sub-spells) casted if item is right clicked while sneaking. |
+| `spell-drop` | [Sub-spell](Spell-chaining#sub-spells) casted if the item drop hotkey is pressed while hovering over the item. |
+| `spell-swap` | [Sub-spell](Spell-chaining#sub-spells) casted if the swap hands hotkey is pressed while hovering over the item. |
 | `spells-on-drop` | [Sub-spell](Spell-chaining#sub-spells) casted if a specified magic item is dropped on the item. This is a configuration section with magic item names as keys and spell names as values. |
 | `power` | The spell power of the clicked spell. |
 | `stay-open` | Defaults to `false`. Determines whether the menu should stay open when an item is clicked. The menu is reopened (refreshed) if the item clicked cast a spell which was cast successfully. If it didn't cast successfully, it doesn't close the menu. |
