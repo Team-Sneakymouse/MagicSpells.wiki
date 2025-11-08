@@ -46,6 +46,7 @@ For a spell effect to load successfully, it needs to have at least a defined [`p
 | `set-yaw` | Sets the yaw of the location. | "0.0" |
 | `modifiers` | [[Modifiers]] which determine whether the spell effect should be played or not. |  |
 | `location-modifiers` | Same as above but the conditions check location. |  |
+| `special-effect-interval` | An effect-specific override for the spell configuration `special-effect-interval`. Currently only works for the [Particle Projectile Spell](Particle-Projectile-Spell) |  |
 
 ## Effect Positions (and their options):
 
