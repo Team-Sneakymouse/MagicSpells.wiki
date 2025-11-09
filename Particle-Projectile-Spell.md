@@ -48,6 +48,7 @@ Fires a projectile that aims to hit a target with spells. You can configure it t
 | `height-from-surface` | If `hug-surface` is true, this controls how high off the ground the projectile is. | Float | `0.6` |
 | `hug-surface` | Whether this projectile should hug the surface rather than follow an arc. If this is true, the `projectile-gravity` will be ignored. | Boolean | `false` |
 | `controllable` | If set to true, the projectile will follow your cursor's direction | Boolean | `false` |
+| `sneak-inverts-direction` | If set to true and the projectile is controllable, the projectile will gravitate back to the caster while sneaking. | Boolean | `false` |
 | `change-pitch` | If set to false, the projectile's start location will set its pitch to 0 | Boolean | `true` |
 | `hit-self` | Whether the projectile should hit the caster. | Boolean | `false` |
 | `hit-ground` | Whether the projectile should trigger the spell upon running into the ground. | Boolean | `true` |
