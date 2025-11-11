@@ -16,12 +16,12 @@ The variable name (`varName`) should follow a naming convention:
 
 | Option | Description | Variable Type | Default Value |
 |---|---|---|---|
-| `type` | Defines the information the variable can contain. Valid types: [`global`](#global-type), [`player`](#player-type), [`globalstring`](#globalstring-type), [`playerstring`](#playerstring-type), [`distancetolocation`](#distancetolocation-type), and [`squareddistancetolocation`](#squareddistancetolocation-type). | String | global |
+| `type` | Defines the information the variable can contain. Valid types: [`global`](#global-type), [`player`](#player-type), [`globalstring`](#globalstring-type), [`playerstring`](#playerstring-type), [`character`](#character-type), [`characterstring`](#characterstring-type), [`distancetolocation`](#distancetolocation-type), and [`squareddistancetolocation`](#squareddistancetolocation-type). | String | global |
 | `permanent` | Defines if this variable's value should be saved during reloads/restarts. | Boolean | `true` |
 | `log-in-coreprotect` | Defines whether changes to this variable are logged as command usage in Coreprotect. | Boolean | `true` |
-| `scoreboard-title` | If not defined, this feature will remain being disabled. The scoreboard feature only works for `player` type variables. Now supports color codes. | String | "" |
+| `scoreboard-title` | If not defined, this feature will remain being disabled. The scoreboard feature only works for `player` and `character` type variables. Now supports color codes. | String | "" |
 | `scoreboard-position` | Defines the position of the scoreboard display. Valid positions: `sidebar`, `nameplate`, or `playerlist`. | String | "" |
-| `exp-bar` | Defines whether to display this variable on the experience bar. This does not modify the real experience. The feature only works for `global` and `player` variable types. | Boolean | `false` |
+| `exp-bar` | Defines whether to display this variable on the experience bar. This does not modify the real experience. The feature only works for `global`, `player`, and `character` variable types. | Boolean | `false` |
 | `boss-bar` | If anything is defined here, the variable value will be displayed as the progress of a boss bar. This can be a boss bar title (string), or a [**BossBar**](#bossbar-configuration) configuration section (map). | String or Section | null |
 
 #### BossBar configuration:
@@ -64,6 +64,50 @@ The `player` variable type is bound to players. All other properties of this var
 ---
 #### `playerstring` type
 The `playerstring` is player-bound. All other properties are shared with the [`globalstring` variable type](#globalstring-type).
+
+---
+#### `character` type
+* The `character` variable type is bound to individual characters when using the **SneakyCharacterManager** plugin.
+* Each character a player creates will have its own independent value for this variable.
+* **Requires:** SneakyCharacterManager plugin must be installed and enabled. If not available, MagicSpells will print an error and refuse to load the variable.
+* The Java variable type of this variable is Double.
+* All other properties are shared with the [`player` variable type](#player-type).
+* **Storage:** Character variables are stored in player files (`PLAYER_<uuid>.txt`) using composite keys: `varName:characterUUID=value`
+
+**Example configuration:**
+```yaml
+character_level:
+  type: character
+  default: 1
+  min: 1
+  max: 100
+  permanent: true
+  boss-bar:
+    title: "Level"
+    color: GREEN
+```
+
+**How it works:**
+- Automatically resolves the player's active character using the SneakyCharacterManager API
+- When a player switches characters, variable values automatically switch
+- Each character maintains completely independent values
+- Uses reflection for soft dependency (no hard dependency on SneakyCharacterManager)
+
+---
+#### `characterstring` type
+* The `characterstring` variable type is bound to individual characters when using the **SneakyCharacterManager** plugin.
+* Each character a player creates will have its own independent string value.
+* **Requires:** SneakyCharacterManager plugin must be installed and enabled.
+* The Java variable type of this variable is String.
+* All other properties are shared with the [`character` variable type](#character-type).
+
+**Example configuration:**
+```yaml
+character_class:
+  type: characterstring
+  default-value: "Novice"
+  permanent: true
+```
 
 ---
 #### `distancetolocation` type
