@@ -24,7 +24,7 @@ Spell used to drain resources from the target.
 | `show-spell-effect` | Whether to show the animated smoke moving from target to caster. | Boolean | `true` |
 | `avoid-damage-modification` | Whether the damage of this spell shouldn't be modified by any spells. | Boolean | `true` |
 | `spell-on-animation` | [Sub-spell](Spell-chaining#sub-spells) to cast when the animation reaches the caster. | String | Empty |
-| `damage-type` | Defines the [damage cause](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html) of this spell. | String | `ENTITY_ATTACK` |
+| `damage-type` | Defines the [damage cause](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html) of this spell. | String | `MAGIC` |
 
 # Example:
 ```yaml

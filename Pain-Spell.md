@@ -13,7 +13,7 @@ Damage spell that deals direct damage to the target.
 | Option | Description | Variable Type | Default Value |
 |---|---|---|---|
 | `spell-damage-type` | This is a custom damage type which can be used together with the resist spell. It's very optional. | String | Empty |
-| `damage-type` | Defines the [damage cause](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html) of this spell. | String | `ENTITY_ATTACK` |
+| `damage-type` | Defines the [damage cause](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html) of this spell. | String | `MAGIC` |
 | `damage` | How much damage should be dealt to. | Float | `4` |
 | `ignore-armor` | Whether or not the spell should ignore armor that the target is wearing, ignores resistance as well. | Boolean | `false` |
 | `check-plugins` | Checks if plugins are enabled for certain things. | Boolean | `true` |

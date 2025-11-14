@@ -18,7 +18,7 @@ A targeted spell that deals damage over time to a specified target.
 | `damage` | Defines the amount of damage per hit. | Float | `2` |
 | `prevent-knockback` | Defines if the spell should cause knockback. | Boolean | `false` |
 | `spell-damage-type` | This is a custom damage type which can be used together with the resist spell. It's very optional. | String | Empty |
-| `damage-type` | Defines the [damage cause](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html) of this spell. | String | `ENTITY_ATTACK` |
+| `damage-type` | Defines the [damage cause](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html) of this spell. | String | `MAGIC` |
 
 # Example:
 
