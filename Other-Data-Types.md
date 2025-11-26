@@ -39,8 +39,18 @@ attributes:
 
 * Costs represent a string list of reagents of the spell.
 * Follows format: `<type> <data>`
-* `type` can be: `health`, `mana`, `hunger`, `experience`, `levels`, `variable`, `durability`, or `money` (if Vault plugin is present).
+* `type` can be: `health`, `mana`, `hunger`, `experience`, `levels`, `variable`, `durability`, `money` (if Vault plugin is present), or `itementity`.
 * For `type` `durability` a specific magic item can be specified after the amount. This will cause it to check that magic item in your inventory, instead of substract durability from your main hand.
+* For `type` `itementity` the format is:  
+  `itementity <itemName> [amount] [radius] [blockMaterial] [distance]`  
+  where:
+  * `itemName` is a required [[Cast Items]] identifier (magic item name or inline item data).
+  * `amount` is the total number of matching items required across all nearby item entities (defaults to `1`).
+  * `radius` is the search radius around the caster in blocks (defaults to `3`).
+  * `blockMaterial` (optional) is a block type; only item entities standing in or near this block type are counted.
+  * `distance` (optional, integer, default `0`) controls how far to search vertically for `blockMaterial` from the item's block:  
+    * `>= 0`: look from the item’s block downwards up to `distance` blocks.  
+    * `< 0`: look from the item’s block upwards up to `abs(distance)` blocks.
 * `data` for all types should be the quantity required (double value, 1 by default), except for `variable` where it should be the variable name before quantity. (e.g. `variable varName 10`)
 * You can also require items as costs. Format for that is `<item> <quantity>`, where `item` should follow [[Cast Items]] format, and quantity is 1 by default.
 * Multiple costs can be specified on the same line, with pipe separators ('|'). This is an "or" statement.
