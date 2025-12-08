@@ -44,6 +44,7 @@ Targeted Spell. Spawns an entity at the targeted location.
 | `allow-spawn-in-midair` | Can the mob spawn in midair? | false |
 | `nameplate-formatting` | Allow nameplate formatting? | false |
 | `set-owner` | If the entity is tameable, the caster will be its owner. | false |
+| `toggle` | Whether every second cast should remove the entities from the last cast instead. | false |
 | `attack-spell` | [Sub-spell](Spell-chaining#sub-spells) which is casted when the mob attacks. | "" |
 | `spell-on-spawn` | [Sub-spell](Spell-chaining#sub-spells) which is casted when the mob spawns. | "" |
 | `spell-on-death` | [Sub-spell](Spell-chaining#sub-spells) which is casted when the mob dies. | "" |
