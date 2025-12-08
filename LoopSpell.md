@@ -4,6 +4,22 @@
 spell-class: ".targeted.LoopSpell"
 ```
 
+# Example:
+
+```yaml
+crime-darkarts-loop:
+    spell-class: ".targeted.LoopSpell"
+    delay: 100
+    duration: 6000
+    interval: 80
+    require-entity-target: false
+    cancel-on-death: true
+    point-blank: false
+    targeted: false
+    spells: 
+        - crime-darkarts-projectile(mode=FULL)
+```
+
 # Description:
 
 Targeted spell. The LoopSpell allows for the caster to repeatedly cast spells at either a target, the target's location or their own location for some duration of time and a certain amount of iterations. The `LoopSpell` can also be used without a target or location if the `targeted` option is set to `false`.
@@ -41,21 +57,6 @@ Targeted spell. The LoopSpell allows for the caster to repeatedly cast spells at
 | `loop-target-modifiers` | List of target [[modifiers]] checked at the beginning of each iteration of the loop. Checked after `variable-mods-loop` and `variable-mods-target-loop` are performed. | String List | `null` |
 | `loop-location-modifiers` | List of location [[modifiers]] checked at the beginning of each iteration of the loop. Checked after `variable-mods-loop` and `variable-mods-target-loop` are performed. | String List | `null` |
 
-# Example:
-
-```yaml
-#Strikes targeted entity with lightning for up to 200 ticks (10 seconds)
-#If the entity dies before the duration of the LoopSpell ends, the loop will cancel.
-PerpetualLightning:
-    spell-class: ".targeted.LoopSpell"
-    delay: 10
-    duration: 200
-    require-entity-target: true
-    cancel-on-death: true
-    str-fade-self: "The foe has been slain, thus the lightning strikes cease."
-    spells: 
-        - lightning
-```
 
 ## Variable Example:
 
