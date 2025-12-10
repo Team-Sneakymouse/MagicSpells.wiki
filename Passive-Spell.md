@@ -92,6 +92,7 @@ triggers:
 | `inventoryopen` | Fires whenever a player opens an inventory (excluding the player's inventory). | Comma-separated list of valid inventory names. | `true` | `false` | `false` |
 | `join` | Fires whenever a player logs in to the server. | | `false` | `false` | `false` |
 | `jump` | Fires whenever an entity jumps. Cancelling the jump causes the entity to be teleported back to the location it jumped from. Teleport is not visible to players, but if the event is triggered by a player, it will be visible to the jumping player. | | `true` | `false` | `false` |
+| `mountjump` | Fires whenever a horse jumps. The caster will be all the riders of the horse, not the horse itself. | | `true` | `false` | `false` |
 | `kill` | Fires whenever a player kills an entity. | Comma-separated list of entity types that can activate this passive trigger (should instead the use option `can-trigger`). | `true` | `true` | `false` |
 | `leavebed` | Fires whenever a player leaves a bed. | `true` | `false` | `false` |
 | `leftclickblockcoord` | Fires whenever a player left-clicks a block at a specified location. | Semicolon-separated list of locations to listen to, with the format  `worldname,x,y,z`. | `true` | `false` | `true` |
