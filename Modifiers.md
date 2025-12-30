@@ -112,6 +112,7 @@ Some conditions don't require a condition variable. If they do it will be specif
 | `onfire` | Passes if the entity is presently on fire. |
 | `onground` | Passes if the entity is on the ground. |
 | `onleash` | Passes if the entity is leashed. |
+| `holdinglead` | Passes if the entity is leading another entity. |
 | `onsameteam` | Passes if the player is in the same scoreboard team as the targeted player. |
 | `onteam` | Passes if the player is in the scoreboard team that matches **ConditionVar**. |
 | `openslots` | Check the player's empty inventory slots using the **ConditionVar** format:  [`[operator]`](#operator)`[number]` |
