@@ -33,6 +33,7 @@ Based on the trigger specified the sub-spells cast are able to target entities t
 | `chance` | The likelihood that the passive spell will cast its sub-spells. | `100` |
 | `cooldown-per-subject` | A cooldown in seconds that applies to the specific triggering player and subject. This is not yet implemented for every possible trigger type. | `0` |
 | `server-cooldown-per-subject` | A cooldown in seconds that applies to the specific subject for the entire server. This is not yet implemented for every possible trigger type. | `0` |
+| `charges-per-subject` | The amount of times that a spell can be cast before the cooldown locks you out of it. | `0` |
 | `delay` | The amount of time in ticks the passive spell will wait before casting spells. | -1 |
 | `can-trigger` | [Target list](Valid-Target-List#mixed) | `players` |
 | `ignore-cancelled` | Even if the trigger was cancelled, for instance through other plugins, the passive spell's sub-spells will still be cast when enabled. | `true` |
