@@ -101,13 +101,13 @@ The data can be defined as a map or as a list of strings in the format `key:valu
 | `pdc` | Regular persistent data. These values are added when the item is created. |
 | `pdc-permanent` | Permanent persistent data. These values are part of the item's identity and are required for the item to be recognized. |
 
-The difference between `pdc` and `pdc-permanent` is that **permanent** values are essential to the item's identity. If a magic item is updated, permanent values will be corrected to match the configuration. Regular `pdc` values, however, are intended for variable data; they are added to the item upon creation and will be carried over during updates even if they are not defined in the new item's configuration. Their respective namespaced keys are 'magicspells:magicspellsdata_\<key\>' and 'magicspells:magicspellspaermanentdata_\<key\>'.
+The difference between `pdc` and `pdc-permanent` is that **permanent** values are essential to the item's identity. If a magic item is updated, permanent values will be corrected to match the configuration. Regular `pdc` values, however, are intended for variable data; they are added to the item upon creation and will be carried over during updates even if they are not defined in the new item's configuration. Their respective namespaced keys are 'magicspells:magicspellsdata_\<key\>' and 'magicspells:magicspellspermanentdata_\<key\>'.
 
 ```yml
 paladin-runeblade:
     type: music_disc_cat
     custom-model-data: 2
-    name: "&6Greater Runebladeeeee"
+    name: "&6Greater Runeblade"
     pdc-permanent:
         store_value_currency: "gold"
         store_value_amount: "50"
