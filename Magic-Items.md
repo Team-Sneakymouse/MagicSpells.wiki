@@ -90,6 +90,32 @@ magic-items:
 
 Would only match redstone items that do **not** have a custom name, lore or enchantments.
 
+#### Persistent Data
+
+Persistent data can be added to magic items using the `pdc` and `pdc-permanent` options. These options define custom data stored on the item's Persistent Data Container (PDC). All values are stored as strings.
+
+The data can be defined as a map or as a list of strings in the format `key:value`.
+
+| Option | Description |
+|---|---|
+| `pdc` | Regular persistent data. These values are added when the item is created. |
+| `pdc-permanent` | Permanent persistent data. These values are part of the item's identity and are required for the item to be recognized. |
+
+The difference between `pdc` and `pdc-permanent` is that **permanent** values are essential to the item's identity. If a magic item is updated, permanent values will be corrected to match the configuration. Regular `pdc` values, however, are intended for variable data; they are added to the item upon creation and will be carried over during updates even if they are not defined in the new item's configuration. Their respective namespaced keys are 'magicspells:magicspellsdata_\<key\>' and 'magicspells:magicspellspaermanentdata_\<key\>'.
+
+```yml
+paladin-runeblade:
+    type: music_disc_cat
+    custom-model-data: 2
+    name: "&6Greater Runebladeeeee"
+    pdc-permanent:
+        store_value_currency: "gold"
+        store_value_amount: "50"
+    pdc:
+        uses_remaining: "50"
+        is_cursed: "false"
+```
+
 ### Specific Configuration Options
 
 #### Items with Durability
