@@ -109,7 +109,7 @@ paladin-runeblade:
     custom-model-data: 2
     name: "&6Greater Runeblade"
     pdc-permanent:
-        store_value_currency: "gold"
+        store_value_currency: "money-gold"
         store_value_amount: "50"
     pdc:
         uses_remaining: "50"
