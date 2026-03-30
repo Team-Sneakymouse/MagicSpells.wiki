@@ -1,7 +1,13 @@
 # Description
 
-* These spells have no exclusive configuration options but can be used in a variety of ways because of that.
+* These spells have very few exclusive configuration options but can be used in a variety of ways because of that.
 * For example, using the `instant_dummy` spell to change [[variables]].
+
+# Configuration Options:
+
+| Option | Description | Default Value |
+|---|---|---|
+| `require-entity-target` | Whether this spell requires the caster to target an entity. This is only on the targeted dummy spell. | true |
 
 ## Variable Example:
 ```yaml
