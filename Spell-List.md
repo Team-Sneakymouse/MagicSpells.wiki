@@ -146,8 +146,9 @@
 * [Hold Right Spell](HoldRightSpell)
 * [Homing Missile Spell](HomingMissileSpell)
 * [Homing Projectile Spell](HomingProjectileSpell)
-* [[Levitate Spell]]
-* [[Lightning Spell]]
+* [Levitate Spell](LevitateSpell)
+* [Lightning Spell](LightningSpell)
+* [Location Variable Spell](LocationVariableSpell)
 * [Loop Spell](LoopSpell)
 * [Magic Bond Spell](MagicBondSpell)
 * [[Materialize Spell]]

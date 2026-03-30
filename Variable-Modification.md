@@ -24,6 +24,11 @@ variable-mods-<type>:
     . . .
 ```
 
+## `variable-mod-location`
+* This option is available in spells that target a location (e.g. `ExplodeSpell`, `TargetedLocationSpell`).
+* It modifies the variable value at the targeted block location.
+* The format is the same as `variable-mods-<type>`.
+
 
 
 ## /ms variable modify

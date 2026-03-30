@@ -16,7 +16,7 @@ The variable name (`varName`) should follow a naming convention:
 
 | Option | Description | Variable Type | Default Value |
 |---|---|---|---|
-| `type` | Defines the information the variable can contain. Valid types: [`global`](#global-type), [`player`](#player-type), [`globalstring`](#globalstring-type), [`playerstring`](#playerstring-type), [`character`](#character-type), [`characterstring`](#characterstring-type), [`distancetolocation`](#distancetolocation-type), and [`squareddistancetolocation`](#squareddistancetolocation-type). | String | global |
+| `type` | Defines the information the variable can contain. Valid types: [`global`](#global-type), [`player`](#player-type), [`globalstring`](#globalstring-type), [`playerstring`](#playerstring-type), [`character`](#character-type), [`characterstring`](#characterstring-type), [`locationvariable`](#locationvariable-type), [`locationstringvariable`](#locationstringvariable-type), [`distancetolocation`](#distancetolocation-type), and [`squareddistancetolocation`](#squareddistancetolocation-type). | String | global |
 | `permanent` | Defines if this variable's value should be saved during reloads/restarts. | Boolean | `true` |
 | `log-in-coreprotect` | Defines whether changes to this variable are logged as command usage in Coreprotect. | Boolean | `true` |
 | `scoreboard-title` | If not defined, this feature will remain being disabled. The scoreboard feature only works for `player` and `character` type variables. Now supports color codes. | String | "" |
@@ -108,6 +108,21 @@ character_class:
   default-value: "Novice"
   permanent: true
 ```
+
+---
+#### `locationvariable` type
+* The `locationvariable` type stores numeric values associated with specific block-level regions.
+* Regions are typically defined at runtime using a [[Location Variable Spell]].
+* The Java variable type is Double.
+* All other properties are shared with the [`global` variable type](#global-type).
+* **Storage:** Data is saved to `vars/LOC_varname.txt` in `world,x,y,z=value` format.
+
+---
+#### `locationstringvariable` type
+* The `locationstringvariable` type stores string values associated with specific block-level regions.
+* The Java variable type is String.
+* All other properties are shared with the [`globalstring` variable type](#globalstring-type).
+* **Storage:** Data is saved to `vars/LOC_varname.txt` in `world,x,y,z=value` format.
 
 ---
 #### `distancetolocation` type
