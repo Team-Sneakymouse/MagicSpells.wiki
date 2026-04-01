@@ -16,6 +16,9 @@ The **LocationVariableSpell** is a targeted location spell that allows you to de
 | `height-up` | (Cylinder only) How many blocks the cylinder extends upwards from the target. | Int | 0 |
 | `height-down` | (Cylinder only) How many blocks the cylinder extends downwards from the target. | Int | 0 |
 
+## Overlapping Regions:
+If a newly defined region overlaps with an existing region for the *same variable*, the new region will subsume the overlapping blocks. The old region will be updated to exclude those blocks, or removed entirely if no blocks remain.
+
 ## Examples:
 
 ### Definining a Cuboid Region:
@@ -44,5 +47,83 @@ set_forest:
     height-down: 2
 ```
 
-### Overlapping Regions:
-If a newly defined region overlaps with an existing region for the *same variable*, the new region will subsume the overlapping blocks. The old region will be updated to exclude those blocks, or removed entirely if no blocks remain.
+### Storing cauldron contents:
+```yaml
+variables:
+    charges_left:
+        type: location
+        min: 0
+        max: 8
+        default: 4
+        permanent: false
+    offset_y:
+        type: location
+        min: -1
+        max: 1
+        default: 0
+        permanent: false
+
+cauldron-main:
+    spell-class: ".targeted.PulserSpell"
+    helper-spell: false
+    total-pulses: 999999
+    interval: 20
+    max-distance: 9999
+    block-type: cauldron
+    only-count-on-success: true
+    cap-per-player: 999
+    spells-on-place:
+        - LocationVariableSpell-charges
+        - LocationVariableSpell-offsetY
+    spells-on-right-click:
+        - decrement_variable(mode=FULL)
+    spells:
+        - blockDisplay
+
+blockDisplay:
+    spell-class: ".targeted.DummySpell"
+    helper-spell: false
+    effects:
+        fluid: 
+            position: target
+            effect: entity
+            offset: -0.4,-0.3,-0.4
+            rotation: 0
+            entity:
+                entity: block_display
+                block: light_blue_stained_glass
+                duration: 21
+                transformation:
+                    left-rotation: 0,0,0,1
+                    right-rotation: 0,0,0,1
+                    translation: '0,%locationvar:offset_y:1%,0'
+                    scale: 0.8,0.6,0.8
+
+LocationVariableSpell-charges:
+    spell-class: ".targeted.LocationVariableSpell"
+    helper-spell: false
+    variable: charges_left
+    value: 8
+    shape: cuboid
+    offset-x: 0
+    offset-y: 0
+    offset-z: 0
+
+LocationVariableSpell-offsetY:
+    spell-class: ".targeted.LocationVariableSpell"
+    helper-spell: false
+    variable: offset_y
+    value: 0
+    shape: cuboid
+    offset-x: 0
+    offset-y: 0
+    offset-z: 0
+
+decrement_variable:
+    spell-class: ".targeted.DummySpell"
+    helper-spell: false
+    require-entity-target: false
+    variable-mods-location:
+        - charges_left -1
+        - 'offset_y =0.0-((8-%locationvar:charges_left%)*(0.4/8))'
+```
