@@ -24,6 +24,7 @@ A targeted spell creates a block at the targeted location, which then casts spel
 | `spell-on-break` | [Sub-spell](Spell-chaining#sub-spells) the pulser should cast if it is broken. | "" |
 | `spells` | The [sub-spells](Spell-chaining#sub-spells) the pulser should cast. Must be able to target a radius or the ground. | null |
 | `spells-on-right-click` | The [sub-spells](Spell-chaining#sub-spells) that will be cast when the pulser is right-clicked. This will use up a pulse. | null |
+| `spells-on-place` | The [sub-spells](Spell-chaining#sub-spells) that will be cast when the pulser is placed. | null |
 | `str-at-cap` | String message for if the player has the maximum amount of pulsers out already. | "You have too many effects at once." |
 
 # Example:
