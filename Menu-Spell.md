@@ -20,7 +20,7 @@ A spell that opens a GUI with options.
 | `bypass-normal-cast` | If set to false, all sub-spells in all options will not be be cast as a [sub-spell](Spell-chaining#sub-spells), but as a [main spell](Spell-chaining#main-spells). By default, sub-spells are cast in [partial mode](Cast-arguments#mode), ignoring cooldowns and other things listed. Using this spell option ignores all other [cast arguments](Cast-arguments), and it is the equivalent of configuring all sub-spells to be cast in [full mode](Cast-arguments#mode). | true |
 | `bypass-normal-cast` | If set to false it will check for Reagents/Modifiers/Messages/Cooldowns. | true |
 | `filler` | An item to fill slots without items. Uses the [[Cast Items]] format. | null |
-| `stay-open-non-option` | If set to true, when empty slots or fillers are clicked, the menu will stay open. | false |
+| `stay-open-non-option` | If set to true, when empty slots or fillers are clicked, the menu will stay open. | true |
 | `min-rows` | If set to true, a menu with pre-set size will be created and filled. If false, the menu rows will automatically expand depending on if an item is located inside it or not. | false |
 | `options` | It's a section with  multiple [menu option](#option-configuration) sections. The key can be named whatever. |  |
 | `auto-arrange` | When this is true, the slot config on your options will be ignored and the menu is automatically squished into the smallest space (ignoring options that fail their modifiers). This also adds page buttons if the MenuSpell wants to show more than 50 options. | false |
