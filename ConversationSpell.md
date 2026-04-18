@@ -60,3 +60,19 @@ Conversation:
         timeout-seconds: 6
         escape-sequence: "Exit"
 ```
+```yaml
+item-pricegunGold-setprice:
+    spell-class: ".targeted.ConversationSpell"
+    target-self: true
+    conversation:
+        prefix: "§6§l[§bPrice Gun§3§l] §7"
+        local-echo: true
+        first-prompt:
+            prompt-type: regex
+            regexp: \d+
+            prompt-text: |
+                What would you like to set the price to?
+            variable-name: pricegunGold
+        timeout-seconds: 15
+        escape: ""
+```
