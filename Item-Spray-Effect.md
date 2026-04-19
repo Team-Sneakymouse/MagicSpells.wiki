@@ -9,6 +9,7 @@
 | `amount` | Defines the number of items to drop. | Integer | 15 |
 | `duration` | Defines the lifetime of the dropped items. | Integer | 10 |
 | `force` | Defines the spread of the dropped items. | Double | 1 |
+| `fake` | Whether to use NMS packets to spawn fake entities. | Boolean | true |
 
 ### Example:
 ```yaml
