@@ -1,4 +1,4 @@
-[Source Code](https://github.com/MomoPewpew/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spells/targeted/NovaSpell.java)
+[Source Code](https://github.com/Team-Sneakymouse/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spells/targeted/NovaSpell.java)
 
 ```yml
 spell-class: ".targeted.NovaSpell"

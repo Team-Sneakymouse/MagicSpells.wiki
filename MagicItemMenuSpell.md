@@ -1,4 +1,4 @@
-[Source Code](https://github.com/MomoPewpew/MagicSpells/blob/DvZ/core/src/main/java/com/nisovin/magicspells/spells/MagicItemMenuSpell.java)
+[Source Code](https://github.com/Team-Sneakymouse/MagicSpells/blob/DvZ/core/src/main/java/com/nisovin/magicspells/spells/MagicItemMenuSpell.java)
 
 ```yml
 spell-class: ".MagicItemMenuSpell"

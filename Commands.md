@@ -1,4 +1,4 @@
-[(Source code)](https://github.com/MomoPewpew/MagicSpells/blob/DvZ/core/src/main/java/com/nisovin/magicspells/commands/MagicCommand.java)
+[(Source code)](https://github.com/Team-Sneakymouse/MagicSpells/blob/DvZ/core/src/main/java/com/nisovin/magicspells/commands/MagicCommand.java)
 
 * __**<> required parameter**__
 * __**[] optional parameter**__

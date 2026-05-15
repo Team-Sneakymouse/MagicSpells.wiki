@@ -1,6 +1,6 @@
 **Description:** Spawns in a spray of items. The items cannot be picked up. They are removed after the defined duration.
 
-[Source Code](https://github.com/MomoPewpew/MagicSpells/blob/DvZ/core/src/main/java/com/nisovin/magicspells/spelleffects/effecttypes/ItemSprayEffect.java)
+[Source Code](https://github.com/Team-Sneakymouse/MagicSpells/blob/DvZ/core/src/main/java/com/nisovin/magicspells/spelleffects/effecttypes/ItemSprayEffect.java)
 
 ### Configuration:
 | Option | Description | Variable Type | Default Value |

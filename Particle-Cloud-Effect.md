@@ -1,6 +1,6 @@
 **Description:** Creates a 'cloud' of particles.
 
-[Source Code](https://github.com/MomoPewpew/MagicSpells/blob/DvZ/core/src/main/java/com/nisovin/magicspells/spelleffects/ParticleCloudEffect.java)
+[Source Code](https://github.com/Team-Sneakymouse/MagicSpells/blob/DvZ/core/src/main/java/com/nisovin/magicspells/spelleffects/ParticleCloudEffect.java)
 
 ### Configuration:
 | Option | Description | Default Value |

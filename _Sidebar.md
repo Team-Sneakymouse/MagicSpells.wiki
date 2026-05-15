@@ -1,5 +1,5 @@
 # General Links:
-* [Main Page](https://github.com/MomoPewpew/MagicSpells/wiki)
+* [Main Page](https://github.com/Team-Sneakymouse/MagicSpells/wiki)
 * [[YAML Guide]]
 * [[General Configuration]]
 * [[Mana Configuration]]
