@@ -33,7 +33,38 @@ Spawns items in different ways.
 | `save-conjurer-name` | Whether the name of the conjurer should be stored in the conjured item's NBT tags. If the conjured item does not stack, then this is always true. | false |
 | `omit-selected-slot` | Whether the player's main hand slot should be omitted as a valid inventory space. | false |
 | `soulbound` | Whether the conjured item(s) should be soulbound to the caster. | false |
+| `enchantments` | A list of enchantments applied to every conjured item. Format: `<enchantment> [level]`. Enchantment names are listed [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/enchantments/Enchantment.html). Level defaults to `1` if omitted. | null |
+| `safe-enchants` | If true, only valid enchantments for the item type are applied and levels are capped at the enchantment's maximum. If false, unsafe enchantments are used. | true |
+| `attributes` | A list of [attribute modifiers](Other-Data-Types#attributes) applied to every conjured item. Format: `<attribute> <value> [operation] [slot]`. | null |
 | `items` | A list of item(s) that will be spawned. (See below for formatting information) | null |
+
+## Enchantments:
+
+Enchantments use the same format as [[EnchantSpell]]:
+
+```yaml
+enchantments:
+    - sharpness 5
+    - unbreaking 3
+    - fire_aspect
+safe-enchants: true
+```
+
+## Attributes:
+
+Attributes use the same format as [[Magic Items]]:
+
+```yaml
+attributes:
+    - generic.attack_damage 5 add_number hand
+    - generic.max_health 4
+    - movement_speed 0.1 add_scalar
+```
+
+* `operation` defaults to `add_number` if omitted.
+* `slot` is optional and defaults to applying in all slots. Valid values are listed [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/inventory/EquipmentSlot.html).
+
+See [[Other-Data-Types#attributes]] for more details.
 
 ## Item Formatting:
 
@@ -59,7 +90,7 @@ A few examples:
 
 `TOME:tome:leap:1 = A tome that teaches the leap spell will drop`
 
-# Example:
+# Examples:
 
 ```yaml
 conjure:
@@ -81,4 +112,38 @@ conjure:
     add-to-inventory: false
     str-cost: free
     str-cast-self: You have conjured some potion reagents!
+```
+
+```yaml
+conjure_sword:
+    spell-class: ".instant.ConjureSpell"
+    name: Conjure Sword
+    add-to-inventory: true
+    safe-enchants: true
+    enchantments:
+        - sharpness 5
+        - unbreaking 3
+        - looting 2
+    attributes:
+        - generic.attack_damage 3 add_number hand
+        - generic.attack_speed -0.2 add_number hand
+    items:
+        - diamond_sword 1
+```
+
+```yaml
+conjure_boots:
+    spell-class: ".instant.ConjureSpell"
+    name: Conjure Boots
+    add-to-inventory: true
+    auto-equip: true
+    safe-enchants: false
+    enchantments:
+        - depth_strider 3
+        - soul_speed 3
+    attributes:
+        - generic.movement_speed 0.15 add_scalar feet
+        - generic.armor 2 add_number feet
+    items:
+        - netherite_boots 1
 ```
