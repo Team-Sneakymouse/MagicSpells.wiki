@@ -38,6 +38,7 @@ You can also make something called "mini spell config", but it's highly restrict
 | `broadcast-range` | Distance that spell messages are broadcast from the casting player to other players nearby. This option overwrites the default range specified in your `general.yml` file. | Integer | Defined in `general.yml` |
 | `effects` | Configuration section for [[Spell Effects]]. | Map |  |
 | `cost` | A string list of [reagents](Other-Data-Types#reagents) required for the spell to be cast. | String List | null |
+| `consume-from-bag-of-holding` | When `true` and [SneakyBagOfHolding](https://github.com/Team-Sneakymouse/SneakyBagOfHolding) is present, item costs may be taken from bag storage first, then the caster's inventory (mixed sources allowed). Only named magic items that are registered in the bag can come from storage. Soft dependency — ignored if the plugin is missing. | Boolean | false |
 | `cooldown` | Defines in seconds and it is applied post cast. It can be modified using the `cooldown` modifier action and the [[Modify Cooldown spell]]. `general.yml` includes an option that defines whether the cooldown is reset on plugin reload. It can also be reset using the command `/c resetcd` | Float | 0 |
 | `server-cooldown` | Same as above but the cooldown is applied to everyone on cast. | Float | 0 |
 | `shared-cooldowns` | Applies cooldown to the spell and to all spells defined in this spell list. | String List | null |
