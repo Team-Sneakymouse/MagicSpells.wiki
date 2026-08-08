@@ -23,6 +23,7 @@ Spawns items in different ways.
 | `stack-existing` | If true, conjured item(s) will be placed into existing stacks of the item. | true |
 | `gravity` | If "add-to-inventory" is false and this is set to false, the item(s) will be unaffected by gravity. | true |
 | `add-to-inventory` | If this is true, conjured items will be added directly to the caster's inventory.  If this is false, they will be dropped at the caster's feet. | false |
+| `add-to-bag-of-holding` | Soft dependency on [SneakyBagOfHolding](https://github.com/Team-Sneakymouse/SneakyBagOfHolding). When `true` and that plugin is present, conjured items that are registered in the bag and have **autopickup enabled** for the player go into bag storage first (capacity permitting), then any remainder uses ender chest / inventory / drop as configured. If the plugin is missing, this option is ignored. A full stack must fit across bag + other destinations (or be dropped when dropping is allowed); otherwise that item is not conjured and nothing is written to the bag for it. When at least one item is deposited to the bag, MagicSpells plays the same pickup feedback as bag autopickup (WITCH particles + the bag plugin's `settings.sounds.pickup` sound). | true |
 | `add-to-ender-chest` | Whether or not to add the conjured item(s) to the caster's ender chest. | false |
 | `ignore-max-stack-size` | Whether the spell should ignore max stack size for the conjured item. | false |
 | `power-affects-chance` | Whether the spell power affects the chance that items will drop. | true |
