@@ -6,7 +6,9 @@ spell-class: ".instant.UndoPasteSpell"
 
 # Description:
 
-Instant spell. Forces a premature expiration of the listed PasteSpell.
+Instant spell. Forces a premature expiration of the listed PasteSpell, restoring every temporary block from that paste (or the caster's pastes only). Unlike [[UndoSpell]], which undoes Altered Block Manager changes in a location radius, this spell targets an entire paste cast by paste name / player.
+
+Temporary PasteSpell changes are registered with the Altered Block Manager, so individual paste blocks can also be undone by UndoSpell if they fall within its radius.
 
 # Configuration Options:
 

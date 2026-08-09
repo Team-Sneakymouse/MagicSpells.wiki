@@ -6,7 +6,9 @@ spell-class: ".targeted.UndoSpell"
 
 # Description:
 
-A targeted spell that undoes ReplaceSpells and DestroySpells near a targeted location. This only affects spells that have a duration.
+A targeted spell that undoes temporary block changes registered with the Altered Block Manager near a location. This includes temporary effects from spells such as ReplaceSpell, DestroySpell, WallSpell, PulserSpell, ThrowBlockSpell, EntombSpell, BombSpell, MaterializeSpell, CarpetSpell, FireballSpell, PasteSpell, WalkwaySpell, LilywalkSpell, FrostwalkSpell, and similar temporary placers. Permanent block edits (duration / undo-delay of 0 with no other temporary tracking) are not affected.
+
+For undoing an entire PasteSpell cast at once (not a location radius), use [[UndoPasteSpell]] instead.
 
 # Configuration:
 
@@ -16,7 +18,7 @@ A targeted spell that undoes ReplaceSpells and DestroySpells near a targeted loc
 | `point-blank` | Should the spell search for changed blocks at the caster's location? | true |
 | `power-affects-radius` | Should the radius be affected by the spell's Power? | true |
 | `apply-physics` | Should a block update be forced when the change is undone? | true |
-| `spells` | Internal name of the spells. If left blanc, it will affect all spells. | null |
+| `spells` | Internal names of spells whose temporary changes to undo. If omitted or empty, all Altered Block Manager changes in the radius are undone. | null |
 
 # Example:
 

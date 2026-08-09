@@ -6,7 +6,7 @@ spell-class: ".targeted.CarpetSpell"
 
 # Description:
 
-Summon a carpet at the targeted block.
+Summon a carpet at the targeted block. When the carpet is temporary (`duration` > 0, `remove-on-touch`, or `spell-on-touch`), blocks are tracked by the Altered Block Manager and restored to their previous state on expire / touch / [[UndoSpell]], rather than always becoming air.
 
 # Configuration:
 
