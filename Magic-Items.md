@@ -80,6 +80,62 @@ magic-items:
 
 `colors` entries may be hex strings (`#RRGGBB` / `RRGGBB`) or RGB integers.
 
+#### Item Data Components
+
+Magic items support common modern Java [data components](https://minecraft.wiki/w/Data_component_format) as first-class options. These participate in magic-item matching/filters.
+
+| Option | Description | Type |
+|---|---|---|
+| `item-model` | Custom item model (`minecraft:item_model`). | Namespaced key string |
+| `tooltip-style` | Custom tooltip style. | Namespaced key string |
+| `rarity` | Item rarity (`common`, `uncommon`, `rare`, `epic`). | String |
+| `enchantable` | Enchantability value. | Integer |
+| `glider` | Whether the item grants gliding. | Boolean |
+| `max-damage` | Maximum durability. | Integer |
+| `food` | Food component section (`nutrition`, `saturation`, `can-always-eat`). | Map |
+| `use-cooldown` | Use cooldown section (`seconds`, optional `cooldown-group`). | Map |
+| `equippable` | Equippable section (`slot` required; optional `equip-sound`, `model`, `camera-overlay`, `dispensable`, `swappable`, `damage-on-hurt`). | Map |
+| `jukebox-playable` | Song key string, or section with `song` and optional `show-in-tooltip`. | String / Map |
+| `components` | Raw Minecraft item-component string (give-argument syntax), applied on top of other options. Useful for components without a first-class key. | String |
+
+```yml
+magic-items:
+    staff:
+        type: stick
+        item-model: magic:staff
+        rarity: epic
+        enchantable: 15
+        custom-model-data: "staff_fire"
+
+    snack:
+        type: apple
+        food:
+            nutrition: 4
+            saturation: 1.2
+            can-always-eat: true
+        use-cooldown:
+            seconds: 1.5
+            cooldown-group: magic:snack
+
+    cape:
+        type: paper
+        glider: true
+        equippable:
+            slot: chest
+            swappable: true
+
+    disc:
+        type: music_disc_cat
+        jukebox-playable: minecraft:precipice
+
+    # Escape hatch for any component Paper can parse:
+    fancy:
+        type: diamond_sword
+        components: '[item_model="magic:blade",rarity=epic]'
+```
+
+For fully arbitrary stacks (including components not listed above), `type: "external::spigot"` still works.
+
 #### Ignored Attributes
 Magic items can sometimes be used as item filters, such as in [modifiers conditions](Magic-Items#modifiers) and [passive triggers](Magic-Items#passive-triggers). Options that have been explicitly defined (and in the case of lists, not empty) are used when comparing an item matches a magic item. If the item has an attribute that differs from what is defined in an option, the item does not match the magic item. Options listed in `ignored-attributes` are ignored in this comparison. For example:
 ```yml
