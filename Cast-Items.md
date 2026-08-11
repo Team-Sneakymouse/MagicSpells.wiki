@@ -18,7 +18,7 @@ The cast-item format is very simple (JSON stringified): `itemType{itemData, item
 | `name` | Display name of the item. | String | `stone_sword{name:"God Sword"}` |
 | `amount` | Amount of the item. | Integer | `stone_sword{amount:2}` |
 | `durability` | Durability of the item. | Integer | `stone_sword{durability:10}` |
-| `customModelData` | Custom model data of the item. | Integer | `stone_sword{customModelData:20}` |
+| `customModelData` / `custom-model-data` | Custom model data of the item. Accepts a legacy integer, a string, a JSON string array, or a JSON object with `floats`, `strings`, `flags`, and `colors`. | Integer / String / Array / Object | `stone_sword{customModelData:20}` / `player_head{custom-model-data:"npc_merchant"}` |
 | `color` | Hex color of the item. | String | `leather_boots{color:#214365}` |
 | `potion` | Potion type of the item. | String | `potion{potion:mundane}` |
 | `title` | Title of the item. | String | `written_book{title:"Interesting Book"}` |
@@ -32,4 +32,6 @@ The cast-item format is very simple (JSON stringified): `itemType{itemData, item
 
 ```yaml
 diamond_sword{name:"&aGod Sword", amount:3, enchants:{ fire_aspect:1, smite:2, sharpness:3 }, lore:[Very, Strong, Sword]}
+player_head{custom-model-data:"npc_merchant"}
+stick{custom-model-data:{floats:[5],strings:["npc_merchant"],flags:[true],colors:["#FF00FF"]}}
 ```

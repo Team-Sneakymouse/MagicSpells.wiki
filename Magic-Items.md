@@ -38,7 +38,7 @@ When options specify a format, arguments indicated with angle brackets (`<>`) ar
 | `amount` | The amount of the item. | Integer | 1 |
 | `lore` | A list of strings representing the item's lore. Its capabilities are the same as above. | List | - |
 | `enchants` | A list of strings representing enchantments. Format: `<enchantment name> <level>`. | List | - |
-| `custom-model-data` | The item's custom model data. | Integer | 0 |
+| `custom-model-data` | The item's [custom model data](https://minecraft.wiki/w/Data_component_format#custom_model_data) component. Accepts a legacy integer, a string, a string list, or a full component object with `floats`, `strings`, `flags`, and `colors`. | Integer / String / List / Map | - |
 | `hide-tooltip` | Defines whether all the item's flags should be hidden. | Boolean | false |
 | `invisible-tooltip` | Defines whether the tooltip should be hidden. | Boolean | false |
 | `fake-glint` | Applies a fake enchantment glint to the item if it has no enchantments. | Boolean | false |
@@ -47,6 +47,38 @@ When options specify a format, arguments indicated with angle brackets (`<>`) ar
 | `attributes` | A list of strings representing [attribute modification](Other-Data-Types#attributes). | List | - |
 | `ignored-attributes` | As defined [here](Magic-Items#ignored-attributes). Can also be defined when using [Spigot's ItemStack serialization format](Magic-Items#spigots-itemstack-serialization-format). | List | - |
 | `blacklisted-attributes` | As defined [here](Magic-Items#blacklisted-attributes). Can also be defined when using [Spigot's ItemStack serialization format](Magic-Items#spigots-itemstack-serialization-format). | List | - |
+
+#### Custom Model Data
+
+`custom-model-data` maps to Minecraft's `minecraft:custom_model_data` component (1.21.4+). Legacy integer values still work and become a single float.
+
+| Form | Example | Result |
+|---|---|---|
+| Legacy integer | `custom-model-data: 5` | `floats: [5]` |
+| String | `custom-model-data: "npc_merchant"` | `strings: ["npc_merchant"]` |
+| String list | `custom-model-data: ["npc_merchant", "variant_a"]` | `strings: [...]` |
+| Full component | see below | floats / strings / flags / colors |
+
+```yml
+magic-items:
+    legacy-blade:
+        type: diamond_sword
+        custom-model-data: 5
+
+    npc-icon:
+        type: player_head
+        custom-model-data: "npc_merchant"
+
+    styled-item:
+        type: stick
+        custom-model-data:
+            floats: [5.0]
+            strings: ["npc_merchant"]
+            flags: [true]
+            colors: ["#FF00FF"]
+```
+
+`colors` entries may be hex strings (`#RRGGBB` / `RRGGBB`) or RGB integers.
 
 #### Ignored Attributes
 Magic items can sometimes be used as item filters, such as in [modifiers conditions](Magic-Items#modifiers) and [passive triggers](Magic-Items#passive-triggers). Options that have been explicitly defined (and in the case of lists, not empty) are used when comparing an item matches a magic item. If the item has an attribute that differs from what is defined in an option, the item does not match the magic item. Options listed in `ignored-attributes` are ignored in this comparison. For example:
