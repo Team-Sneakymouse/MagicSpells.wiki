@@ -23,7 +23,8 @@ block: "quartz_stairs[waterlogged=true]"
 * Format: `<attribute> <value> [operation]`.
 * Attributes can be any case and are as listed [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/attribute/Attribute.html).
 * Operations can also be any case, are as listed [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/attribute/AttributeModifier.Operation.html), and are by default `add_number`.
-* When defined on [[Magic Items]], you can also add a [`[slot]`](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/inventory/EquipmentSlot.html) after `[operation]`, which by default applies the attribute modifier to all slot types.
+* When defined on [[Magic Items]] or [[ConjureSpell]], you can also add a [`[slot]`](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/inventory/EquipmentSlot.html) after `[operation]`, which by default applies the attribute modifier to all slot types.
+* Spells that resolve attributes at cast time (e.g. [[ConjureSpell]], [[Entity-Edit-Spell]], [[Minion-Spell]], [[SpawnEntitySpell]]) support [[expressions\|Expression]] on each token.
 
 ## Example:
 
