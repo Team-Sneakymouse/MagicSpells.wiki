@@ -137,7 +137,11 @@ magic-items:
 For fully arbitrary stacks (including components not listed above), `type: "external::spigot"` still works.
 
 #### Ignored Attributes
-Magic items can sometimes be used as item filters, such as in [modifiers conditions](Magic-Items#modifiers) and [passive triggers](Magic-Items#passive-triggers). Options that have been explicitly defined (and in the case of lists, not empty) are used when comparing an item matches a magic item. If the item has an attribute that differs from what is defined in an option, the item does not match the magic item. Options listed in `ignored-attributes` are ignored in this comparison. For example:
+Magic items can sometimes be used as item filters, such as in [modifiers conditions](Magic-Items#modifiers) and [passive triggers](Magic-Items#passive-triggers). They also affect automatic item updates when `enable-update-item-data` is enabled in `general.yml` (see [[General Configuration]]). Options that have been explicitly defined (and in the case of lists, not empty) are used when comparing whether an item matches a magic item. If the item has an attribute that differs from what is defined in an option, the item does not match the magic item. Options listed in `ignored-attributes` are ignored in this comparison.
+
+When a tagged magic item is rebuilt by the item updater, ignored attributes are **carried over** from the existing item if present, or **cleared** from the rebuilt item if absent on the source stack. For example, listing `attributes` under `ignored-attributes` lets runtime Bukkit attribute modifiers (such as `mining_speed`) survive config updates without triggering an update by themselves.
+
+For example:
 ```yml
 magic-items:
     broken-sword:
@@ -157,8 +161,23 @@ magic-items:
 
 Would match any stone sword, regardless of durability damage.
 
+```yml
+magic-items:
+    miners-pick:
+        type: diamond_pickaxe
+        name: "&6Miner's Pick"
+        attributes:
+            - mining_speed 5
+        ignored-attributes:
+            - attributes
+```
+
+The pick keeps whatever attribute modifiers are on the held item across config reloads; changing only `mining_speed` in the config does not force an update. If the item has no attribute modifiers, an update clears them even though the definition lists `attributes`.
+
 #### Blacklisted Attributes
-Similar to `ignored-attributes`, except that any option defined in `blacklisted-attributes` is not allowed to exist on an item when it is compared to a magic item. For example:
+Similar to `ignored-attributes`, except that any option defined in `blacklisted-attributes` is not allowed to exist on an item when it is compared to a magic item. Blacklisted attributes also apply to automatic item updates: if a tagged item has a blacklisted attribute, it is considered out of date and the updater **removes** that attribute on rebuild (blacklisted takes precedence over ignored).
+
+For example:
 ```yml
 magic-items:
     redstone-cost:
