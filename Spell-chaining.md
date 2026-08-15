@@ -13,6 +13,7 @@ A spell system is multiple spells chained together. There's always one or multip
 - All sub-spells are cast with the `partial` [cast mode](Cast-arguments#mode). As per that page, they are cast without setting cooldown, removing reagents (`cost`), adding experience, displaying cast time, or sending `str-<type>` messages. Spells cast with the cast mode `full` do process these, and they are usually main spells, but you can force a sub-spell to be cast in that mode by configuring it like so: `subSpell(mode=full)`. If you're interested, the linked page covers other [[cast arguments]].
 - Usually, all spells generate [5 different permissions](Permissions) per spell (`grant`, `learn`, `cast`, `teach`, and `tempgrant`), which takes a toll on plugin load time. For that reason, it is recommended that all sub-spells (non-entry-point spells) should be configured as [helper spells](#helper-spells).
 - If you rely on the permission granting system, the [main spells](#main-spells) should have a `permission-name`. But also, if you don't want to use helper spells for whatever reason, you can make sub-spells have the same `permission-name` instead.
+- Sub-spells and `spell-on-*` followups (such as `spell-on-end` or `spell-on-break`) do not cast while MagicSpells is unloading or reloading. Spell cleanup still runs; only the followup cast is skipped.
 
 ## Helper spells:
 
