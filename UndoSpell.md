@@ -8,7 +8,7 @@ spell-class: ".targeted.UndoSpell"
 
 A targeted spell that undoes temporary block changes registered with the Altered Block Manager near a location. This includes temporary effects from spells such as ReplaceSpell, DestroySpell, WallSpell, PulserSpell, ThrowBlockSpell, EntombSpell, BombSpell, MaterializeSpell, CarpetSpell, FireballSpell, PasteSpell, WalkwaySpell, LilywalkSpell, FrostwalkSpell, and similar temporary placers. Permanent block edits (duration / undo-delay of 0 with no other temporary tracking) are not affected.
 
-Temporary altered blocks also spawn a persistent Marker entity that stores the original BlockData. If the server stops without a clean MagicSpells unload, those markers remain in the world; on chunk load, any orphan markers (not known to the current session) restore that BlockData and remove themselves. Only BlockData is persisted this way — tile data such as sign text or chest contents is restored only for in-session undos.
+Temporary altered blocks also spawn a persistent Marker entity that stores the original BlockData and, when applicable, tile data (sign text, container contents, lectern books, spawners, banner patterns) under `magicspells:altered_block_state`. If the server stops without a clean MagicSpells unload, those markers remain in the world; on chunk load, any orphan markers (not known to the current session) restore that BlockData and tile data, then remove themselves.
 
 For undoing an entire PasteSpell cast at once (not a location radius), use [[UndoPasteSpell]] instead.
 

@@ -23,6 +23,7 @@
 * [Player Menu Spell](PlayerMenuSpell)
 * [Random Spell](RandomSpell)
 * [Targeted Multi Spell](TargetedMultiSpell)
+* [Transmogrify Menu Spell](TransmogrifyMenuSpell)
 
 #### [**Back To Top**](#table-of-contents)
 
