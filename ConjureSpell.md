@@ -16,7 +16,7 @@ Spawns items in different ways.
 | `pickup-delay` | If add-to-inventory is set to false, this will determine the pickup delay in server ticks. | 0 |
 | `required-slot` | Forces a conjured item to appear in this slot if "add-to-inventory" is set to true. Works even if other items are in the slot. | -1 |
 | `preferred-slot` | Forces a conjured item to appear in this slot, if "add-to-inventory" is set to true, and no other items are in the slot. | -1 |
-| `expiration` | Item expiration in miliseconds. | 0 |
+| `expiration` | Item expiration overlay in milliseconds. Applied to every conjured stack in addition to any `expiration` on the [[Magic Items]] definition; when set here, this value overrides an existing expiry timer on the stack. | 0 |
 | `random-velocity` | If "add-to-inventory" is false and this is greater than 0, the item(s) will spawn with this velocity in a random direction. | 0 |
 | `offhand` | Whether or not the item should appear in the offhand slot if  "add-to-inventory" is set to true. | false |
 | `auto-equip` | Whether to attempt to automatically equip armor. This will not replace armor if the player is already wearing something. | false |
@@ -33,7 +33,7 @@ Spawns items in different ways.
 | `calculate-drops-individually` | If this is true, each drop will be handled individually, meaning its random chance will be calculated separately, and it will be possible for everything to drop.  If this is false, the drops will be handled together and it will assume that all of the changes add up to 100%, so only one of the items will drop. | true |
 | `save-conjurer-name` | Whether the name of the conjurer should be stored in the conjured item's NBT tags. If the conjured item does not stack, then this is always true. | false |
 | `omit-selected-slot` | Whether the player's main hand slot should be omitted as a valid inventory space. | false |
-| `soulbound` | Whether the conjured item(s) should be soulbound to the caster. | false |
+| `soulbound` | Whether conjured item(s) should be soulbound to the caster. Applied as an overlay: stacks gain soulbound behavior even when the magic item definition does not define it; when both are set, the caster becomes the owner. | false |
 | `enchantments` | A list of enchantments applied to every conjured item. Format: `<enchantment> [level]`. Enchantment names are listed [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/enchantments/Enchantment.html). Level defaults to `1` if omitted. | null |
 | `safe-enchants` | If true, only valid enchantments for the item type are applied and levels are capped at the enchantment's maximum. If false, unsafe enchantments are used. | true |
 | `attributes` | A list of [attribute modifiers](Other-Data-Types#attributes) applied to every conjured item. Format: `<attribute> <value> [operation] [slot]`. | null |
@@ -78,6 +78,8 @@ You can also conjure scrolls and tomes using this format:
 `SCROLL:scroll_spell_name:spell_name_to_put_on_scroll:uses`
 
 `TOME:tome_spell_name:spell_name_to_put_on_tome:uses`
+
+**Soulbound / expiration overlay:** Magic items can define `soulbound` and `expiration` in [[Magic Items]] (applied when the stack is created). This spell's `soulbound` and `expiration` options are applied **on top** of those definitions for every conjured stack. Use spell-level options to add or override behavior for a specific conjure spell without changing the shared magic item.
 
 A few examples:
 

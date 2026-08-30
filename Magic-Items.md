@@ -44,6 +44,8 @@ When options specify a format, arguments indicated with angle brackets (`<>`) ar
 | `fake-glint` | Applies a fake enchantment glint to the item if it has no enchantments. | Boolean | false |
 | `repair-cost` | The item's repair cost. | Integer | 0 |
 | `unbreakable` | Whether the item is unbreakable. | Boolean | false |
+| `soulbound` | When the item is given to a player (via `/ms magicitem`, [[ConjureSpell]], menus, crafting, etc.), it is bound to that player. Other players cannot pick up or use it. Requires a player receiver at give time. | Boolean | false |
+| `expiration` | When the item is given to a player, an expiration timer is started (milliseconds). The item is removed when the timer runs out. An "Expires in …" line is added to lore. | Double | - |
 | `attributes` | A list of strings representing [attribute modification](Other-Data-Types#attributes). | List | - |
 | `ignored-attributes` | As defined [here](Magic-Items#ignored-attributes). Can also be defined when using [Spigot's ItemStack serialization format](Magic-Items#spigots-itemstack-serialization-format). | List | - |
 | `blacklisted-attributes` | As defined [here](Magic-Items#blacklisted-attributes). Can also be defined when using [Spigot's ItemStack serialization format](Magic-Items#spigots-itemstack-serialization-format). | List | - |
@@ -79,6 +81,21 @@ magic-items:
 ```
 
 `colors` entries may be hex strings (`#RRGGBB` / `RRGGBB`) or RGB integers.
+
+#### Soulbound and expiration
+
+`soulbound` and `expiration` are **runtime behaviors**, not visual item properties. They are stored on the magic item definition but only applied when a copy of the item is placed into a player's possession (not on menu icons, entity equipment, or template stacks).
+
+```yml
+magic-items:
+    timed-token:
+        type: paper
+        name: "&eEvent Token"
+        soulbound: true
+        expiration: 3600000  # 1 hour in milliseconds
+```
+
+Inline [[Cast Items]] syntax also supports these keys, e.g. `paper{"name":"Token","soulbound":true,"expiration":3600000}`.
 
 #### Item Data Components
 
