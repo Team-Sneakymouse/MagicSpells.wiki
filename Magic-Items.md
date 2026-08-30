@@ -191,6 +191,26 @@ magic-items:
 
 The pick keeps whatever attribute modifiers are on the held item across config reloads; changing only `mining_speed` in the config does not force an update. If the item has no attribute modifiers, an update clears them even though the definition lists `attributes`.
 
+##### Stack-level ignored attributes (PDC)
+
+Individual tagged item stacks can store additional ignored attributes in PDC under the key `magicspells:ignored_attributes` (comma-separated attribute names, same names as YAML such as `item-model`, `enchants`, `attributes`).
+
+Effective ignored attributes for a stack are the **union** of:
+
+- `ignored-attributes` on the magic item definition
+- attributes listed in the stack's `ignored_attributes` PDC
+- legacy: stacks with `transmogrified` PDC also treat `item-model` as ignored
+
+Stack PDC applies everywhere definition `ignored-attributes` apply: magic item matching (modifiers, passive triggers, reagents), and automatic item updates. During an update, the PDC key is preserved on the rebuilt item; ignored attributes are carried over or cleared like definition-level ignored attributes.
+
+The following attributes cannot be set via stack PDC: `amount`, `type`, `magic-item-name`, `persistent-data`.
+
+Spells that modify tagged magic items automatically add stack ignored attributes when appropriate:
+
+- [[TransmogrifyMenuSpell]] — `item-model` on apply; removed on revert
+- [[ConjureSpell]] — `enchants` and/or `attributes` when the spell config adds those overlays
+- [[EnchantSpell]] — `enchants` when at least one enchant is applied to a tagged magic item
+
 #### Blacklisted Attributes
 Similar to `ignored-attributes`, except that any option defined in `blacklisted-attributes` is not allowed to exist on an item when it is compared to a magic item. Blacklisted attributes also apply to automatic item updates: if a tagged item has a blacklisted attribute, it is considered out of date and the updater **removes** that attribute on rebuild (blacklisted takes precedence over ignored).
 

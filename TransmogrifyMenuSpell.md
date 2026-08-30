@@ -8,6 +8,8 @@ spell-class: ".TransmogrifyMenuSpell"
 
 Opens a GUI that lets the caster change the `minecraft:item_model` of the **magic item** in their main hand. The first option always reverts to the magic item definition's default `item-model` (or clears `item_model` if the definition has none). Remaining options are admin-defined models. Before applying a model, the spell verifies the item in the original held slot is still the same magic item (ignoring `item_model` differences so re-selection with `stay-open` works).
 
+When a model is applied, the spell writes `item-model` to the stack's `ignored_attributes` PDC so config reloads and the item updater preserve the transmogrified model without requiring `ignored-attributes: item-model` on the magic item definition. Revert removes that entry from the PDC.
+
 Costs to **open** the menu use the normal spell `cost`. Costs to **select** a model use that option's `cost` if defined, otherwise the spell-level `model-cost` fallback.
 
 When there are more than 52 options (revert + models), the menu paginates like [[Player Menu Spell]]: 52 options per page, previous page in slot 52, next page in slot 53.
