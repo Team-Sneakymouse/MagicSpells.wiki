@@ -156,6 +156,8 @@ For fully arbitrary stacks (including components not listed above), `type: "exte
 #### Ignored Attributes
 Magic items can sometimes be used as item filters, such as in [modifiers conditions](Magic-Items#modifiers) and [passive triggers](Magic-Items#passive-triggers). They also affect automatic item updates when `enable-update-item-data` is enabled in `general.yml` (see [[General Configuration]]). Options that have been explicitly defined (and in the case of lists, not empty) are used when comparing whether an item matches a magic item. If the item has an attribute that differs from what is defined in an option, the item does not match the magic item. Options listed in `ignored-attributes` are ignored in this comparison.
 
+If a stack's `magicspells:magicitem` PDC value equals the definition's internal name, the item is considered a match regardless of other attributes (enchants, durability, lore, etc.). The automatic item updater uses full attribute comparison instead, so definition changes still trigger rebuilds for tagged items.
+
 When a tagged magic item is rebuilt by the item updater, ignored attributes are **carried over** from the existing item if present, or **cleared** from the rebuilt item if absent on the source stack. For example, listing `attributes` under `ignored-attributes` lets runtime Bukkit attribute modifiers (such as `mining_speed`) survive config updates without triggering an update by themselves.
 
 For example:
