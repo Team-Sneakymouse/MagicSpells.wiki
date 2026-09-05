@@ -14,6 +14,7 @@ Targeted spell. This spell causes major destruction at the target location by th
 |---|---|---|
 | `vert-radius` | Vertical radius | `3` |
 | `horiz-radius` | Horizontal radius | `3` |
+| `shape` | Destruction volume shape. Options: `cube`, `sphere`. With `sphere`, unequal `horiz-radius` / `vert-radius` form an ellipsoid. | `cube` |
 | `falling-block-damage` | The amount of damage caused when a falling block lands on a player. | `0` |
 | `velocity` | Velocity | `0` |
 | `throw-chance` | The chance that the block is thrown. If a block does not pass this chance, it will get removed instead. Use this to reduce the latency on bigger DestroySpells. | `100` |
