@@ -96,6 +96,12 @@
 #### /ms profilereport
 - **Description:** Save profile report to a file.
 - **Permission:** `magicspells.command.profilereport`
+
+#### /ms perf start [seconds], /ms perf stop, /ms perf status
+
+- **Description:** Collect bounded per-spell timing and inventory-matching counters. Duration defaults to 60 seconds, with a range of 1–300 seconds. JSON reports are written to `plugins/MagicSpells/performance/`.
+- **Permission:** `magicspells.command.profilereport`
+- See [[Performance Diagnostics|Performance-Diagnostics]] for measurement boundaries and report interpretation. This capture is independent of the legacy `enable-profiling` setting.
 - **Granted by default to:** OPs
 
 #### /ms debug
