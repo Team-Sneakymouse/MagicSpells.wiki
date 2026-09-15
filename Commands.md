@@ -96,6 +96,13 @@
 #### /ms profilereport
 - **Description:** Save profile report to a file.
 - **Permission:** `magicspells.command.profilereport`
+
+#### /ms perf start [seconds], /ms perf stop, /ms perf status
+
+- **Description:** Collect bounded spell, subspell, event-handler, and scheduled-task timing with shared inventory-matching counters. Duration defaults to 60 seconds, with a range of 1–300 seconds. JSON reports are written to `plugins/MagicSpells/performance/`.
+- Completion messages go to the player or console that started the capture. `stop` acknowledges queueing; `Saved` confirms the completed write. Tab completion offers actions and common capture durations.
+- **Permission:** `magicspells.command.profilereport`
+- See [[Performance Diagnostics|Performance-Diagnostics]] for measurement boundaries and report interpretation. This capture is independent of the legacy `enable-profiling` setting.
 - **Granted by default to:** OPs
 
 #### /ms debug
