@@ -120,7 +120,7 @@ triggers:
 | `rightclickentity` | Fires whenever a player right-clicks an entity. | Comma-separated list of [entity types](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html) to listen to. | `true` | `true` | `true` |
 | `rightclickitem` | Fires whenever a player right-clicks. | `item1\|item2\|...` where `item` follows the [[Cast Items]] format. | `true` | `false` | `false` |
 | `sheepshear` | Fires whenever a player shears a sheep. | Comma-separated list of [dye colors](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/DyeColor.html). | `true` | `true` | `false` |
-| `shoot` | Fires whenever an entity shoots a bow. | | `true` | `false` | `false` |
+| `shoot` | Fires whenever an entity shoots a bow/crossbow or throws a trident. Bow/crossbow uses draw force as power; trident throws use power `1`. | | `true` | `false` | `false` |
 | `signbook` | Fires whenever a player edits a book. | Comma-separated list of pages. If specified, the trigger will only activate if the book being edited contains a page specified in the **TriggerVar**. | `true` | `false` | `false` |
 | `smith` | Fires whenever a player puts an item in a smithing table slot. | `(first) (second) (result)` where arguments can be `any` or an item following the [[Cast items]] format. | `true` | `false` | `false` |
 | `spellcast` | Fires whenever an entity has started casting a spell. | String-based [Spell Filter](Spell-Filter#string-based-filter). | `true` | `false` | `false` |
