@@ -8,11 +8,18 @@ spell-class: ".instant.MagnetSpell"
 
 Instant spell. A spell that pulls nearby items to you.
 
+Each cast affects at most `max-targets` eligible dropped item entities. This applies to both caster-centered and location-targeted casts.
+
+The spell makes one full-radius entity query and groups eligible items into eight nested boxes with half-widths of `1/8`, `2/8`, and so on up to the effective radius. Inner boxes take priority. Within each group, items keep the query's order, rather than being sorted by exact distance. The effective radius includes spell-power scaling and the global radius limit.
+
+Items outside the selection receive no pickup-delay, gravity, movement, teleport, or projectile-effect changes. The limit bounds affected items, not the cost of the full-radius query.
+
 # Configuration Options:
 
 | Option | Description | Default Value |
 |---|---|---|
 | `radius` | Radius of the magnet spell. | 5 |
+| `max-targets` | Maximum number of eligible dropped item entities affected per cast. Supports expressions. Zero or negative values affect no items. | 100 |
 | `velocity` | The velocity the items are being pulled at. | 1 |
 | `teleport-items` | Whether to teleport the items to you or not (ignores velocity). | false |
 | `force-pickup` | Whether to force the pickup of the items or not. | false |
@@ -31,6 +38,7 @@ magnet:
     - coal 1
   str-cost: "20 mana, 1 coal"
   radius: 5
+  max-targets: 100
   velocity: 1
   teleport-items: false
   force-pickup: false
