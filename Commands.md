@@ -141,5 +141,17 @@
 
 ---
 
+### Spell arguments (`spellArgs`)
+Extra words after the spell name are passed to the spell as cast arguments (usable via [`%arg`](Expression#placeholders) and similar). Arguments are split on spaces.
+
+Surround an argument in double (`"..."`) or single (`'...'`) quotes to include spaces inside it. The quotes are text qualifiers and are not part of the argument value.
+
+Examples:
+- `/c mySpell hello world` → args `hello`, `world`
+- `/c mySpell "hello world"` → one arg `hello world`
+- `/c mySpell foo "bar baz" qux` → args `foo`, `bar baz`, `qux`
+
+This applies to the cast **command** (`/c`, `/cast`, `/ms cast self`, `/ms cast as`). Chat incantations still split on spaces only.
+
 ### Power parameter:
 Access to the power parameter can be toggled using the `magicspells.command.cast.power` permission.

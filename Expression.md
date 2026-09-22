@@ -25,7 +25,7 @@ Here's a list of MS placeholders:
 | `%casterlocationvar:<varName>:[precision]%` | Return the variable value at the caster's block location. |
 | `%targetlocationvar:<varName>:[precision]%` | Return the variable value at the target's block location. |
 | `%playervar:<player>:<varName>:[precision]%` | `player` can be the username of a player. |
-| `%arg:<index>:<default>%` | Returns the spell's cast argument value. `index` starts at 1. Spell arguments are passed from subspell to subspell, created either with the cast command (e.g. `/c spellName arg1 arg2 ...`) or (**since Beta 13**) with the [`args` sub-spell cast argument](Cast-arguments#args). |
+| `%arg:<index>:<default>%` | Returns the spell's cast argument value. `index` starts at 1. Spell arguments are passed from subspell to subspell, created either with the cast command (e.g. `/c spellName arg1 arg2 ...`) or (**since Beta 13**) with the [`args` sub-spell cast argument](Cast-arguments#args). On the cast command, wrap an argument in `"..."` or `'...'` so spaces inside it are not treated as separators (see [[Commands#spell-arguments-spellargs]]). |
 | `%papi:<placeholder>%` | **Since Beta 13.** Return the placeholder's value parsed against the recipient. Supports inner PAPI placeholders with `{}` (e.g. `%papi:animations_<appear>{player_name}</appear>%`). |
 | `%casterpapi:<placeholder>%` | **Since Beta 13.** Same as above, but the recipient is always the caster. |
 | `%targetpapi:<placeholder>%` | **Since Beta 13.** Same as above, but the recipient is always the target. |
