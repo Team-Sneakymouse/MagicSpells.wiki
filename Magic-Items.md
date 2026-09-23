@@ -97,6 +97,8 @@ magic-items:
 
 Inline [[Cast Items]] syntax also supports these keys, e.g. `paper{"name":"Token","soulbound":true,"expiration":3600000}`.
 
+When an expired item is removed from a player's inventory, the [[Passive Spell]] `expireitem` trigger fires (optional item filter via TriggerVar).
+
 #### Item Data Components
 
 Magic items support common modern Java [data components](https://minecraft.wiki/w/Data_component_format) as first-class options. These participate in magic-item matching/filters.
