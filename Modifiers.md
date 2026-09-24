@@ -84,6 +84,7 @@ Some conditions don't require a condition variable. If they do it will be specif
 | `health` | Checks the entity's health with **ConditionVar**'s format: [`[operator]`](#operator)`[number](%)`. |
 | `holding` | Passes if the entity is holding the items specified in **ConditionVar**. **ConditionVar**'s format `itemFormat,itemFormat,...`, where `itemFormat` follows format: `material:durability\|customName`. `material` refers to [Material](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html), `durability` can be omitted or you can put `*`. If `customName` has spaces, replace them with `__`. |
 | `holdingprecise` | Passes if the entity is holding the item specified with the [[Cast Items]] format in **ConditionVar**. |
+| `hotbarprecise` | Passes if the player has the [[Cast Items]] specified in **ConditionVar** in a hotbar slot (0–8) or the offhand. |
 | `hoveringwith` | Passes if the entity is hovering with an item using the [[Cast Items]] format specified in **ConditionVar** in an open inventory. |
 | `inblock` | If the entity is inside the [block or blocks](Other-Data-Types#block-data) specified in **ConditionVar**. This can be one or multiple blocks, separated by a comma, with no space after. |
 | `incuboid` | Passes if the entity is inside the cuboid location specified in **ConditionVar**. A cuboid region is a region between two opposite corner locations defined by this format: `world,x1,y1,z1,x2,y2,z2` |
