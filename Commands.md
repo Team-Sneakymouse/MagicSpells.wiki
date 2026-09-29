@@ -151,7 +151,7 @@ Examples:
 - `/c mySpell "hello world"` → one arg `hello world`
 - `/c mySpell foo "bar baz" qux` → args `foo`, `bar baz`, `qux`
 
-This applies to the cast **command** (`/c`, `/cast`, `/ms cast self`, `/ms cast as`). Chat incantations still split on spaces only.
+This applies to the cast **command** (`/c`, `/cast`, `/ms cast self`, `/ms cast as`, and the `/c forcecast <player>` alias). Chat incantations still split on spaces only.
 
 ### Power parameter:
 Access to the power parameter can be toggled using the `magicspells.command.cast.power` permission.
