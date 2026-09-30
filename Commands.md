@@ -93,6 +93,11 @@
 - **Permission:** `magicspells.command.util.saveskin`
 - **Granted by default to:** OPs
 
+#### /ms util savemagicitems
+- **Description:** Save all currently loaded Magic Item internal names, not display names, to `plugins/MagicSpells/magicitem-names.txt`. The UTF-8 file contains one name per line in alphabetical order. Each run replaces the previous export, and no loaded items produces an empty file. Works from players and the console.
+- **Permission:** `magicspells.command.util.savemagicitems`
+- **Granted by default to:** OPs
+
 #### /ms profilereport
 - **Description:** Save profile report to a file.
 - **Permission:** `magicspells.command.profilereport`
