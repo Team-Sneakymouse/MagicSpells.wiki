@@ -36,7 +36,7 @@ Based on the trigger specified the sub-spells cast are able to target entities t
 | `charges-per-subject` | The amount of times that a spell can be cast before the cooldown locks you out of it. | `0` |
 | `delay` | The amount of time in ticks the passive spell will wait before casting spells. | -1 |
 | `can-trigger` | [Target list](Valid-Target-List#mixed) | `players` |
-| `ignore-cancelled` | Even if the trigger was cancelled, for instance through other plugins, the passive spell's sub-spells will still be cast when enabled. | `true` |
+| `ignore-cancelled` | If true, the passive will not activate when the triggering event is already cancelled. Ignored when `require-cancelled-event` is true. | `true` |
 | `cast-without-target` | If the trigger event contains a targeted entity or location of the event, this controls if the passive's sub-spells should target them. | `false` |
 | `cast-without-target` | Permits the passive spell to cast targeted spells even when a target isn't available. | `false` |
 | `send-failure-messages` | If the casting failed due to the passive's cooldown or reagents (cost) missing, this controls whether the `str-on-cooldown`, `str-missing-reagents` & `str-cost` should be sent. | `false` |
@@ -71,7 +71,7 @@ triggers:
 | `chat` | Fires whenever a player sends a chat message. |  | `false` | `false` | `false` |
 | `craft` | Fires whenever a player crafts an item. | `item1\|item2\|...` where `item` can be in the [[Cast Items]] format. | `true` | `false` | `false` |
 | `death` | Fires whenever an entity dies. | | `false` | `false` | `false` |
-| `destroyitem` | Fires whenever a dropped item entity takes fatal damage to fire, fire_tick or lava. The caster is the person who dropped the item. | `item1\|item2\|...` where `item` follows the [[Cast Items]] format. | `true` | `false` | `true` |
+| `destroyitem` | Fires whenever a dropped item entity takes fatal damage to fire, fire_tick or lava. The caster is the person who dropped the item. With `cancel-default-action: true`, the damage is cancelled, fire ticks are cleared, and health is restored (item entities often ignore cancel alone). Listeners with `require-cancelled-event` skip the fatal-health check so they still run after that heal. | `item1\|item2\|...` where `item` follows the [[Cast Items]] format. | `true` | `false` | `true` |
 | `dismount` | Fires whenever the caster dismounts from an entity. | | `true` | `false` | `false` |
 | `dropitem` | Fires whenever a player drops an item. | `item1\|item2\|...` where `item` follows the [[Cast Items]] format. | `true` | `false` | `false` |
 | `enchant` | | `item1\|item2\|...` where `item` follows the [[Cast Items]] format. | `true` | `false` | `false` |
