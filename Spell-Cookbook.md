@@ -6,6 +6,26 @@ Short, anonymized YAML recipes for common chains. Fake names only (`main`, `help
 
 Each recipe lists **When to use**, minimal YAML, and **spell-classes**.
 
+### Pattern frequency (anonymized)
+
+Approximate shares from a large private config corpus (~13k spell definitions across hundreds of YAML files). Heuristic chain shapes resolve child names to `spell-class` when present in the same corpus; counts are approximate. No internal spell names.
+
+| Pattern | Approx share / note |
+|---|---|
+| `.instant.DummySpell` defs | ~30% of all spell-class entries |
+| Any `DummySpell` (instant/targeted/buff) | ~34% of defs — dominant leaf helper |
+| `.MultiSpell` defs | ~18% of defs |
+| `.instant.ConjureSpell` defs | ~11% of defs |
+| `.ExternalCommandSpell` defs | ~8% of defs |
+| `.PassiveSpell` defs | ~6% of defs |
+| Passive → Multi (in `spells:`) | ~28% of Passives that list spells |
+| Passive → Dummy* | ~39% of Passives that list spells |
+| Multi → Dummy* | ~52% of Multis that list spells; ~34% are Dummy*-only among resolved children |
+| Multi → nested Multi | ~35% of Multis that list spells |
+| `.TargetedMultiSpell` defs | ~2% of defs (far less common than Multi) |
+
+_Regenerate: `python3 scripts/wiki/mine-pattern-frequency.py <corpus-root>` (from workspace root)._
+
 ---
 
 ## 1. Passive trigger → Multi → Dummy

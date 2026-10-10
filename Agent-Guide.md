@@ -14,6 +14,9 @@ Entrypoint for choosing and writing MagicSpells YAML on this fork. Humans can us
    - [[Spell Effects]] — particles, sounds, titles under `effects:`
    - [[Variables]] — types, `variable-mods-*`, expressions
    - [[Magic Items]] / [[Cast Items]] — item definitions and cast triggers
+   - [[Spell Filter]] — allow/deny spells and tags (config or string form)
+   - [[Entity Data]] — spawned/disguised entity options and per-type matrix
+   - [[Passive Trigger List]] — skim registered passive `triggers:` names
 4. Before inventing a novel structure, check [[Spell Cookbook]] and [[Spell Anti-Patterns]].
 5. Page shape and deprecation banners: [[Wiki Conventions]].
 
@@ -69,9 +72,24 @@ Typical chain: **Passive or cast-item main** → **Multi / Targeted Multi** → 
 - Prefer an existing similar spell page before copying unusual option names.
 - In this workspace, test with `./gradlew runServer` and `MagicSpells/core/run/plugins/MagicSpells/spells-test.yml`. Reload: `/ms reload`.
 
-## Machine index
+## Machine indexes
 
-- [`spell-index.json`](spell-index.json) — generated map of `spell-class` → wiki page → owned options / ConfigData flags. Regenerate with `MagicSpells.wiki/scripts/generate-spell-index.py` from the workspace root.
+Generated inventory for agents (do not hand-edit):
+
+| File | Contents |
+|---|---|
+| [`spell-index.json`](spell-index.json) | `spell-class` → wiki page → owned options / ConfigData; top-level `coverage` |
+| [`effect-index.json`](effect-index.json) | effect name → Java class → wiki / owned options |
+| [`modifier-condition-index.json`](modifier-condition-index.json) | condition name → Java class → `inWikiDetail` / one-liner |
+| [`configdata-coverage.md`](configdata-coverage.md) | short ConfigData coverage table (from spell index) |
+
+Regenerate from the workspace root:
+
+```bash
+python3 scripts/wiki/generate-all.py
+```
+
+Thin wrappers under `MagicSpells.wiki/scripts/` still call the same generators.
 
 ## After code changes
 

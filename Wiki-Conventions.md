@@ -56,6 +56,17 @@ Example shape:
 - Global YAML → [[General Configuration]], [[Mana Configuration]], [[Modifiers]], etc.
 - Update [[_Sidebar]] only when adding a **top-level** doc category, not for every spell page.
 
+### Machine indexes
+
+After adding or changing spells, effects, or modifier conditions, regenerate the inventory files (see [[Agent Guide]]):
+
+- `spell-index.json`, `effect-index.json`, `modifier-condition-index.json`, `configdata-coverage.md`
+- Command (workspace root): `python3 scripts/wiki/generate-all.py`
+
+## Lint
+
+Spell feature page shape: `python3 scripts/check-page-shape.py` (or `MagicSpells-Workspace/scripts/wiki/check-page-shape.py`); `--strict` promotes warnings to errors.
+
 ## Related
 
 - [[Agent Guide]] — how to pick types and write YAML

@@ -1,0 +1,791 @@
+{
+  "generated": "2026-10-10",
+  "conditions": [
+    {
+      "name": "advancement",
+      "class": "AdvancementCondition",
+      "inWikiDetail": true,
+      "oneLiner": "has advancement (use `minecraft:` namespace)"
+    },
+    {
+      "name": "data",
+      "class": "DataCondition",
+      "inWikiDetail": true,
+      "oneLiner": "compare a data element with operator/value (supports `%castervar` / `%targetvar`)"
+    },
+    {
+      "name": "displayname",
+      "class": "DisplayNameCondition",
+      "inWikiDetail": true,
+      "oneLiner": "display name equals ConditionVar (case-insensitive, color codes)"
+    },
+    {
+      "name": "hoveringwith",
+      "class": "HoveringWithCondition",
+      "inWikiDetail": true,
+      "oneLiner": "cursor item in open inventory matches [[Cast Items]]"
+    },
+    {
+      "name": "day",
+      "class": "DayCondition",
+      "inWikiDetail": true,
+      "oneLiner": "time between `0` and `13000`"
+    },
+    {
+      "name": "night",
+      "class": "NightCondition",
+      "inWikiDetail": true,
+      "oneLiner": "time between `13000` and `23000`"
+    },
+    {
+      "name": "time",
+      "class": "TimeCondition",
+      "inWikiDetail": true,
+      "oneLiner": "world time in `startTime-endTime` range"
+    },
+    {
+      "name": "storm",
+      "class": "StormCondition",
+      "inWikiDetail": true,
+      "oneLiner": "storm weather at location"
+    },
+    {
+      "name": "moonphase",
+      "class": "MoonPhaseCondition",
+      "inWikiDetail": true,
+      "oneLiner": "moon phase matches ConditionVar"
+    },
+    {
+      "name": "lightlevel",
+      "class": "LightLevelCondition",
+      "inWikiDetail": true,
+      "oneLiner": "light level vs operator/number"
+    },
+    {
+      "name": "los",
+      "class": "LineOfSightCondition",
+      "inWikiDetail": true,
+      "oneLiner": "caster has line of sight to target entity or location"
+    },
+    {
+      "name": "onblock",
+      "class": "OnBlockCondition",
+      "inWikiDetail": true,
+      "oneLiner": "standing on block type(s)"
+    },
+    {
+      "name": "inblock",
+      "class": "InBlockCondition",
+      "inWikiDetail": true,
+      "oneLiner": "inside block type(s)"
+    },
+    {
+      "name": "onground",
+      "class": "OnGroundCondition",
+      "inWikiDetail": true,
+      "oneLiner": "entity is on the ground"
+    },
+    {
+      "name": "overground",
+      "class": "OverGroundCondition",
+      "inWikiDetail": true,
+      "oneLiner": "solid/collidable ground within ConditionVar depth blocks below"
+    },
+    {
+      "name": "underblock",
+      "class": "UnderBlockCondition",
+      "inWikiDetail": true,
+      "oneLiner": "under block type within height (`block;height`)"
+    },
+    {
+      "name": "overblock",
+      "class": "OverBlockCondition",
+      "inWikiDetail": true,
+      "oneLiner": "block type within height below (`block;height`; negative height checks above)"
+    },
+    {
+      "name": "inregion",
+      "class": "InRegionCondition",
+      "inWikiDetail": true,
+      "oneLiner": "inside WorldGuard region (`world:regionName`)"
+    },
+    {
+      "name": "incuboid",
+      "class": "InCuboidCondition",
+      "inWikiDetail": true,
+      "oneLiner": "inside cuboid `world,x1,y1,z1,x2,y2,z2`"
+    },
+    {
+      "name": "innomagiczone",
+      "class": "InNoMagicZoneCondition",
+      "inWikiDetail": true,
+      "oneLiner": "inside named no-magic zone"
+    },
+    {
+      "name": "outside",
+      "class": "OutsideCondition",
+      "inWikiDetail": true,
+      "oneLiner": "no blocks above (sky access)"
+    },
+    {
+      "name": "roof",
+      "class": "RoofCondition",
+      "inWikiDetail": true,
+      "oneLiner": "non-air block above within height (default 10)"
+    },
+    {
+      "name": "elevation",
+      "class": "ElevationCondition",
+      "inWikiDetail": true,
+      "oneLiner": "Y level vs operator/number"
+    },
+    {
+      "name": "biome",
+      "class": "BiomeCondition",
+      "inWikiDetail": true,
+      "oneLiner": "in biome(s) (comma-separated, no spaces)"
+    },
+    {
+      "name": "sneaking",
+      "class": "SneakingCondition",
+      "inWikiDetail": true,
+      "oneLiner": "player is sneaking"
+    },
+    {
+      "name": "swimming",
+      "class": "SwimmingCondition",
+      "inWikiDetail": true,
+      "oneLiner": "player is swimming"
+    },
+    {
+      "name": "sprinting",
+      "class": "SprintingCondition",
+      "inWikiDetail": true,
+      "oneLiner": "player is sprinting"
+    },
+    {
+      "name": "flying",
+      "class": "FlyingCondition",
+      "inWikiDetail": true,
+      "oneLiner": "player is flying"
+    },
+    {
+      "name": "falling",
+      "class": "FallingCondition",
+      "inWikiDetail": true,
+      "oneLiner": "entity is falling"
+    },
+    {
+      "name": "blocking",
+      "class": "BlockingCondition",
+      "inWikiDetail": true,
+      "oneLiner": "player is blocking with a shield"
+    },
+    {
+      "name": "riding",
+      "class": "RidingCondition",
+      "inWikiDetail": true,
+      "oneLiner": "riding entity type in ConditionVar"
+    },
+    {
+      "name": "riptiding",
+      "class": "RiptidingCondition",
+      "inWikiDetail": true,
+      "oneLiner": "in Riptide animation"
+    },
+    {
+      "name": "wearing",
+      "class": "WearingCondition",
+      "inWikiDetail": true,
+      "oneLiner": "any armor slot matches item format list"
+    },
+    {
+      "name": "wearinginslot",
+      "class": "WearingInSlotCondition",
+      "inWikiDetail": true,
+      "oneLiner": "specific armor slot matches (`slot=itemType`)"
+    },
+    {
+      "name": "holding",
+      "class": "HoldingCondition",
+      "inWikiDetail": true,
+      "oneLiner": "main hand matches item format list"
+    },
+    {
+      "name": "offhand",
+      "class": "OffhandCondition",
+      "inWikiDetail": true,
+      "oneLiner": "offhand matches item format list"
+    },
+    {
+      "name": "offhandprecise",
+      "class": "OffHandPreciseCondition",
+      "inWikiDetail": true,
+      "oneLiner": "offhand matches [[Cast Items]]"
+    },
+    {
+      "name": "durability",
+      "class": "DurabilityCondition",
+      "inWikiDetail": true,
+      "oneLiner": "durability of slot(s) vs operator/number"
+    },
+    {
+      "name": "hasitem",
+      "class": "HasItemCondition",
+      "inWikiDetail": true,
+      "oneLiner": "inventory has item (`material:durability|customName`)"
+    },
+    {
+      "name": "hasitemamount",
+      "class": "HasItemAmountCondition",
+      "inWikiDetail": true,
+      "oneLiner": "item count vs operator (`[op]number;magicItem`)"
+    },
+    {
+      "name": "openslots",
+      "class": "OpenSlotsCondition",
+      "inWikiDetail": true,
+      "oneLiner": "empty inventory slots vs operator/number"
+    },
+    {
+      "name": "onteam",
+      "class": "OnTeamCondition",
+      "inWikiDetail": true,
+      "oneLiner": "on named scoreboard team"
+    },
+    {
+      "name": "onsameteam",
+      "class": "OnSameTeamCondition",
+      "inWikiDetail": true,
+      "oneLiner": "same scoreboard team as targeted player"
+    },
+    {
+      "name": "health",
+      "class": "HealthCondition",
+      "inWikiDetail": true,
+      "oneLiner": "health vs operator/number (optional `%`)"
+    },
+    {
+      "name": "absorption",
+      "class": "AbsorptionCondition",
+      "inWikiDetail": true,
+      "oneLiner": "absorption hearts vs operator/number"
+    },
+    {
+      "name": "mana",
+      "class": "ManaCondition",
+      "inWikiDetail": true,
+      "oneLiner": "mana vs operator/number (optional `%`)"
+    },
+    {
+      "name": "maxmana",
+      "class": "MaxManaCondition",
+      "inWikiDetail": true,
+      "oneLiner": "max mana vs operator/number (optional `%`)"
+    },
+    {
+      "name": "food",
+      "class": "FoodCondition",
+      "inWikiDetail": true,
+      "oneLiner": "food level vs operator/number"
+    },
+    {
+      "name": "gamemode",
+      "class": "GameModeCondition",
+      "inWikiDetail": true,
+      "oneLiner": "player game mode matches ConditionVar"
+    },
+    {
+      "name": "level",
+      "class": "LevelCondition",
+      "inWikiDetail": true,
+      "oneLiner": "XP level vs operator/number"
+    },
+    {
+      "name": "magicxpabove",
+      "class": "MagicXpAboveCondition",
+      "inWikiDetail": true,
+      "oneLiner": "Magic XP for school(s) at/above amount (`school:amount` list)"
+    },
+    {
+      "name": "magicxpbelow",
+      "class": "MagicXpBelowCondition",
+      "inWikiDetail": true,
+      "oneLiner": "Magic XP for school(s) at/below amount (`school:amount` list)"
+    },
+    {
+      "name": "pitch",
+      "class": "PitchCondition",
+      "inWikiDetail": true,
+      "oneLiner": "pitch vs operator/number"
+    },
+    {
+      "name": "rotation",
+      "class": "RotationCondition",
+      "inWikiDetail": true,
+      "oneLiner": "yaw (allows negative) vs operator/number"
+    },
+    {
+      "name": "facing",
+      "class": "FacingCondition",
+      "inWikiDetail": true,
+      "oneLiner": "facing `south` / `west` / `north` / `east`"
+    },
+    {
+      "name": "potioneffect",
+      "class": "PotionEffectCondition",
+      "inWikiDetail": true,
+      "oneLiner": "has potion effect (`effectType` or `effectType:potency`)"
+    },
+    {
+      "name": "onfire",
+      "class": "OnFireCondition",
+      "inWikiDetail": true,
+      "oneLiner": "entity is on fire"
+    },
+    {
+      "name": "buffactive",
+      "class": "BuffActiveCondition",
+      "inWikiDetail": true,
+      "oneLiner": "named buff spell is active on entity"
+    },
+    {
+      "name": "ownedbuffactive",
+      "class": "OwnedBuffActiveCondition",
+      "inWikiDetail": true,
+      "oneLiner": "buff from this modifier\u2019s caster is active"
+    },
+    {
+      "name": "lastdamagetype",
+      "class": "LastDamageTypeCondition",
+      "inWikiDetail": true,
+      "oneLiner": "last damage cause matches ConditionVar"
+    },
+    {
+      "name": "world",
+      "class": "InWorldCondition",
+      "inWikiDetail": true,
+      "oneLiner": "in named world"
+    },
+    {
+      "name": "isnpc",
+      "class": "IsNPCCondition",
+      "inWikiDetail": true,
+      "oneLiner": "target is an NPC"
+    },
+    {
+      "name": "permission",
+      "class": "PermissionCondition",
+      "inWikiDetail": true,
+      "oneLiner": "player has permission (wildcard also passes)"
+    },
+    {
+      "name": "playeronline",
+      "class": "PlayerOnlineCondition",
+      "inWikiDetail": true,
+      "oneLiner": "an online player username matches ConditionVar"
+    },
+    {
+      "name": "casting",
+      "class": "CastingCondition",
+      "inWikiDetail": true,
+      "oneLiner": "currently casting (optional specific spell)"
+    },
+    {
+      "name": "chance",
+      "class": "ChanceCondition",
+      "inWikiDetail": true,
+      "oneLiner": "random pass; ConditionVar is chance out of 100 (supports expressions)"
+    },
+    {
+      "name": "chestcontains",
+      "class": "ChestContainsCondition",
+      "inWikiDetail": true,
+      "oneLiner": "chest at location contains magic item (`world,x,y,z,item`)"
+    },
+    {
+      "name": "entitytype",
+      "class": "EntityTypeCondition",
+      "inWikiDetail": true,
+      "oneLiner": "type matches ConditionVar (`player`, `monster`, `animal`, or entity type)"
+    },
+    {
+      "name": "distance",
+      "class": "DistanceCondition",
+      "inWikiDetail": true,
+      "oneLiner": "block distance to target/location vs operator/number"
+    },
+    {
+      "name": "name",
+      "class": "NameCondition",
+      "inWikiDetail": true,
+      "oneLiner": "username/display name equals ConditionVar"
+    },
+    {
+      "name": "namepattern",
+      "class": "NamePatternCondition",
+      "inWikiDetail": true,
+      "oneLiner": "name matches regex ConditionVar"
+    },
+    {
+      "name": "underwater",
+      "class": "UnderWaterCondition",
+      "inWikiDetail": true,
+      "oneLiner": "entity is underwater"
+    },
+    {
+      "name": "uptime",
+      "class": "UpTimeCondition",
+      "inWikiDetail": true,
+      "oneLiner": "server uptime seconds greater than ConditionVar"
+    },
+    {
+      "name": "variable",
+      "class": "VariableCondition",
+      "inWikiDetail": true,
+      "oneLiner": "compare a player/location variable with operator/value"
+    },
+    {
+      "name": "variablematches",
+      "class": "VariableMatchesCondition",
+      "inWikiDetail": true,
+      "oneLiner": "caster variable equals target (player/location) variable"
+    },
+    {
+      "name": "variablestringequals",
+      "class": "VariableStringEqualsCondition",
+      "inWikiDetail": true,
+      "oneLiner": "string variable equals a given value (`varName:value`)"
+    },
+    {
+      "name": "alive",
+      "class": "AliveCondition",
+      "inWikiDetail": true,
+      "oneLiner": "ticks since last death vs operator/number"
+    },
+    {
+      "name": "lastlife",
+      "class": "LastLifeCondition",
+      "inWikiDetail": true,
+      "oneLiner": "previous life alive-time (ticks) vs operator/number"
+    },
+    {
+      "name": "testforblock",
+      "class": "TestForBlockCondition",
+      "inWikiDetail": true,
+      "oneLiner": "block at `world,x,y,z=block` matches"
+    },
+    {
+      "name": "richerthan",
+      "class": "RicherThanCondition",
+      "inWikiDetail": true,
+      "oneLiner": "richer than targeted player"
+    },
+    {
+      "name": "lookingatblock",
+      "class": "LookingAtBlockCondition",
+      "inWikiDetail": true,
+      "oneLiner": "looking at block type(s)"
+    },
+    {
+      "name": "oncooldown",
+      "class": "OnCooldownCondition",
+      "inWikiDetail": true,
+      "oneLiner": "named spell is on cooldown"
+    },
+    {
+      "name": "hasmark",
+      "class": "HasMarkCondition",
+      "inWikiDetail": true,
+      "oneLiner": "has mark from named mark spell"
+    },
+    {
+      "name": "hastarget",
+      "class": "HasTargetCondition",
+      "inWikiDetail": true,
+      "oneLiner": "entity has a target"
+    },
+    {
+      "name": "playercount",
+      "class": "PlayerCountCondition",
+      "inWikiDetail": true,
+      "oneLiner": "online player count vs operator/number"
+    },
+    {
+      "name": "targetmaxhealth",
+      "class": "TargetMaxHealthCondition",
+      "inWikiDetail": true,
+      "oneLiner": "target max health vs operator/number"
+    },
+    {
+      "name": "worldguardmembership",
+      "class": "WorldGuardRegionMembershipCondition",
+      "inWikiDetail": true,
+      "oneLiner": "region membership: `owner`, `member`, or `member_only`"
+    },
+    {
+      "name": "worldguardbooleanflag",
+      "class": "WorldGuardBooleanFlagCondition",
+      "inWikiDetail": true,
+      "oneLiner": "top region boolean flag is TRUE"
+    },
+    {
+      "name": "worldguardstateflag",
+      "class": "WorldGuardStateFlagCondition",
+      "inWikiDetail": true,
+      "oneLiner": "top region state flag is ALLOW"
+    },
+    {
+      "name": "oxygen",
+      "class": "OxygenCondition",
+      "inWikiDetail": true,
+      "oneLiner": "remaining air vs operator/number"
+    },
+    {
+      "name": "yaw",
+      "class": "YawCondition",
+      "inWikiDetail": true,
+      "oneLiner": "yaw vs operator/number"
+    },
+    {
+      "name": "saturation",
+      "class": "SaturationCondition",
+      "inWikiDetail": true,
+      "oneLiner": "saturation vs operator/number"
+    },
+    {
+      "name": "signtext",
+      "class": "SignTextCondition",
+      "inWikiDetail": true,
+      "oneLiner": "sign text at `world,x,y,z,\u2026` matches"
+    },
+    {
+      "name": "money",
+      "class": "MoneyCondition",
+      "inWikiDetail": true,
+      "oneLiner": "economy balance vs operator/number"
+    },
+    {
+      "name": "collection",
+      "class": "MultiCondition",
+      "inWikiDetail": true,
+      "oneLiner": "evaluates a named [[Modifier Collections|modifier collection]]"
+    },
+    {
+      "name": "age",
+      "class": "AgeCondition",
+      "inWikiDetail": true,
+      "oneLiner": "baby or adult"
+    },
+    {
+      "name": "targeting",
+      "class": "TargetingCondition",
+      "inWikiDetail": true,
+      "oneLiner": "target entity type matches ConditionVar list"
+    },
+    {
+      "name": "power",
+      "class": "PowerCondition",
+      "inWikiDetail": true,
+      "oneLiner": "spell power vs operator/number"
+    },
+    {
+      "name": "spelltag",
+      "class": "SpellTagCondition",
+      "inWikiDetail": true,
+      "oneLiner": "this spell\u2019s tag matches ConditionVar"
+    },
+    {
+      "name": "spellselected",
+      "class": "SpellSelectedCondition",
+      "inWikiDetail": true,
+      "oneLiner": "bound/selected spell passes string [[Spell Filter]]"
+    },
+    {
+      "name": "beneficial",
+      "class": "SpellBeneficialCondition",
+      "inWikiDetail": true,
+      "oneLiner": "this spell is marked beneficial"
+    },
+    {
+      "name": "customname",
+      "class": "CustomNameCondition",
+      "inWikiDetail": true,
+      "oneLiner": "entity custom name equals ConditionVar (not players; `__` for spaces)"
+    },
+    {
+      "name": "customnamevisible",
+      "class": "CustomNameVisibleCondition",
+      "inWikiDetail": true,
+      "oneLiner": "entity custom name is visible"
+    },
+    {
+      "name": "canpickupitems",
+      "class": "CanPickupItemsCondition",
+      "inWikiDetail": true,
+      "oneLiner": "entity can pick up items"
+    },
+    {
+      "name": "gliding",
+      "class": "GlidingCondition",
+      "inWikiDetail": true,
+      "oneLiner": "entity is gliding"
+    },
+    {
+      "name": "spellcaststate",
+      "class": "SpellCastStateCondition",
+      "inWikiDetail": true,
+      "oneLiner": "current cast state matches ConditionVar"
+    },
+    {
+      "name": "pluginenabled",
+      "class": "PluginEnabledCondition",
+      "inWikiDetail": true,
+      "oneLiner": "named plugin is enabled"
+    },
+    {
+      "name": "leaping",
+      "class": "LeapingCondition",
+      "inWikiDetail": true,
+      "oneLiner": "airborne from named leap spell velocity"
+    },
+    {
+      "name": "hasitemprecise",
+      "class": "HasItemPreciseCondition",
+      "inWikiDetail": true,
+      "oneLiner": "inventory has [[Cast Items]] item"
+    },
+    {
+      "name": "wearingprecise",
+      "class": "WearingPreciseCondition",
+      "inWikiDetail": true,
+      "oneLiner": "any armor slot matches [[Cast Items]]"
+    },
+    {
+      "name": "holdingprecise",
+      "class": "HoldingPreciseCondition",
+      "inWikiDetail": true,
+      "oneLiner": "main hand matches [[Cast Items]]"
+    },
+    {
+      "name": "hotbarprecise",
+      "class": "HotbarPreciseCondition",
+      "inWikiDetail": true,
+      "oneLiner": "hotbar (0\u20138) or offhand has [[Cast Items]]"
+    },
+    {
+      "name": "holdinglead",
+      "class": "HoldingLeadCondition",
+      "inWikiDetail": true,
+      "oneLiner": "entity is leading another entity"
+    },
+    {
+      "name": "receivingredstone",
+      "class": "ReceivingRedstoneCondition",
+      "inWikiDetail": true,
+      "oneLiner": "redstone power at location vs operator/number"
+    },
+    {
+      "name": "angle",
+      "class": "AngleCondition",
+      "inWikiDetail": true,
+      "oneLiner": "angle between locations vs operator/number"
+    },
+    {
+      "name": "thundering",
+      "class": "ThunderingCondition",
+      "inWikiDetail": true,
+      "oneLiner": "thunder weather at location"
+    },
+    {
+      "name": "raining",
+      "class": "RainingCondition",
+      "inWikiDetail": true,
+      "oneLiner": "raining at entity/target location"
+    },
+    {
+      "name": "onleash",
+      "class": "OnLeashCondition",
+      "inWikiDetail": true,
+      "oneLiner": "entity is leashed"
+    },
+    {
+      "name": "griefpreventionisowner",
+      "class": "GriefPreventionIsOwnerCondition",
+      "inWikiDetail": true,
+      "oneLiner": "player owns the GriefPrevention claim they are in"
+    },
+    {
+      "name": "slotselected",
+      "class": "SlotSelectedCondition",
+      "inWikiDetail": true,
+      "oneLiner": "selected hotbar slot vs operator/number"
+    },
+    {
+      "name": "hasscoreboardtag",
+      "class": "HasScoreboardTagCondition",
+      "inWikiDetail": true,
+      "oneLiner": "has scoreboard tag (supports variables)"
+    },
+    {
+      "name": "hasspell",
+      "class": "HasSpellCondition",
+      "inWikiDetail": true,
+      "oneLiner": "player knows spell by internal name"
+    },
+    {
+      "name": "loopactive",
+      "class": "LoopActiveCondition",
+      "inWikiDetail": true,
+      "oneLiner": "named loop spell is active on target"
+    },
+    {
+      "name": "ownedloopactive",
+      "class": "OwnedLoopActiveCondition",
+      "inWikiDetail": true,
+      "oneLiner": "loop from this modifier\u2019s caster is active"
+    },
+    {
+      "name": "always",
+      "class": "AlwaysCondition",
+      "inWikiDetail": true,
+      "oneLiner": "always passes (no random/math overhead)"
+    },
+    {
+      "name": "velocityactive",
+      "class": "VelocityActiveCondition",
+      "inWikiDetail": true,
+      "oneLiner": "named VelocitySpell currently jumping the entity"
+    },
+    {
+      "name": "charactertag",
+      "class": "CharacterTagCondition",
+      "inWikiDetail": true,
+      "oneLiner": "SneakyCharacterManager: current character has tag"
+    },
+    {
+      "name": "expression",
+      "class": "ExpressionCondition",
+      "inWikiDetail": true,
+      "oneLiner": "compare two expressions with an operator"
+    },
+    {
+      "name": "expressionstringcontains",
+      "class": "ExpressionStringContainsCondition",
+      "inWikiDetail": true,
+      "oneLiner": "left expression string contains right expression string"
+    },
+    {
+      "name": "expressionstringequals",
+      "class": "ExpressionStringEqualsCondition",
+      "inWikiDetail": true,
+      "oneLiner": "left expression string equals right expression string"
+    },
+    {
+      "name": "locationmatchesschematic",
+      "class": "LocationMatchesSchematicCondition",
+      "inWikiDetail": true,
+      "oneLiner": "location matches schematic in `plugins/MagicSpells/schematics`"
+    }
+  ]
+}

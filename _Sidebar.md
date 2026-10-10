@@ -16,6 +16,8 @@
 * [[Spell Configuration]]
 * [[No Magic Zones]]
 * [[Spell List]]
+* [[Passive Spell]]
+* [[Passive Trigger List]]
 * [[Spell chaining]]
 * [[Cast arguments]]
 * [[Expression]]

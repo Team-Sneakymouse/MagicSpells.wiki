@@ -1,5 +1,26 @@
 **This section explains how to properly configure entity data section in spells.**
 
+## Option index
+
+Entity-specific rows in the matrix below say which options apply to each type.
+
+| Option | One-liner |
+|---|---|
+| `size` | Size for slime / pufferfish / phantom / magma cube |
+| `baby` | Spawn as baby (e.g. zombie) |
+| `tamed` | Spawn tamed (e.g. wolf) |
+| `angry` | Spawn angry (e.g. wolf) |
+| `chested` | Spawn with chests (mule / donkey) |
+| `powered` | Spawn powered (creeper) |
+| `saddled` | Spawn with saddle (pig / horse variants) |
+| `sheared` | Spawn sheared (sheep) |
+| `material` | Material / held block / decor / falling block / item |
+| `type` | Variant / profession / pattern / rabbit / parrot / fish pattern |
+| `color` | Color (sheep, wolf collar, horse, llama, tropical fish base, …) |
+| `pattern-color` | Tropical fish pattern color |
+| `style` | Horse style |
+| `entity` | Entity type string |
+
 | Option | Description | Default Value |
 |---|---|---|
 | `size` | Sets the size of the entity (slime and pufferfish size) | 0 |

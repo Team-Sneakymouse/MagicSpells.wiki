@@ -44,6 +44,8 @@ Based on the trigger specified the sub-spells cast are able to target entities t
 
 ## Triggers:
 
+Agents: skim [[Passive Trigger List]] first.
+
 **TriggerVar** references the string after the listener is separated by a space. Some listeners have extra data which can be configured there (e.g. `ticks 1`).
 ```yml
 triggers:
@@ -61,17 +63,20 @@ triggers:
 | `blockdamage` | Fires whenever an entity blocks incoming damage with a shield | `item1\|item2\|...` where `item` follows the [[Cast Items]] format. | `true` | `true` | `false` |
 | `blockplace` | Fires whenever a player places a block. | Comma-separated list of block [materials](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html). | `true` | `false` | `true` |
 | `buff` | Ensures the buff spells specified in `spells` are always active. | | `false` | `false` | `false` |
-| `conjureitem` | Fires whenever an entity conjures an item with a **ConjureSpell**. | `item1\|item2\|...` where `item` follows the [[Cast Items]] format. | `false` | `false` | `false` |
 | `chat` | Fires whenever a player sends a chat message. |  | `false` | `false` | `false` |
+| `clonekilled` | Fires when a CloneSpell false-player Display entity is removed from the world. Activates using a nearby living entity as caster (Display entities are not living). | | `false` | `false` | `false` |
+| `clonemoved` | Fires when a CloneSpell false-player Display entity teleports/moves. Activates using a nearby living entity as caster; location target is the teleport destination when available. | | `false` | `false` | `true` |
+| `conjureitem` | Fires whenever an entity conjures an item with a **ConjureSpell**. | `item1\|item2\|...` where `item` follows the [[Cast Items]] format. | `false` | `false` | `false` |
+| `consumeitem` | Fires whenever a player eats or drinks an item (`PlayerItemConsumeEvent`). | `item1\|item2\|...` where `item` follows the [[Cast Items]] format. Empty = any consumed item. | `true` | `false` | `false` |
 | `craft` | Fires whenever a player crafts an item. | `item1\|item2\|...` where `item` can be in the [[Cast Items]] format. | `true` | `false` | `false` |
 | `death` | Fires whenever an entity dies. | | `false` | `false` | `false` |
 | `destroyitem` | Fires whenever a dropped item entity takes fatal damage to fire, fire_tick or lava. The caster is the person who dropped the item. With `cancel-default-action: true`, the damage is cancelled, fire ticks are cleared, and health is restored (item entities often ignore cancel alone). Listeners with `require-cancelled-event` skip the fatal-health check so they still run after that heal. | `item1\|item2\|...` where `item` follows the [[Cast Items]] format. | `true` | `false` | `true` |
 | `dismount` | Fires whenever the caster dismounts from an entity. | | `true` | `false` | `false` |
 | `dropitem` | Fires whenever a player drops an item. | `item1\|item2\|...` where `item` follows the [[Cast Items]] format. | `true` | `false` | `false` |
-| `enchant` | | `item1\|item2\|...` where `item` follows the [[Cast Items]] format. | `true` | `false` | `false` |
+| `enchant` | Fires whenever a player enchants an item. | `item1\|item2\|...` where `item` follows the [[Cast Items]] format. | `true` | `false` | `false` |
 | `entitytarget` | Fires when an entity targets another entity. | Pipe separated list of [target reasons](https://papermc.io/javadocs/paper/1.18/org/bukkit/event/entity/EntityTargetEvent.TargetReason.html). | `true` | `true` | `false` |
 | `enterbed` | Fires whenever a player enters a bed. | | `true` | `false` | `false` |
-| `equip/unequip` | Fires whenever a player equips or unequips their own armor. | `item1\|item2\|...` where `item` follows the [[Cast Items]] format. | `false` | `false` | `false` |
+| `equip` | Fires whenever a player equips armor (`PlayerArmorChangeEvent` with a new piece). | `item1\|item2\|...` where `item` follows the [[Cast Items]] format. Empty = any equip. | `false` | `false` | `false` |
 | `expireitem` | Fires whenever a magic item with an expiration timer is removed from the caster's inventory because it expired (scheduled purge, inventory interaction, join/load scan, etc.). Does not fire for expired items on the ground. | `item1\|item2\|...` where `item` follows the [[Cast Items]] format. | `false` | `false` | `false` |
 | `fataldamage` | Fires whenever an entity is dealt fatal damage. | `item1\|item2\|...` (where `item` follows the [[Cast Items]] format). Among items you can put [damage causes](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html). | `true` | `false` | `false` |
 | `fish` | Fires whenever a player is fishing. | Comma separated list of [fishing states](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/player/PlayerFishEvent.State.html) or [entity types](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html). | `true` | `true` | `true` |
@@ -91,6 +96,7 @@ triggers:
 | `mountjump` | Fires whenever a horse jumps. The caster will be all the riders of the horse, not the horse itself. | | `true` | `false` | `false` |
 | `kill` | Fires whenever a player kills an entity. | Comma-separated list of entity types that can activate this passive trigger (should instead the use option `can-trigger`). | `true` | `true` | `false` |
 | `leavebed` | Fires whenever a player leaves a bed. | `true` | `false` | `false` |
+| `leftclick` | Fires whenever a player left-clicks air or a block (no item/block filter). Prefer `leftclickitem` / `leftclickblocktype` / `leftclickblockcoord` when you need filters. | | `true` | `false` | `false` |
 | `leftclickblockcoord` | Fires whenever a player left-clicks a block at a specified location. | Semicolon-separated list of locations to listen to, with the format  `worldname,x,y,z`. | `true` | `false` | `true` |
 | `leftclickblocktype` | Fires whenever a player left-clicks a block. | Comma-separated list of block [materials](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html). | `true` | `false` | `true` |
 | `leftclickitem` | Fires whenever a player left-clicks. | `item1\|item2\|...` where `item` follows the [[Cast Items]] format. | `true` | `false` | `false` |
@@ -136,6 +142,7 @@ triggers:
 | `takedamage` | Fires whenever an entity takes damage from another entity. | `item1\|item2\|...` (where `item` follows the [[Cast Items]] format). Among items you can put [damage causes](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html). | `true` | `true` | `false` |
 | `teleport` | Fires whenever a player teleports. | Comma separated list of [teleport causes](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/player/PlayerTeleportEvent.TeleportCause.html). | `true` | `false` | `false` |
 | `ticks` | Fires on a tick interval defined. | Server ticks | `false` | `false` | `false` |
+| `unequip` | Fires whenever a player unequips armor (`PlayerArmorChangeEvent` when the new piece is empty/air). | `item1\|item2\|...` where `item` follows the [[Cast Items]] format (matches the removed piece). Empty = any unequip. | `false` | `false` | `false` |
 | `worldchange` | Fires whenever a player teleports to another world. | Comma-separated list of world names. | `true` | `false` | `false` |
 
 ## Event Priority:

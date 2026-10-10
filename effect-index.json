@@ -1,0 +1,1580 @@
+{
+  "generated": "2026-10-10",
+  "effects": [
+    {
+      "name": "armorstand",
+      "class": "ArmorStandEffect",
+      "wiki": "Armorstand-Effect.md",
+      "options": [
+        {
+          "key": "armorstand",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "custom-name",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "custom-name-visible",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "gravity",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "head",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "mainhand",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "offhand",
+          "configData": false,
+          "inWiki": true
+        }
+      ]
+    },
+    {
+      "name": "actionbartext",
+      "class": "ActionBarTextEffect",
+      "wiki": "Action-Bar-Text-Effect.md",
+      "options": [
+        {
+          "key": "broadcast",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "message",
+          "configData": false,
+          "inWiki": true
+        }
+      ]
+    },
+    {
+      "name": "bossbar",
+      "class": "BossBarEffect",
+      "wiki": "Boss-Bar-Effect.md",
+      "options": [
+        {
+          "key": "broadcast",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "color",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "duration",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "max-value",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "max-variable",
+          "configData": false,
+          "inWiki": false
+        },
+        {
+          "key": "namespace-key",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "progress",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "remove",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "style",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "title",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "variable",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "visible",
+          "configData": false,
+          "inWiki": true
+        }
+      ]
+    },
+    {
+      "name": "broadcast",
+      "class": "BroadcastEffect",
+      "wiki": "Broadcast-Effect.md",
+      "options": [
+        {
+          "key": "message",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "range",
+          "configData": true,
+          "inWiki": true
+        },
+        {
+          "key": "targeted",
+          "configData": false,
+          "inWiki": true
+        }
+      ]
+    },
+    {
+      "name": "cloud",
+      "class": "CloudEffect",
+      "wiki": "Cloud-Effect.md",
+      "options": [
+        {
+          "key": "cloudColor",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "cloudParticle",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "cloudParticles",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "cloudSize",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "cloudSpeed",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "increaseHeight",
+          "configData": true,
+          "inWiki": true
+        },
+        {
+          "key": "iterations",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "mainParticle",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "mainParticles",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "particleRadius",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "period",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "radius",
+          "configData": true,
+          "inWiki": false
+        },
+        {
+          "key": "type",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "yOffset",
+          "configData": false,
+          "inWiki": true
+        }
+      ]
+    },
+    {
+      "name": "dragondeath",
+      "class": "DragonDeathEffect",
+      "wiki": null,
+      "options": []
+    },
+    {
+      "name": "ender",
+      "class": "EnderSignalEffect",
+      "wiki": null,
+      "options": []
+    },
+    {
+      "name": "entity",
+      "class": "EntityEffect",
+      "wiki": "Entity-Effect.md",
+      "options": [
+        {
+          "key": "ai",
+          "configData": true,
+          "inWiki": true
+        },
+        {
+          "key": "entity",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "gravity",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "riding",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "silent",
+          "configData": false,
+          "inWiki": true
+        }
+      ]
+    },
+    {
+      "name": "explosion",
+      "class": "ExplosionEffect",
+      "wiki": null,
+      "options": []
+    },
+    {
+      "name": "fireworks",
+      "class": "FireworksEffect",
+      "wiki": "Firework-Effect.md",
+      "options": [
+        {
+          "key": "colors",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "fade-colors",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "flicker",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "flight",
+          "configData": true,
+          "inWiki": true
+        },
+        {
+          "key": "trail",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "type",
+          "configData": true,
+          "inWiki": false
+        }
+      ]
+    },
+    {
+      "name": "fontanimation",
+      "class": "FontAnimationEffect",
+      "wiki": "FontAnimation-Effect.md",
+      "options": [
+        {
+          "key": "ceiling-frame",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "delay",
+          "configData": false,
+          "inWiki": false
+        },
+        {
+          "key": "duration",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "fade-in",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "fade-out",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "floor-frame",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "interval",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "name",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "prefix",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "reverse",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "start-frame",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "title-part",
+          "configData": false,
+          "inWiki": true
+        }
+      ]
+    },
+    {
+      "name": "itemcooldown",
+      "class": "ItemCooldownEffect",
+      "wiki": null,
+      "options": [
+        {
+          "key": "duration",
+          "configData": true,
+          "inWiki": false
+        },
+        {
+          "key": "item",
+          "configData": true,
+          "inWiki": false
+        }
+      ]
+    },
+    {
+      "name": "itemspray",
+      "class": "ItemSprayEffect",
+      "wiki": "Item-Spray-Effect.md",
+      "options": [
+        {
+          "key": "amount",
+          "configData": true,
+          "inWiki": true
+        },
+        {
+          "key": "custom-model-data",
+          "configData": true,
+          "inWiki": false
+        },
+        {
+          "key": "duration",
+          "configData": true,
+          "inWiki": true
+        },
+        {
+          "key": "fake",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "force",
+          "configData": true,
+          "inWiki": true
+        },
+        {
+          "key": "resolve-force-per-item",
+          "configData": false,
+          "inWiki": false
+        },
+        {
+          "key": "type",
+          "configData": true,
+          "inWiki": true
+        },
+        {
+          "key": "view-distance",
+          "configData": false,
+          "inWiki": false
+        }
+      ]
+    },
+    {
+      "name": "lightning",
+      "class": "LightningEffect",
+      "wiki": null,
+      "options": []
+    },
+    {
+      "name": "nova",
+      "class": "NovaEffect",
+      "wiki": "Nova-Effect.md",
+      "options": [
+        {
+          "key": "circle-shape",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "expand-interval",
+          "configData": true,
+          "inWiki": true
+        },
+        {
+          "key": "expanding-radius-change",
+          "configData": true,
+          "inWiki": true
+        },
+        {
+          "key": "height-per-tick",
+          "configData": true,
+          "inWiki": true
+        },
+        {
+          "key": "radius",
+          "configData": true,
+          "inWiki": true
+        },
+        {
+          "key": "range",
+          "configData": true,
+          "inWiki": true
+        },
+        {
+          "key": "remove-previous-blocks",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "start-radius",
+          "configData": true,
+          "inWiki": true
+        },
+        {
+          "key": "type",
+          "configData": true,
+          "inWiki": true
+        },
+        {
+          "key": "types",
+          "configData": false,
+          "inWiki": true
+        }
+      ]
+    },
+    {
+      "name": "particles",
+      "class": "ParticlesEffect",
+      "wiki": "Particles-Effect.md",
+      "options": [
+        {
+          "key": "arrival-time",
+          "configData": true,
+          "inWiki": false
+        },
+        {
+          "key": "color",
+          "configData": true,
+          "inWiki": true
+        },
+        {
+          "key": "count",
+          "configData": true,
+          "inWiki": true
+        },
+        {
+          "key": "force",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "horiz-spread",
+          "configData": true,
+          "inWiki": true
+        },
+        {
+          "key": "material",
+          "configData": true,
+          "inWiki": true
+        },
+        {
+          "key": "particle-name",
+          "configData": true,
+          "inWiki": true
+        },
+        {
+          "key": "radius",
+          "configData": true,
+          "inWiki": false
+        },
+        {
+          "key": "sculk-charge-rotation",
+          "configData": true,
+          "inWiki": false
+        },
+        {
+          "key": "shriek-delay",
+          "configData": true,
+          "inWiki": false
+        },
+        {
+          "key": "size",
+          "configData": true,
+          "inWiki": true
+        },
+        {
+          "key": "speed",
+          "configData": true,
+          "inWiki": true
+        },
+        {
+          "key": "static-destination",
+          "configData": false,
+          "inWiki": false
+        },
+        {
+          "key": "to-color",
+          "configData": true,
+          "inWiki": false
+        },
+        {
+          "key": "vert-spread",
+          "configData": true,
+          "inWiki": true
+        },
+        {
+          "key": "vibration-destination",
+          "configData": true,
+          "inWiki": false
+        },
+        {
+          "key": "vibration-offset",
+          "configData": false,
+          "inWiki": false
+        },
+        {
+          "key": "vibration-origin",
+          "configData": true,
+          "inWiki": false
+        },
+        {
+          "key": "vibration-relative-offset",
+          "configData": false,
+          "inWiki": false
+        },
+        {
+          "key": "x-spread",
+          "configData": true,
+          "inWiki": true
+        },
+        {
+          "key": "y-spread",
+          "configData": true,
+          "inWiki": true
+        },
+        {
+          "key": "z-spread",
+          "configData": true,
+          "inWiki": true
+        }
+      ]
+    },
+    {
+      "name": "particlespersonal",
+      "class": "ParticlesPersonalEffect",
+      "wiki": "Particles-Effect.md",
+      "options": [
+        {
+          "key": "color",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "count",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "force",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "horiz-spread",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "material",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "particle-name",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "size",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "speed",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "target",
+          "configData": true,
+          "inWiki": false
+        },
+        {
+          "key": "vert-spread",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "x-spread",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "y-spread",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "z-spread",
+          "configData": false,
+          "inWiki": true
+        }
+      ]
+    },
+    {
+      "name": "particlecloud",
+      "class": "ParticleCloudEffect",
+      "wiki": "Particle-Cloud-Effect.md",
+      "options": [
+        {
+          "key": "color",
+          "configData": true,
+          "inWiki": false
+        },
+        {
+          "key": "duration",
+          "configData": true,
+          "inWiki": true
+        },
+        {
+          "key": "particle",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "radius",
+          "configData": true,
+          "inWiki": true
+        },
+        {
+          "key": "radius-per-tick",
+          "configData": true,
+          "inWiki": true
+        },
+        {
+          "key": "y-offset",
+          "configData": true,
+          "inWiki": true
+        }
+      ]
+    },
+    {
+      "name": "potion",
+      "class": "PotionEffect",
+      "wiki": null,
+      "options": [
+        {
+          "key": "color",
+          "configData": true,
+          "inWiki": false
+        },
+        {
+          "key": "duration",
+          "configData": true,
+          "inWiki": false
+        }
+      ]
+    },
+    {
+      "name": "smokeswirl",
+      "class": "SmokeSwirlEffect",
+      "wiki": null,
+      "options": [
+        {
+          "key": "duration",
+          "configData": true,
+          "inWiki": false
+        },
+        {
+          "key": "interval",
+          "configData": true,
+          "inWiki": false
+        }
+      ]
+    },
+    {
+      "name": "smoketrail",
+      "class": "SmokeTrailEffect",
+      "wiki": null,
+      "options": [
+        {
+          "key": "interval",
+          "configData": true,
+          "inWiki": false
+        }
+      ]
+    },
+    {
+      "name": "sound",
+      "class": "SoundEffect",
+      "wiki": "Sound-Effect.md",
+      "options": [
+        {
+          "key": "category",
+          "configData": true,
+          "inWiki": true
+        },
+        {
+          "key": "pitch",
+          "configData": true,
+          "inWiki": true
+        },
+        {
+          "key": "sound",
+          "configData": true,
+          "inWiki": true
+        },
+        {
+          "key": "volume",
+          "configData": true,
+          "inWiki": true
+        }
+      ]
+    },
+    {
+      "name": "soundpersonal",
+      "class": "SoundPersonalEffect",
+      "wiki": "Sound-Effect.md",
+      "options": [
+        {
+          "key": "broadcast",
+          "configData": false,
+          "inWiki": false
+        },
+        {
+          "key": "category",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "pitch",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "resolve-category-per-player",
+          "configData": false,
+          "inWiki": false
+        },
+        {
+          "key": "resolve-pitch-per-player",
+          "configData": false,
+          "inWiki": false
+        },
+        {
+          "key": "resolve-sound-per-player",
+          "configData": false,
+          "inWiki": false
+        },
+        {
+          "key": "resolve-volume-per-player",
+          "configData": false,
+          "inWiki": false
+        },
+        {
+          "key": "sound",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "target",
+          "configData": true,
+          "inWiki": false
+        },
+        {
+          "key": "use-listener-as-target",
+          "configData": false,
+          "inWiki": false
+        },
+        {
+          "key": "volume",
+          "configData": false,
+          "inWiki": true
+        }
+      ]
+    },
+    {
+      "name": "spawn",
+      "class": "MobSpawnerEffect",
+      "wiki": null,
+      "options": []
+    },
+    {
+      "name": "splash",
+      "class": "SplashPotionEffect",
+      "wiki": null,
+      "options": [
+        {
+          "key": "potion",
+          "configData": true,
+          "inWiki": false
+        }
+      ]
+    },
+    {
+      "name": "title",
+      "class": "TitleEffect",
+      "wiki": "Title-Effect.md",
+      "options": [
+        {
+          "key": "broadcast",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "fade-in",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "fade-out",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "stay",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "subtitle",
+          "configData": false,
+          "inWiki": false
+        },
+        {
+          "key": "title",
+          "configData": false,
+          "inWiki": false
+        }
+      ]
+    },
+    {
+      "name": "toast",
+      "class": "ToastEffect",
+      "wiki": "Toast-Effects.md",
+      "options": [
+        {
+          "key": "broadcast",
+          "configData": true,
+          "inWiki": true
+        },
+        {
+          "key": "frame",
+          "configData": true,
+          "inWiki": true
+        },
+        {
+          "key": "icon",
+          "configData": true,
+          "inWiki": true
+        },
+        {
+          "key": "text",
+          "configData": true,
+          "inWiki": true
+        }
+      ]
+    },
+    {
+      "name": "effectlib",
+      "class": "EffectLibEffect",
+      "wiki": "Effectlib-Effect.md",
+      "options": [
+        {
+          "key": "arrivalTime",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "asynchronous",
+          "configData": true,
+          "inWiki": true
+        },
+        {
+          "key": "autoOrient",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "blockData",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "blockDuration",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "class",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "color",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "colors",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "delay",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "disappearWithOriginEntity",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "disappearWithTargetEntity",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "duration",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "effectlib",
+          "configData": false,
+          "inWiki": false
+        },
+        {
+          "key": "iterations",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "material",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "materialData",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "offset",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "particle",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "particleCount",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "particleData",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "particleOffsetX",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "particleOffsetY",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "particleOffsetZ",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "particleSize",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "period",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "pitch",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "pitchOffset",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "probability",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "relativeOffset",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "sculkChargeRotation",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "shriekDelay",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "speed",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "targetOffset",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "toColor",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "toColors",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "type",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "updateDirections",
+          "configData": true,
+          "inWiki": true
+        },
+        {
+          "key": "updateLocations",
+          "configData": true,
+          "inWiki": true
+        },
+        {
+          "key": "visibleRange",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "yaw",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "yawOffset",
+          "configData": false,
+          "inWiki": true
+        }
+      ]
+    },
+    {
+      "name": "effectlibline",
+      "class": "EffectLibLineEffect",
+      "wiki": "Effectlib-Effect.md",
+      "options": [
+        {
+          "key": "arrivalTime",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "asynchronous",
+          "configData": true,
+          "inWiki": true
+        },
+        {
+          "key": "autoOrient",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "blockData",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "blockDuration",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "class",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "color",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "colors",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "delay",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "disappearWithOriginEntity",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "disappearWithTargetEntity",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "duration",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "iterations",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "material",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "materialData",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "offset",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "particle",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "particleCount",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "particleData",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "particleOffsetX",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "particleOffsetY",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "particleOffsetZ",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "particleSize",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "period",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "pitch",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "pitchOffset",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "probability",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "relativeOffset",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "sculkChargeRotation",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "shriekDelay",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "speed",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "targetOffset",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "toColor",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "toColors",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "type",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "updateDirections",
+          "configData": true,
+          "inWiki": true
+        },
+        {
+          "key": "updateLocations",
+          "configData": true,
+          "inWiki": true
+        },
+        {
+          "key": "visibleRange",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "yaw",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "yawOffset",
+          "configData": false,
+          "inWiki": true
+        }
+      ]
+    },
+    {
+      "name": "effectlibentity",
+      "class": "EffectLibEntityEffect",
+      "wiki": "Effectlib-Effect.md",
+      "options": [
+        {
+          "key": "arrivalTime",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "asynchronous",
+          "configData": true,
+          "inWiki": true
+        },
+        {
+          "key": "autoOrient",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "blockData",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "blockDuration",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "class",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "color",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "colors",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "delay",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "disappearWithOriginEntity",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "disappearWithTargetEntity",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "duration",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "iterations",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "material",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "materialData",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "offset",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "particle",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "particleCount",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "particleData",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "particleOffsetX",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "particleOffsetY",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "particleOffsetZ",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "particleSize",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "period",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "pitch",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "pitchOffset",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "probability",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "relativeOffset",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "sculkChargeRotation",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "shriekDelay",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "speed",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "targetOffset",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "toColor",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "toColors",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "type",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "updateDirections",
+          "configData": true,
+          "inWiki": true
+        },
+        {
+          "key": "updateLocations",
+          "configData": true,
+          "inWiki": true
+        },
+        {
+          "key": "visibleRange",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "yaw",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "yawOffset",
+          "configData": false,
+          "inWiki": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,448 @@
+{
+  "generated": "2026-10-10",
+  "source": "PassiveManager.java",
+  "count": 86,
+  "triggers": [
+    {
+      "name": "anvil",
+      "javaClass": "AnvilListener",
+      "oneLiner": "Fires whenever a player puts an item in a slot of an anvil and attempts to repair it"
+    },
+    {
+      "name": "blockbreak",
+      "javaClass": "BlockBreakListener",
+      "oneLiner": "Fires whenever a player breaks a block"
+    },
+    {
+      "name": "blockdamage",
+      "javaClass": "BlockDamageListener",
+      "oneLiner": "Fires whenever an entity blocks incoming damage with a shield"
+    },
+    {
+      "name": "blockplace",
+      "javaClass": "BlockPlaceListener",
+      "oneLiner": "Fires whenever a player places a block"
+    },
+    {
+      "name": "buff",
+      "javaClass": "BuffListener",
+      "oneLiner": "Ensures the buff spells specified in `spells` are always active"
+    },
+    {
+      "name": "chat",
+      "javaClass": "ChatListener",
+      "oneLiner": "Fires whenever a player sends a chat message"
+    },
+    {
+      "name": "conjureitem",
+      "javaClass": "ConjureItemListener",
+      "oneLiner": "Fires whenever an entity conjures an item with a ConjureSpell"
+    },
+    {
+      "name": "consumeitem",
+      "javaClass": "ConsumeItemListener",
+      "oneLiner": "TODO: document \u2014 fires when a player consumes (eats/drinks) an item; TriggerVar is Cast Items filter"
+    },
+    {
+      "name": "craft",
+      "javaClass": "CraftListener",
+      "oneLiner": "Fires whenever a player crafts an item"
+    },
+    {
+      "name": "death",
+      "javaClass": "DeathListener",
+      "oneLiner": "Fires whenever an entity dies"
+    },
+    {
+      "name": "destroyitem",
+      "javaClass": "DestroyItemListener",
+      "oneLiner": "Fires when a dropped item takes fatal fire/lava damage (dropped by caster)"
+    },
+    {
+      "name": "dropitem",
+      "javaClass": "DropItemListener",
+      "oneLiner": "Fires whenever a player drops an item"
+    },
+    {
+      "name": "enterbed",
+      "javaClass": "EnterBedListener",
+      "oneLiner": "Fires whenever a player enters a bed"
+    },
+    {
+      "name": "dismount",
+      "javaClass": "DismountListener",
+      "oneLiner": "Fires whenever the caster dismounts from an entity"
+    },
+    {
+      "name": "enchant",
+      "javaClass": "EnchantListener",
+      "oneLiner": "Fires when a player enchants an item"
+    },
+    {
+      "name": "entitytarget",
+      "javaClass": "EntityTargetListener",
+      "oneLiner": "Fires when an entity targets another entity"
+    },
+    {
+      "name": "equip",
+      "javaClass": "EquipListener",
+      "oneLiner": "Fires when a player equips their own armor"
+    },
+    {
+      "name": "expireitem",
+      "javaClass": "ExpireItemListener",
+      "oneLiner": "Fires when a magic item expires and is purged from the caster's inventory"
+    },
+    {
+      "name": "fataldamage",
+      "javaClass": "FatalDamageListener",
+      "oneLiner": "Fires whenever an entity is dealt fatal damage"
+    },
+    {
+      "name": "fish",
+      "javaClass": "FishListener",
+      "oneLiner": "Fires whenever a player is fishing"
+    },
+    {
+      "name": "foodlevelchange",
+      "javaClass": "FoodLevelChangeListener",
+      "oneLiner": "Fires whenever a player's food level changes"
+    },
+    {
+      "name": "gamemodechange",
+      "javaClass": "GameModeChangeListener",
+      "oneLiner": "Fires whenever a player's game mode changes"
+    },
+    {
+      "name": "givedamage",
+      "javaClass": "GiveDamageListener",
+      "oneLiner": "Fires whenever an entity deals damage to another entity"
+    },
+    {
+      "name": "grindstone",
+      "javaClass": "GrindstoneListener",
+      "oneLiner": "Fires whenever a player puts an item in a grindstone slot"
+    },
+    {
+      "name": "hitarrow",
+      "javaClass": "HitArrowListener",
+      "oneLiner": "Fires whenever an entity hits an arrow shot on another entity"
+    },
+    {
+      "name": "hotbardeselect",
+      "javaClass": "HotbarDeselectListener",
+      "oneLiner": "Fires whenever a player deselects an item on their hotbar"
+    },
+    {
+      "name": "hotbarselect",
+      "javaClass": "HotbarSelectListener",
+      "oneLiner": "Fires whenever a player selects an item on their hotbar"
+    },
+    {
+      "name": "inventoryaction",
+      "javaClass": "InventoryActionListener",
+      "oneLiner": "Fires whenever a player opens or closes an inventory (excluding opening the player inventory)"
+    },
+    {
+      "name": "inventoryclick",
+      "javaClass": "InventoryClickListener",
+      "oneLiner": "Fires when a player performs an inventory click/action"
+    },
+    {
+      "name": "inventoryclose",
+      "javaClass": "InventoryCloseListener",
+      "oneLiner": "Fires whenever a player closes an inventory"
+    },
+    {
+      "name": "inventoryopen",
+      "javaClass": "InventoryOpenListener",
+      "oneLiner": "Fires whenever a player opens an inventory (excluding the player's inventory)"
+    },
+    {
+      "name": "join",
+      "javaClass": "JoinListener",
+      "oneLiner": "Fires whenever a player logs in to the server"
+    },
+    {
+      "name": "jump",
+      "javaClass": "JumpListener",
+      "oneLiner": "Fires when an entity jumps (cancel teleports them back)"
+    },
+    {
+      "name": "kill",
+      "javaClass": "KillListener",
+      "oneLiner": "Fires whenever a player kills an entity"
+    },
+    {
+      "name": "leavebed",
+      "javaClass": "LeaveBedListener",
+      "oneLiner": "Fires whenever a player leaves a bed"
+    },
+    {
+      "name": "leftclick",
+      "javaClass": "LeftClickListener",
+      "oneLiner": "TODO: document \u2014 fires on left-click air or block (no item/block TriggerVar)"
+    },
+    {
+      "name": "leftclickblockcoord",
+      "javaClass": "LeftClickBlockCoordListener",
+      "oneLiner": "Fires whenever a player left-clicks a block at a specified location"
+    },
+    {
+      "name": "leftclickblocktype",
+      "javaClass": "LeftClickBlockTypeListener",
+      "oneLiner": "Fires whenever a player left-clicks a block"
+    },
+    {
+      "name": "leftclickitem",
+      "javaClass": "LeftClickItemListener",
+      "oneLiner": "Fires whenever a player left-clicks"
+    },
+    {
+      "name": "loadcharacter",
+      "javaClass": "LoadCharacterListener",
+      "oneLiner": "Requires SneakyCharacterManager; fires when a player loads a character"
+    },
+    {
+      "name": "magicspellsloaded",
+      "javaClass": "MagicSpellsLoadedListener",
+      "oneLiner": "Fires whenever the plugin finishes loading"
+    },
+    {
+      "name": "manachange",
+      "javaClass": "ManaChangeListener",
+      "oneLiner": "Fires whenever a player's mana changes"
+    },
+    {
+      "name": "missarrow",
+      "javaClass": "MissArrowListener",
+      "oneLiner": "Fires whenever an entity misses an arrow shot"
+    },
+    {
+      "name": "mount",
+      "javaClass": "MountListener",
+      "oneLiner": "Fires whenever the caster mounts an entity"
+    },
+    {
+      "name": "mountjump",
+      "javaClass": "MountJumpListener",
+      "oneLiner": "Fires whenever a horse jumps"
+    },
+    {
+      "name": "offhandswap",
+      "javaClass": "OffhandSwapListener",
+      "oneLiner": "Fires whenever a player swaps their items between their main hand and offhand"
+    },
+    {
+      "name": "pickupitem",
+      "javaClass": "PickupItemListener",
+      "oneLiner": "Fires whenever a player picks up an item"
+    },
+    {
+      "name": "playeranimate",
+      "javaClass": "PlayerAnimationListener",
+      "oneLiner": "Fires whenever a player's arm animates due to performing an action"
+    },
+    {
+      "name": "playermove",
+      "javaClass": "PlayerMoveListener",
+      "oneLiner": "Fires whenever a player moves"
+    },
+    {
+      "name": "playermovetoblock",
+      "javaClass": "PlayerMoveToBlockListener",
+      "oneLiner": "Fires whenever a player moves from one block location to another"
+    },
+    {
+      "name": "potioneffect",
+      "javaClass": "PotionEffectListener",
+      "oneLiner": "Fires when an entity's potion effect status changes"
+    },
+    {
+      "name": "prepareenchant",
+      "javaClass": "PrepareEnchantListener",
+      "oneLiner": "Fires whenever a player puts an item in an enchantment table slot"
+    },
+    {
+      "name": "quit",
+      "javaClass": "QuitListener",
+      "oneLiner": "Fires whenever a player logs off the server"
+    },
+    {
+      "name": "regainhealth",
+      "javaClass": "RegainHealthListener",
+      "oneLiner": "Fires whenever an entity regenerates health"
+    },
+    {
+      "name": "resourcepack",
+      "javaClass": "ResourcePackListener",
+      "oneLiner": "Fires whenever a player's resource pack status changes"
+    },
+    {
+      "name": "respawn",
+      "javaClass": "RespawnListener",
+      "oneLiner": "Fires whenever a player respawns"
+    },
+    {
+      "name": "rightclickblockcoord",
+      "javaClass": "RightClickBlockCoordListener",
+      "oneLiner": "Fires whenever a player right-clicks a block at a specified location"
+    },
+    {
+      "name": "rightclickblocktype",
+      "javaClass": "RightClickBlockTypeListener",
+      "oneLiner": "Fires whenever a player right-clicks a block"
+    },
+    {
+      "name": "rightclickentity",
+      "javaClass": "RightClickEntityListener",
+      "oneLiner": "Fires whenever a player right-clicks an entity"
+    },
+    {
+      "name": "rightclickitem",
+      "javaClass": "RightClickItemListener",
+      "oneLiner": "Fires whenever a player right-clicks"
+    },
+    {
+      "name": "sheepshear",
+      "javaClass": "SheepShearListener",
+      "oneLiner": "Fires whenever a player shears a sheep"
+    },
+    {
+      "name": "shoot",
+      "javaClass": "ShootListener",
+      "oneLiner": "Fires when an entity shoots a bow/crossbow or throws a trident"
+    },
+    {
+      "name": "signbook",
+      "javaClass": "SignBookListener",
+      "oneLiner": "Fires whenever a player edits a book"
+    },
+    {
+      "name": "smith",
+      "javaClass": "SmithListener",
+      "oneLiner": "Fires whenever a player puts an item in a smithing table slot"
+    },
+    {
+      "name": "spellcasted",
+      "javaClass": "SpellCastedListener",
+      "oneLiner": "Fires whenever an entity has finished casting a spell"
+    },
+    {
+      "name": "spellcast",
+      "javaClass": "SpellCastListener",
+      "oneLiner": "Fires whenever an entity has started casting a spell"
+    },
+    {
+      "name": "spellselect",
+      "javaClass": "SpellSelectListener",
+      "oneLiner": "Fires whenever a player has selected a spell on a cast item or bound item"
+    },
+    {
+      "name": "spelltargeted",
+      "javaClass": "SpellTargetedListener",
+      "oneLiner": "Fires whenever an entity has been targeted by another entity with a spell"
+    },
+    {
+      "name": "spelltarget",
+      "javaClass": "SpellTargetListener",
+      "oneLiner": "Fires whenever an entity has targeted another entity with a spell"
+    },
+    {
+      "name": "startfly",
+      "javaClass": "StartFlyListener",
+      "oneLiner": "Fires whenever a player starts flying"
+    },
+    {
+      "name": "startglide",
+      "javaClass": "StartGlideListener",
+      "oneLiner": "Fires whenever an entity starts gliding"
+    },
+    {
+      "name": "startsneak",
+      "javaClass": "StartSneakListener",
+      "oneLiner": "Fires whenever a player starts sneaking"
+    },
+    {
+      "name": "startsprint",
+      "javaClass": "StartSprintListener",
+      "oneLiner": "Fires whenever a player starts sprinting"
+    },
+    {
+      "name": "startswim",
+      "javaClass": "StartSwimListener",
+      "oneLiner": "Fires whenever an entity starts swimming"
+    },
+    {
+      "name": "stopfly",
+      "javaClass": "StopFlyListener",
+      "oneLiner": "Fires whenever a player stops flying"
+    },
+    {
+      "name": "stopglide",
+      "javaClass": "StopGlideListener",
+      "oneLiner": "Fires whenever an entity stops gliding"
+    },
+    {
+      "name": "stopsneak",
+      "javaClass": "StopSneakListener",
+      "oneLiner": "Fires whenever a player stops sneaking"
+    },
+    {
+      "name": "stopsprint",
+      "javaClass": "StopSprintListener",
+      "oneLiner": "Fires whenever a player stops sprinting"
+    },
+    {
+      "name": "stopswim",
+      "javaClass": "StopSwimListener",
+      "oneLiner": "Fires whenever an entity stops swimming"
+    },
+    {
+      "name": "takedamage",
+      "javaClass": "TakeDamageListener",
+      "oneLiner": "Fires whenever an entity takes damage from another entity"
+    },
+    {
+      "name": "teleport",
+      "javaClass": "TeleportListener",
+      "oneLiner": "Fires whenever a player teleports"
+    },
+    {
+      "name": "ticks",
+      "javaClass": "TicksListener",
+      "oneLiner": "Fires on a tick interval defined"
+    },
+    {
+      "name": "unequip",
+      "javaClass": "UnequipListener",
+      "oneLiner": "Fires when a player unequips their own armor"
+    },
+    {
+      "name": "clonekilled",
+      "javaClass": "CloneKillListener",
+      "oneLiner": "TODO: document \u2014 fires when a false-player Display clone is removed from the world"
+    },
+    {
+      "name": "clonemoved",
+      "javaClass": "CloneMoveListener",
+      "oneLiner": "TODO: document \u2014 fires when a false-player Display clone teleports/moves"
+    },
+    {
+      "name": "worldchange",
+      "javaClass": "WorldChangeListener",
+      "oneLiner": "Fires whenever a player teleports to another world"
+    }
+  ],
+  "mismatches": {
+    "javaMissingFromPassiveSpellTable": [
+      "consumeitem",
+      "leftclick",
+      "clonekilled",
+      "clonemoved"
+    ],
+    "wikiOnlyNotRegistered": [
+      "equip/unequip"
+    ]
+  }
+}

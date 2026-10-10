@@ -1,5 +1,39 @@
 {
   "generated": "2026-10-10",
+  "coverage": {
+    "spells": 198,
+    "optionsTotal": 1576,
+    "optionsConfigDataYes": 480,
+    "optionsConfigDataNo": 1096,
+    "pctConfigDataYes": 30.5,
+    "byCategory": {
+      "buff": {
+        "options": 130,
+        "configDataYes": 37,
+        "pct": 28.5
+      },
+      "command": {
+        "options": 115,
+        "configDataYes": 0,
+        "pct": 0.0
+      },
+      "general": {
+        "options": 156,
+        "configDataYes": 21,
+        "pct": 13.5
+      },
+      "instant": {
+        "options": 386,
+        "configDataYes": 160,
+        "pct": 41.5
+      },
+      "targeted": {
+        "options": 789,
+        "configDataYes": 262,
+        "pct": 33.2
+      }
+    }
+  },
   "spells": [
     {
       "class": "AutoPickupSpell",
