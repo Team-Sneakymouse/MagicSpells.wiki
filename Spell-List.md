@@ -73,6 +73,7 @@
 * [Forcepush Spell](ForcepushSpell)
 * [Gate Spell](GateSpell)
 * [Item Projectile Spell](ItemProjectileSpell)
+* [Item Tag Spell](ItemTagSpell)
 * [Leap Spell](LeapSpell)
 * [Magnet Spell](MagnetSpell)
 * [Mana Spell](ManaSpell)

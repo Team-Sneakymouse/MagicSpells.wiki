@@ -58,7 +58,7 @@ Reports include timestamps, elapsed time, server ticks, server/plugin versions, 
 1. Capture representative activity. Group self time by spell to find measured cost without adding nested inclusive totals twice.
 2. Inspect `task`, `event`, and `passive` rows. Passive ticker task details include `TicksListener$Ticker` and the interval.
 3. Inspect `reagents` and `inventory_scan` for expensive spells. Compare scan duration, matching counts, and invocation volume.
-4. For migration scans, inspect the `ItemTagSpell.onInventoryOpen` event row for the configured spell. Capture ordinary chests, spell menus, and vault interfaces separately under controlled actions; reports do not classify inventory sources.
+4. For migration scans, inspect MagicSpells item-updater event rows (`PersistentDataUpdater` / `ChunkMagicItemListener`) rather than a per-spell inventory-open handler — [[ItemTagSpell]] registers mappings into that shared tag-then-update path. Capture ordinary chests, spell menus, and vault interfaces separately under controlled actions; reports do not classify inventory sources.
 5. Repeat a matched test after changing one variable. Verify overall MSPT and stack-level costs separately with Spark.
 
 At most 4,096 operation/spell/detail keys are retained. Further new keys increment `droppedScopes`; their counters are discarded rather than assigned to another spell. Reports with drops have incomplete timing and attribution.
