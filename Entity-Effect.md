@@ -6,13 +6,15 @@ This effect only works on the `projectile` effect position. The effect spawns an
 
 # Configuration:
 
-| Option | Description | Variable Type | Default Value |
-|---|---|---|---|
-| `entity` | A configuration section holding [[Entity Data]]. | Section | null |
-| `silent` | Defines the entity's silent state. | Boolean | false |
-| `gravity` | Defines the entity's gravity state. | Boolean | false |
-| `ai` | Defines the entity's AI state. | Boolean | true |
-| `riding` | Whether the entity spawns riding the caster. Recommended to use with position caster or buff. | Boolean | false |
+> **Shared options:** [[Spell Effects]] (positions / general effect keys). This page lists only options this effect type owns.
+
+| Option | Description | Type | Default | ConfigData |
+|---|---|---|---|---|
+| `entity` | A configuration section holding [[Entity Data]]. | Section | null | no |
+| `silent` | Defines the entity's silent state. | Boolean | false | no |
+| `gravity` | Defines the entity's gravity state. | Boolean | false | no |
+| `ai` | Defines the entity's AI state. | Boolean | true | no |
+| `riding` | Whether the entity spawns riding the caster. Recommended to use with position caster or buff. | Boolean | false | no |
 
 # Example:
 

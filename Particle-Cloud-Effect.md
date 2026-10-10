@@ -3,13 +3,17 @@
 [Source Code](https://github.com/Team-Sneakymouse/MagicSpells/blob/DvZ/core/src/main/java/com/nisovin/magicspells/spelleffects/ParticleCloudEffect.java)
 
 ### Configuration:
-| Option | Description | Default Value |
-|---|---|---|
-| `duration` | How long should the cloud last (in ticks) | 60 |
-| `radius-per-tick` | How much bigger should the radius get every tick? | 0 |
-| `particle` | The particle name to use for the cloud. [List of particle names.](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.html) | EXPLOSION_NORMAL |
-| `radius` | The initial radius for the cloud | 5 |
-| `y-offset` | the starting y offset of the effect | 0 |
+
+> **Shared options:** [[Spell Effects]] (positions / general effect keys). This page lists only options this effect type owns.
+
+| Option | Description | Default Value | ConfigData |
+|---|---|---|---|
+| `duration` | How long should the cloud last (in ticks) | 60 | yes |
+| `radius-per-tick` | How much bigger should the radius get every tick? | 0 | yes |
+| `particle` | The particle name to use for the cloud. [List of particle names.](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.html) | EXPLOSION_NORMAL | no |
+| `radius` | The initial radius for the cloud | 5 | yes |
+| `y-offset` | the starting y offset of the effect | 0 | yes |
+| `color` | Cloud / particle color (RGB int or hex, depending on effect). | 0xFF0000 | yes |
 
 ### Example:
 ```yaml

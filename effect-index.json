@@ -88,7 +88,7 @@
         {
           "key": "max-variable",
           "configData": false,
-          "inWiki": false
+          "inWiki": true
         },
         {
           "key": "namespace-key",
@@ -181,7 +181,7 @@
         },
         {
           "key": "increaseHeight",
-          "configData": true,
+          "configData": false,
           "inWiki": true
         },
         {
@@ -212,7 +212,7 @@
         {
           "key": "radius",
           "configData": true,
-          "inWiki": false
+          "inWiki": true
         },
         {
           "key": "type",
@@ -245,7 +245,7 @@
       "options": [
         {
           "key": "ai",
-          "configData": true,
+          "configData": false,
           "inWiki": true
         },
         {
@@ -309,7 +309,7 @@
         {
           "key": "type",
           "configData": true,
-          "inWiki": false
+          "inWiki": true
         }
       ]
     },
@@ -326,7 +326,7 @@
         {
           "key": "delay",
           "configData": false,
-          "inWiki": false
+          "inWiki": true
         },
         {
           "key": "duration",
@@ -410,7 +410,7 @@
         {
           "key": "custom-model-data",
           "configData": true,
-          "inWiki": false
+          "inWiki": true
         },
         {
           "key": "duration",
@@ -430,7 +430,7 @@
         {
           "key": "resolve-force-per-item",
           "configData": false,
-          "inWiki": false
+          "inWiki": true
         },
         {
           "key": "type",
@@ -440,7 +440,7 @@
         {
           "key": "view-distance",
           "configData": false,
-          "inWiki": false
+          "inWiki": true
         }
       ]
     },
@@ -515,7 +515,7 @@
         {
           "key": "arrival-time",
           "configData": true,
-          "inWiki": false
+          "inWiki": true
         },
         {
           "key": "color",
@@ -550,17 +550,17 @@
         {
           "key": "radius",
           "configData": true,
-          "inWiki": false
+          "inWiki": true
         },
         {
           "key": "sculk-charge-rotation",
           "configData": true,
-          "inWiki": false
+          "inWiki": true
         },
         {
           "key": "shriek-delay",
           "configData": true,
-          "inWiki": false
+          "inWiki": true
         },
         {
           "key": "size",
@@ -575,12 +575,17 @@
         {
           "key": "static-destination",
           "configData": false,
-          "inWiki": false
+          "inWiki": true
+        },
+        {
+          "key": "target",
+          "configData": true,
+          "inWiki": true
         },
         {
           "key": "to-color",
           "configData": true,
-          "inWiki": false
+          "inWiki": true
         },
         {
           "key": "vert-spread",
@@ -590,22 +595,22 @@
         {
           "key": "vibration-destination",
           "configData": true,
-          "inWiki": false
+          "inWiki": true
         },
         {
           "key": "vibration-offset",
           "configData": false,
-          "inWiki": false
+          "inWiki": true
         },
         {
           "key": "vibration-origin",
           "configData": true,
-          "inWiki": false
+          "inWiki": true
         },
         {
           "key": "vibration-relative-offset",
           "configData": false,
-          "inWiki": false
+          "inWiki": true
         },
         {
           "key": "x-spread",
@@ -630,13 +635,18 @@
       "wiki": "Particles-Effect.md",
       "options": [
         {
+          "key": "arrival-time",
+          "configData": true,
+          "inWiki": true
+        },
+        {
           "key": "color",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "count",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
@@ -646,52 +656,97 @@
         },
         {
           "key": "horiz-spread",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "material",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "particle-name",
-          "configData": false,
+          "configData": true,
+          "inWiki": true
+        },
+        {
+          "key": "radius",
+          "configData": true,
+          "inWiki": true
+        },
+        {
+          "key": "sculk-charge-rotation",
+          "configData": true,
+          "inWiki": true
+        },
+        {
+          "key": "shriek-delay",
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "size",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "speed",
+          "configData": true,
+          "inWiki": true
+        },
+        {
+          "key": "static-destination",
           "configData": false,
           "inWiki": true
         },
         {
           "key": "target",
           "configData": true,
-          "inWiki": false
+          "inWiki": true
+        },
+        {
+          "key": "to-color",
+          "configData": true,
+          "inWiki": true
         },
         {
           "key": "vert-spread",
+          "configData": true,
+          "inWiki": true
+        },
+        {
+          "key": "vibration-destination",
+          "configData": true,
+          "inWiki": true
+        },
+        {
+          "key": "vibration-offset",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "vibration-origin",
+          "configData": true,
+          "inWiki": true
+        },
+        {
+          "key": "vibration-relative-offset",
           "configData": false,
           "inWiki": true
         },
         {
           "key": "x-spread",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "y-spread",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "z-spread",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         }
       ]
@@ -704,7 +759,7 @@
         {
           "key": "color",
           "configData": true,
-          "inWiki": false
+          "inWiki": true
         },
         {
           "key": "duration",
@@ -785,6 +840,11 @@
       "wiki": "Sound-Effect.md",
       "options": [
         {
+          "key": "broadcast",
+          "configData": false,
+          "inWiki": true
+        },
+        {
           "key": "category",
           "configData": true,
           "inWiki": true
@@ -795,8 +855,38 @@
           "inWiki": true
         },
         {
+          "key": "resolve-category-per-player",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "resolve-pitch-per-player",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "resolve-sound-per-player",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "resolve-volume-per-player",
+          "configData": false,
+          "inWiki": true
+        },
+        {
           "key": "sound",
           "configData": true,
+          "inWiki": true
+        },
+        {
+          "key": "target",
+          "configData": true,
+          "inWiki": true
+        },
+        {
+          "key": "use-listener-as-target",
+          "configData": false,
           "inWiki": true
         },
         {
@@ -814,56 +904,56 @@
         {
           "key": "broadcast",
           "configData": false,
-          "inWiki": false
+          "inWiki": true
         },
         {
           "key": "category",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "pitch",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "resolve-category-per-player",
           "configData": false,
-          "inWiki": false
+          "inWiki": true
         },
         {
           "key": "resolve-pitch-per-player",
           "configData": false,
-          "inWiki": false
+          "inWiki": true
         },
         {
           "key": "resolve-sound-per-player",
           "configData": false,
-          "inWiki": false
+          "inWiki": true
         },
         {
           "key": "resolve-volume-per-player",
           "configData": false,
-          "inWiki": false
+          "inWiki": true
         },
         {
           "key": "sound",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "target",
           "configData": true,
-          "inWiki": false
+          "inWiki": true
         },
         {
           "key": "use-listener-as-target",
           "configData": false,
-          "inWiki": false
+          "inWiki": true
         },
         {
           "key": "volume",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         }
       ]
@@ -914,12 +1004,12 @@
         {
           "key": "subtitle",
           "configData": false,
-          "inWiki": false
+          "inWiki": true
         },
         {
           "key": "title",
           "configData": false,
-          "inWiki": false
+          "inWiki": true
         }
       ]
     },
@@ -957,7 +1047,7 @@
       "options": [
         {
           "key": "arrivalTime",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
@@ -967,17 +1057,17 @@
         },
         {
           "key": "autoOrient",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "blockData",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "blockDuration",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
@@ -987,152 +1077,152 @@
         },
         {
           "key": "color",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "colors",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "delay",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "disappearWithOriginEntity",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "disappearWithTargetEntity",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "duration",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "effectlib",
           "configData": false,
-          "inWiki": false
+          "inWiki": true
         },
         {
           "key": "iterations",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "material",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "materialData",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "offset",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "particle",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "particleCount",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "particleData",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "particleOffsetX",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "particleOffsetY",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "particleOffsetZ",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "particleSize",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "period",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "pitch",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "pitchOffset",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "probability",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "relativeOffset",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "sculkChargeRotation",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "shriekDelay",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "speed",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "targetOffset",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "toColor",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "toColors",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "type",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
@@ -1147,17 +1237,17 @@
         },
         {
           "key": "visibleRange",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "yaw",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "yawOffset",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         }
       ]
@@ -1169,7 +1259,7 @@
       "options": [
         {
           "key": "arrivalTime",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
@@ -1179,17 +1269,17 @@
         },
         {
           "key": "autoOrient",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "blockData",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "blockDuration",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
@@ -1199,147 +1289,152 @@
         },
         {
           "key": "color",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "colors",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "delay",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "disappearWithOriginEntity",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "disappearWithTargetEntity",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "duration",
+          "configData": true,
+          "inWiki": true
+        },
+        {
+          "key": "effectlib",
           "configData": false,
           "inWiki": true
         },
         {
           "key": "iterations",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "material",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "materialData",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "offset",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "particle",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "particleCount",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "particleData",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "particleOffsetX",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "particleOffsetY",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "particleOffsetZ",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "particleSize",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "period",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "pitch",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "pitchOffset",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "probability",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "relativeOffset",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "sculkChargeRotation",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "shriekDelay",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "speed",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "targetOffset",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "toColor",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "toColors",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "type",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
@@ -1354,17 +1449,17 @@
         },
         {
           "key": "visibleRange",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "yaw",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "yawOffset",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         }
       ]
@@ -1376,7 +1471,7 @@
       "options": [
         {
           "key": "arrivalTime",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
@@ -1386,17 +1481,17 @@
         },
         {
           "key": "autoOrient",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "blockData",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "blockDuration",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
@@ -1406,147 +1501,152 @@
         },
         {
           "key": "color",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "colors",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "delay",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "disappearWithOriginEntity",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "disappearWithTargetEntity",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "duration",
+          "configData": true,
+          "inWiki": true
+        },
+        {
+          "key": "effectlib",
           "configData": false,
           "inWiki": true
         },
         {
           "key": "iterations",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "material",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "materialData",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "offset",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "particle",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "particleCount",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "particleData",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "particleOffsetX",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "particleOffsetY",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "particleOffsetZ",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "particleSize",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "period",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "pitch",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "pitchOffset",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "probability",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "relativeOffset",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "sculkChargeRotation",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "shriekDelay",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "speed",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "targetOffset",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "toColor",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "toColors",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "type",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
@@ -1561,17 +1661,17 @@
         },
         {
           "key": "visibleRange",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "yaw",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "yawOffset",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         }
       ]

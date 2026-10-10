@@ -65,7 +65,21 @@ After adding or changing spells, effects, or modifier conditions, regenerate the
 
 ## Lint
 
-Spell feature page shape: `python3 scripts/check-page-shape.py` (or `MagicSpells-Workspace/scripts/wiki/check-page-shape.py`); `--strict` promotes warnings to errors.
+Spell feature page shape (from workspace root):
+
+```bash
+python3 scripts/wiki/check-page-shape.py --ci
+```
+
+**CI policy (gradual):** failures for missing `spell-class` fence, **Shared options** callout, or **ConfigData** column on an options table. Warnings only (do not fail CI): missing example, source link, or Description heading. Use `--strict` locally when promoting warnings.
+
+Regenerate machine indexes:
+
+```bash
+python3 scripts/wiki/generate-all.py
+```
+
+ConfigData improvement candidates: [[configdata-backlog]] (from `report-configdata-backlog.py`).
 
 ## Related
 

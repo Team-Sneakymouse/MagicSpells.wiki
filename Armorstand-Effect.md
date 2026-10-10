@@ -5,15 +5,17 @@ This effect only works on the `projectile` effect position. The effect spawns an
 
 # Configuration:
 
-| Option | Description | Variable Type | Default Value |
-|---|---|---|---|
-| `armorstand` | A configuration section holding [[Entity Data]]. | Section | null |
-| `gravity` | Defines the armor stand's gravity state. | Boolean | false |
-| `custom-name` | Defines the armor stand's custom name. | String | "" |
-| `custom-name-visible` | Defines the armor stand's custom name visibility. | Boolean | false |
-| `head` | Defines the magic item placed on the armor stand's head. | String | "" |
-| `mainhand` | Defines the magic item placed on the armor stand's main hand. | String | "" |
-| `offhand` | Defines the magic item placed on the armor stand's offhand. | String | "" |
+> **Shared options:** [[Spell Effects]] (positions / general effect keys). This page lists only options this effect type owns.
+
+| Option | Description | Type | Default | ConfigData |
+|---|---|---|---|---|
+| `armorstand` | A configuration section holding [[Entity Data]]. | Section | null | no |
+| `gravity` | Defines the armor stand's gravity state. | Boolean | false | no |
+| `custom-name` | Defines the armor stand's custom name. | String | "" | no |
+| `custom-name-visible` | Defines the armor stand's custom name visibility. | Boolean | false | no |
+| `head` | Defines the magic item placed on the armor stand's head. | String | "" | no |
+| `mainhand` | Defines the magic item placed on the armor stand's main hand. | String | "" | no |
+| `offhand` | Defines the magic item placed on the armor stand's offhand. | String | "" | no |
 
 # Example:
 

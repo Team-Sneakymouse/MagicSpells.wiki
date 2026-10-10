@@ -34,6 +34,16 @@
       "oneLiner": "Fires whenever a player sends a chat message"
     },
     {
+      "name": "clonekilled",
+      "javaClass": "CloneKillListener",
+      "oneLiner": "fires when a false-player Display clone is removed from the world"
+    },
+    {
+      "name": "clonemoved",
+      "javaClass": "CloneMoveListener",
+      "oneLiner": "fires when a false-player Display clone teleports/moves"
+    },
+    {
       "name": "conjureitem",
       "javaClass": "ConjureItemListener",
       "oneLiner": "Fires whenever an entity conjures an item with a ConjureSpell"
@@ -41,7 +51,7 @@
     {
       "name": "consumeitem",
       "javaClass": "ConsumeItemListener",
-      "oneLiner": "TODO: document \u2014 fires when a player consumes (eats/drinks) an item; TriggerVar is Cast Items filter"
+      "oneLiner": "fires when a player consumes (eats/drinks) an item; TriggerVar is Cast Items filter"
     },
     {
       "name": "craft",
@@ -59,24 +69,24 @@
       "oneLiner": "Fires when a dropped item takes fatal fire/lava damage (dropped by caster)"
     },
     {
-      "name": "dropitem",
-      "javaClass": "DropItemListener",
-      "oneLiner": "Fires whenever a player drops an item"
-    },
-    {
-      "name": "enterbed",
-      "javaClass": "EnterBedListener",
-      "oneLiner": "Fires whenever a player enters a bed"
-    },
-    {
       "name": "dismount",
       "javaClass": "DismountListener",
       "oneLiner": "Fires whenever the caster dismounts from an entity"
     },
     {
+      "name": "dropitem",
+      "javaClass": "DropItemListener",
+      "oneLiner": "Fires whenever a player drops an item"
+    },
+    {
       "name": "enchant",
       "javaClass": "EnchantListener",
       "oneLiner": "Fires when a player enchants an item"
+    },
+    {
+      "name": "enterbed",
+      "javaClass": "EnterBedListener",
+      "oneLiner": "Fires whenever a player enters a bed"
     },
     {
       "name": "entitytarget",
@@ -181,7 +191,7 @@
     {
       "name": "leftclick",
       "javaClass": "LeftClickListener",
-      "oneLiner": "TODO: document \u2014 fires on left-click air or block (no item/block TriggerVar)"
+      "oneLiner": "fires on left-click air or block (no item/block TriggerVar)"
     },
     {
       "name": "leftclickblockcoord",
@@ -324,14 +334,14 @@
       "oneLiner": "Fires whenever a player puts an item in a smithing table slot"
     },
     {
-      "name": "spellcasted",
-      "javaClass": "SpellCastedListener",
-      "oneLiner": "Fires whenever an entity has finished casting a spell"
-    },
-    {
       "name": "spellcast",
       "javaClass": "SpellCastListener",
       "oneLiner": "Fires whenever an entity has started casting a spell"
+    },
+    {
+      "name": "spellcasted",
+      "javaClass": "SpellCastedListener",
+      "oneLiner": "Fires whenever an entity has finished casting a spell"
     },
     {
       "name": "spellselect",
@@ -339,14 +349,14 @@
       "oneLiner": "Fires whenever a player has selected a spell on a cast item or bound item"
     },
     {
-      "name": "spelltargeted",
-      "javaClass": "SpellTargetedListener",
-      "oneLiner": "Fires whenever an entity has been targeted by another entity with a spell"
-    },
-    {
       "name": "spelltarget",
       "javaClass": "SpellTargetListener",
       "oneLiner": "Fires whenever an entity has targeted another entity with a spell"
+    },
+    {
+      "name": "spelltargeted",
+      "javaClass": "SpellTargetedListener",
+      "oneLiner": "Fires whenever an entity has been targeted by another entity with a spell"
     },
     {
       "name": "startfly",
@@ -419,30 +429,9 @@
       "oneLiner": "Fires when a player unequips their own armor"
     },
     {
-      "name": "clonekilled",
-      "javaClass": "CloneKillListener",
-      "oneLiner": "TODO: document \u2014 fires when a false-player Display clone is removed from the world"
-    },
-    {
-      "name": "clonemoved",
-      "javaClass": "CloneMoveListener",
-      "oneLiner": "TODO: document \u2014 fires when a false-player Display clone teleports/moves"
-    },
-    {
       "name": "worldchange",
       "javaClass": "WorldChangeListener",
       "oneLiner": "Fires whenever a player teleports to another world"
     }
-  ],
-  "mismatches": {
-    "javaMissingFromPassiveSpellTable": [
-      "consumeitem",
-      "leftclick",
-      "clonekilled",
-      "clonemoved"
-    ],
-    "wikiOnlyNotRegistered": [
-      "equip/unequip"
-    ]
-  }
+  ]
 }

@@ -3,19 +3,23 @@
 [Source Code](https://github.com/Team-Sneakymouse/MagicSpells/blob/DvZ/core/src/main/java/com/nisovin/magicspells/spelleffects/effecttypes/FontAnimationEffect.java)
 
 ### Configuration:
-| Option | Description | Variable Type | Default Value |
-|---|---|---|---|
-| `name` | The namespaced name of the font. This supports variable replacement. | String | "" |
-| `title-part` | Whether the animation should play out on the title, subtitle or actionbar. These have zoom levels of 4x, 2x and 1x respectively. | String | "subtitle" |
-| `prefix` | A text prefix that can be used for color codes. | String | null |
-| `interval` | How fast the animation plays. Animation fps = 20 / interval. | Integer | 1 |
-| `duration` | How long the animation should last in ticks. Total played frames = duration / interval. | Integer | 20 |
-| `start-frame` | The starting frame of the animation. | Integer | 0 |
-| `floor-frame` | The frame number where the animation should start over if it loops. | Integer | 0 |
-| `ceiling-frame` | The frame number where the animation should loop back to the floor-frame. | Integer | 999 |
-| `reverse` | Whether the animation should play in reverse. This also flips the functions of the floor frame and ceiling frame. | Boolean | false |
-| `fade-in` | A fade-in time in ticks. The first frame will be held in place until the fade-in is over. | Integer | 0 |
-| `fade-out` | A fade-out time in ticks. The last frame will be held in place until the fade-out is over. | Integer | 0 |
+
+> **Shared options:** [[Spell Effects]] (positions / general effect keys). This page lists only options this effect type owns.
+
+| Option | Description | Type | Default | ConfigData |
+|---|---|---|---|---|
+| `name` | The namespaced name of the font. This supports variable replacement. | String | "" | no |
+| `title-part` | Whether the animation should play out on the title, subtitle or actionbar. These have zoom levels of 4x, 2x and 1x respectively. | String | "subtitle" | no |
+| `prefix` | A text prefix that can be used for color codes. | String | null | no |
+| `interval` | How fast the animation plays. Animation fps = 20 / interval. | Integer | 1 | no |
+| `duration` | How long the animation should last in ticks. Total played frames = duration / interval. | Integer | 20 | no |
+| `start-frame` | The starting frame of the animation. | Integer | 0 | no |
+| `floor-frame` | The frame number where the animation should start over if it loops. | Integer | 0 | no |
+| `ceiling-frame` | The frame number where the animation should loop back to the floor-frame. | Integer | 999 | no |
+| `reverse` | Whether the animation should play in reverse. This also flips the functions of the floor frame and ceiling frame. | Boolean | false | no |
+| `fade-in` | A fade-in time in ticks. The first frame will be held in place until the fade-in is over. | Integer | 0 | no |
+| `fade-out` | A fade-out time in ticks. The last frame will be held in place until the fade-out is over. | Integer | 0 | no |
+| `delay` | Delay in ticks before the animation starts. | Integer | 0 | no |
 
 ### Example:
 ```yaml

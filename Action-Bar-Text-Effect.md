@@ -4,10 +4,12 @@
 
 ## Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `message` | Text to display. Supports color code and variable replacement. | null |
-| `broadcast` | Defines if this message should be broadcast to all players. | false |
+> **Shared options:** [[Spell Effects]] (positions / general effect keys). This page lists only options this effect type owns.
+
+| Option | Description | Default Value | ConfigData |
+|---|---|---|---|
+| `message` | Text to display. Supports color code and variable replacement. | null | no |
+| `broadcast` | Defines if this message should be broadcast to all players. | false | no |
 
 ## Example:
 ```yaml

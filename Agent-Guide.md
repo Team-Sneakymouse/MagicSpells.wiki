@@ -81,7 +81,9 @@ Generated inventory for agents (do not hand-edit):
 | [`spell-index.json`](spell-index.json) | `spell-class` → wiki page → owned options / ConfigData; top-level `coverage` |
 | [`effect-index.json`](effect-index.json) | effect name → Java class → wiki / owned options |
 | [`modifier-condition-index.json`](modifier-condition-index.json) | condition name → Java class → `inWikiDetail` / one-liner |
+| [`passive-trigger-index.json`](passive-trigger-index.json) | Passive `triggers:` name → Java listener → one-liner |
 | [`configdata-coverage.md`](configdata-coverage.md) | short ConfigData coverage table (from spell index) |
+| [`configdata-backlog.md`](configdata-backlog.md) | priority spells still heavy on static (`ConfigData: no`) keys |
 
 Regenerate from the workspace root:
 

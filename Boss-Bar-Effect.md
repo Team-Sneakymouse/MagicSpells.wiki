@@ -3,19 +3,23 @@
 [Source Code](https://github.com/Team-Sneakymouse/MagicSpells/blob/DvZ/core/src/main/java/com/nisovin/magicspells/spelleffects/effecttypes/BossBarEffect.java)
 
 ## Configuration:
-| Option | Description | Default Value |
-|---|---|---|
-| `title` | Title of the boss bar. | "" |
-| `color` | Case insensitive. Valid colors: `Pink`, `blue`, `red`, `green`, `yellow`, `purple` and `white`. | red |
-| `style` | Case insensitive. Valid style values: `Solid`, `segmented_6`, `segmented_10`, `segmented_12` and `segmented_20`. | solid |
-| `variable` | Name of the variable to display on the boss bar. | "" |
-| `max-value` | Max value for the variable. | 100 |
-| `duration` | Duration of the boss bar. 0 is indefinite. | 60 |
-| `progress` | Progress of the boss bar. | 1 |
-| `broadcast` | Defines if this boss bar should be broadcast to all players. | false |
-| `remove` | If true, instead removes the boss bar associated with the namespace key. | false |
-| `visible` | Defines if the boss bar is visible. | true |
-| `namespace-key` | Defines boss bar namespace to allow for multiple bars to be present at a time. | "" |
+
+> **Shared options:** [[Spell Effects]] (positions / general effect keys). This page lists only options this effect type owns.
+
+| Option | Description | Default Value | ConfigData |
+|---|---|---|---|
+| `title` | Title of the boss bar. | "" | no |
+| `color` | Case insensitive. Valid colors: `Pink`, `blue`, `red`, `green`, `yellow`, `purple` and `white`. | red | no |
+| `style` | Case insensitive. Valid style values: `Solid`, `segmented_6`, `segmented_10`, `segmented_12` and `segmented_20`. | solid | no |
+| `variable` | Name of the variable to display on the boss bar. | "" | no |
+| `max-value` | Max value for the variable. | 100 | no |
+| `duration` | Duration of the boss bar. 0 is indefinite. | 60 | no |
+| `progress` | Progress of the boss bar. | 1 | no |
+| `broadcast` | Defines if this boss bar should be broadcast to all players. | false | no |
+| `remove` | If true, instead removes the boss bar associated with the namespace key. | false | no |
+| `visible` | Defines if the boss bar is visible. | true | no |
+| `namespace-key` | Defines boss bar namespace to allow for multiple bars to be present at a time. | "" | no |
+| `max-variable` | Variable name used as the max value (overrides `max-value` when set). | "" | no |
 
 ## Example:
 ```yaml

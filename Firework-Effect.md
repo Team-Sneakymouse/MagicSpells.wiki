@@ -3,13 +3,17 @@
 [Source Code](https://github.com/Team-Sneakymouse/MagicSpells/blob/DvZ/core/src/main/java/com/nisovin/magicspells/spelleffects/effecttypes/FireworksEffect.java)
 
 ### Configuration:
-| Option | Description | Default Value |
-|---|---|---|
-| `flicker` | Whether the firework should flicker | no |
-| `trail` | Should the firework have a trail? | no |
-| `colors` | a list of hexadecimal colors for the explosion (example: `ffffff,000000`) | FF0000 |
-| `fade-colors` | a list of hexadecimal colors for the after fading of the explosion (example: `ffffff,000000`) | FF0000 |
-| `flight` | How long should the firework fly before exploding | 0 |
+
+> **Shared options:** [[Spell Effects]] (positions / general effect keys). This page lists only options this effect type owns.
+
+| Option | Description | Default Value | ConfigData |
+|---|---|---|---|
+| `flicker` | Whether the firework should flicker | no | no |
+| `trail` | Should the firework have a trail? | no | no |
+| `colors` | a list of hexadecimal colors for the explosion (example: `ffffff,000000`) | FF0000 | no |
+| `fade-colors` | a list of hexadecimal colors for the after fading of the explosion (example: `ffffff,000000`) | FF0000 | no |
+| `flight` | How long should the firework fly before exploding | 0 | yes |
+| `type` | Firework effect type index (0–4). | 0 | yes |
 
 ### Example:
 ```yaml
