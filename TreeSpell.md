@@ -10,29 +10,12 @@ A targeted spell that makes a tree grow at the targeted location.
 
 # Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `tree-type` | [Type of the tree](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/TreeType.html) | tree |
-| `animation-speed` | Speed of the tree grow animation. | 20 |
+| Option | Description | Default Value | ConfigData |
+|---|---|---|---|
+| `tree-type` | [Type of the tree](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/TreeType.html). | tree | no |
+| `animation-speed` | Speed of the tree grow animation. | 20 | yes |
 
-Tree types:
-  - tree
-  - big_tree
-  - redwood
-  - tall_redwood
-  - birch
-  - jungle
-  - small_jungle
-  - cocoa_tree
-  - jungle_bush
-  - red_mushroom
-  - brown_mushroom
-  - swamp
-  - acacia
-  - dark_oak
-  - mega_redwood
-  - tall_birch
-  - chorus_plant
+Tree types include: tree, big_tree, redwood, tall_redwood, birch, jungle, small_jungle, cocoa_tree, jungle_bush, red_mushroom, brown_mushroom, swamp, acacia, dark_oak, mega_redwood, tall_birch, chorus_plant.
 
 # Example:
 

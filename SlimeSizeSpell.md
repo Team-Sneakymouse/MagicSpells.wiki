@@ -6,20 +6,20 @@ spell-class: ".targeted.SlimeSizeSpell"
 
 # Description:
 
-Targeted Spell. Sets slime's size.
+Targeted Spell. Sets a slime's size.
 
-# Configuration Options:
+# Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `size` | Sets the slime's size through [variable modification](Variable-Modification#varmod). | `=5` |
-| `min-size` | Minimum size. | `0` |
-| `max-size` | Maximum size | `20` |
+| Option | Description | Default Value | ConfigData |
+|---|---|---|---|
+| `size` | Sets the slime's size through [variable modification](Variable-Modification#varmod). | `=5` | no |
+| `min-size` | Minimum size. | 0 | yes |
+| `max-size` | Maximum size. | 20 | yes |
 
-# Spell Example:
+# Example:
 
 ```yaml
-slime: 
+slime:
     spell-class: ".targeted.SlimeSizeSpell"
     cast-item: stick
     cooldown: 15

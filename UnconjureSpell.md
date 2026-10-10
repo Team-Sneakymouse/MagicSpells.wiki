@@ -10,9 +10,9 @@ Instant Spell. Removes specified items from the caster's inventory including the
 
 # Configuration:
 
-| Option | Description |
-|---|---|
-| `items` | A list of items written using the [[Cast Items]] format that should be unconjured. Quantity can be specified by separating it by a space from the item to make it match against stacks instead. |
+| Option | Description | Default Value | ConfigData |
+|---|---|---|---|
+| `items` | A list of items written using the [[Cast Items]] format that should be unconjured. Quantity can be specified by separating it by a space from the item to make it match against stacks instead. | null | no |
 
 # Example:
 

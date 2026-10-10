@@ -8,14 +8,14 @@ spell-class: ".targeted.BlinkSpell"
 
 Targeted spell. Warps to targeted block
 
-# Configuration Options:
+# Configuration:
 
 Range option controls how far the caster can blink.
 
-| Option | Description | Default Value |
-|---|---|---|
-| `str-cant-blink` | If the blink fails it will send this message. | You can't blink there. |
-| `pass-through-ceiling` | Whether to pass through ceilings or not. | false |
+| Option | Description | Default Value | ConfigData |
+|---|---|---|---|
+| `str-cant-blink` | Message sent if the blink fails. | `You can't blink there.` | no |
+| `pass-through-ceiling` | Whether to pass through ceilings. | `false` | no |
 
 # Example:
 

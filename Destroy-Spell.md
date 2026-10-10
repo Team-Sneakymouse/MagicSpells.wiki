@@ -10,22 +10,27 @@ Targeted spell. This spell causes major destruction at the target location by th
 
 # Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `vert-radius` | Vertical radius | `3` |
-| `horiz-radius` | Horizontal radius | `3` |
-| `shape` | Destruction volume shape. Options: `cube`, `sphere`. With `sphere`, unequal `horiz-radius` / `vert-radius` form an ellipsoid. | `cube` |
-| `falling-block-damage` | The amount of damage caused when a falling block lands on a player. | `0` |
-| `velocity` | Velocity | `0` |
-| `throw-chance` | The chance that the block is thrown. If a block does not pass this chance, it will get removed instead. Use this to reduce the latency on bigger DestroySpells. | `100` |
-| `duration` | Amount of ticks after which the destroy is undone. This also makes the destroy subjected to the UndoDestroySpell. | `0` |
-| `velocity-type` | Options: `up`, `random`, `randomup`, `down`, `toward`, `away`, `none` | `none` |
-| `prevent-landing-blocks` | If this is true, blocks will disappear rather than land on the ground. | `false` |
-| `power-affects-radius` | Should spell power affect radius? | `false` |
-| `block-types-to-throw` | A list of [block materials](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) to throw. If this is not defined, it will throw all solid blocks except bedrock. | `null` |
-| `block-types-to-remove` | A list of [block materials](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) to remove completely. If this is not defined, it will remove all non-solid blocks. | `null` |
-| `block-types-to-ignore` | A list of [block materials](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) to ignore. | `null` |
-| `affects-containers` | If this is false and no material types are specified, this spell will not affect containers. | `false` |
+| Option | Description | Default Value | ConfigData |
+|---|---|---|---|
+| `vert-radius` | Vertical radius. | `3` | yes |
+| `horiz-radius` | Horizontal radius. | `3` | yes |
+| `falling-block-max-height` | Max height for falling blocks. | `0` | yes |
+| `duration` | Ticks after which the destroy is undone (also subject to UndoDestroySpell). `0` means permanent. | `0` | yes |
+| `velocity` | Velocity applied to thrown blocks. | `0` | yes |
+| `falling-block-damage` | Damage when a falling block lands on a player. | `0` | yes |
+| `throw-chance` | Chance (0–100) that a block is thrown; otherwise it is removed. Use to reduce lag on large destroys. | `100` | yes |
+| `check-plugins` | Whether to check other plugins for block break restrictions. | `true` | no |
+| `prevent-landing-blocks` | If `true`, blocks disappear rather than land. | `false` | no |
+| `resolve-damage-per-block` | Resolve `falling-block-damage` per block instead of once per cast. | `false` | no |
+| `resolve-velocity-per-block` | Resolve `velocity` per block instead of once per cast. | `false` | no |
+| `resolve-max-height-per-block` | Resolve `falling-block-max-height` per block instead of once per cast. | `false` | no |
+| `power-affects-radius` | Whether spell power multiplies the radii. | `false` | no |
+| `affects-containers` | If `false` and no material type lists are set, containers are not affected. | `false` | no |
+| `shape` | Destruction volume shape: `cube` or `sphere`. With `sphere`, unequal radii form an ellipsoid. | `cube` | yes |
+| `velocity-type` | `up`, `random`, `randomup` / `random_up`, `down`, `toward`, `away`, or `none`. | `none` | no |
+| `block-types-to-throw` | [Block materials](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) to throw. If omitted, throws all solid blocks except bedrock. | `null` | no |
+| `block-types-to-remove` | [Block materials](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) to remove completely. If omitted, removes all non-solid blocks. | `null` | no |
+| `block-types-to-ignore` | [Block materials](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) to ignore. | `null` | no |
 
 # Example:
 

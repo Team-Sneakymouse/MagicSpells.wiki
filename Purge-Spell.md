@@ -10,10 +10,11 @@ An instant spell that kills all monsters and animals around you.
 
 # Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `radius` | Radius of the spell. | 15 |
-| `entities` | Entity list (if null, can target all entities). | null |
+| Option | Description | Default Value | ConfigData |
+|---|---|---|---|
+| `radius` | Radius of the spell. | 15 | yes |
+| `power-affects-radius` | Whether spell power multiplies the radius. | true | no |
+| `entities` | Entity type list. If null or empty, any living entity in range (subject to the spell's target list) can be purged. | null | no |
 
 # Example:
 

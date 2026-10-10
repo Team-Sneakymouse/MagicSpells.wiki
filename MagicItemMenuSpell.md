@@ -10,14 +10,15 @@ This spell opens a menu with every Magic Item currently in MagicSpells.
 
 # Configuration Options:
 
-| Options | Description | Default Value |
-|---|---|---|
-| `title` | Supports color codes, variable replacement, and replaces `%a` with caster's username. |  |
-| `delay` | Delay in server ticks. | 0 |
-| `stay-open` | When a player is selected in the menu, this defines if the menu should close. | false |
-| `back-item` | The material that is used for the Back button. | red_wool|
-| `previous-page-item` | The material that is used for the Previous Page button. | green_wool|
-| `next-page-item` | The material that is used for the NextPage button. | green_wool|
+| Option | Description | Default Value | ConfigData |
+|---|---|---|---|
+| `title` | Supports color codes, variable replacement, and replaces `%a` with caster's username. | `ItemMenuSpell '<internalName>'` | no |
+| `delay` | Delay in server ticks. | 0 | no |
+| `stay-open` | When a player is selected in the menu, this defines if the menu should close. | false | no |
+| `back-item` | The material/magic item used for the Back button. | red wool "Back" | no |
+| `previous-page-item` | The material/magic item used for the Previous Page button. | green wool "Previous Page" | no |
+| `next-page-item` | The material/magic item used for the Next Page button. | green wool "Next Page" | no |
+
 # Examples:
 
 ```yml

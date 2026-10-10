@@ -11,14 +11,14 @@ Spell Power affects the fire duration (the fire-ticks option).
 
 # Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `fire-ticks` | How long the target should burn. (in ticks) | 100 |
-| `fire-tick-damage` | How much damage should be dealt each damage tick. | 1 |
-| `prevent-immunity` | If this is true, the temporary damage immunity given to a player upon taken damage will not be given for this spell. | true |
-| `check-plugins` | If this is true, the spell will attempt to check other plugins for pvp restrictions. | true |
-| `power-affects-fire-ticks` | Self-explanatory. | true |
-| `power-affects-fire-tick-damage` | Self-explanatory. | true |
+| Option | Description | Default Value | ConfigData |
+|---|---|---|---|
+| `fire-ticks` | How long the target should burn (in ticks). | `100` | yes |
+| `fire-tick-damage` | Damage dealt each fire damage tick. | `1` | yes |
+| `check-plugins` | Whether to check other plugins for PvP restrictions. | `true` | no |
+| `prevent-immunity` | If `true`, skips the temporary damage immunity players normally get after taking damage. | `true` | no |
+| `power-affects-fire-ticks` | Whether spell power multiplies `fire-ticks`. | `true` | no |
+| `power-affects-fire-tick-damage` | Whether spell power multiplies `fire-tick-damage`. | `true` | no |
 
 # Example:
 

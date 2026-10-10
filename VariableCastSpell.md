@@ -10,10 +10,10 @@ Casts a spell saved to the variable's name.
 
 # Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `variable-name` | Name of the variable. | null |
-| `str-doesnt-contain-spell` | Message sent to the caster when the variable-name doesn't contain a valid spell. | "You do not have a valid spell in memory" |
+| Option | Description | Default Value | ConfigData |
+|---|---|---|---|
+| `variable-name` | Name of the variable. | null | no |
+| `str-doesnt-contain-spell` | Message sent to the caster when the variable-name doesn't contain a valid spell. | You do not have a valid spell in memory | no |
 
 # Example:
 

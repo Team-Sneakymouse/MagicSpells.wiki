@@ -12,10 +12,10 @@ Temporary PasteSpell changes are registered with the Altered Block Manager, so i
 
 # Configuration Options:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `ignore-other-players` | Whether it should only revert paste spells that were cast by the caster. | false |
-| `paste-name` | The name of the PasteSpell that this spell can revert. | "" |
+| Option | Description | Default Value | ConfigData |
+|---|---|---|---|
+| `ignore-other-players` | Whether it should only revert paste spells that were cast by the caster. | false | no |
+| `paste-name` | The name of the PasteSpell that this spell can revert. | "" | no |
 
 # Example:
 

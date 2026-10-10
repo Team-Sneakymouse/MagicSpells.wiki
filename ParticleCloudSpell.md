@@ -10,30 +10,26 @@ Targeted Spell that creates a particle cloud at the target location applying pot
 
 # Configuration Options:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `custom-name` | Name that displays above the cloud. | null |
-| `particle-name` | Particle used to make the cloud. | EXPLOSION_NORMAL |
-| `material` | [Material](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) of the particle. | "" |
-| `size` | Redstone size. | 1 |
-| `dust-color` | Redstone color. | FF0000 |
-| `color` | Potion color. | 0xFF0000 |
-| `wait-time-ticks` | Wait time ticks. | 10 |
-| `duration-ticks` | Duration ticks. | 60 |
-| `duration-ticks-on-use` | Duration ticks on use. | 0 |
-| `reapplication-delay-ticks` | Reapplication delay ticks. | 60 |
-| `radius` | Radius of the cloud. | 5 |
-| `radius-on-use` | Radius on use. | 0 |
-| `radius-per-tick` | Radius per tick. | 0 |
-| `use-gravity` | Should the cloud use gravity? | false |
-| `can-target-entities` | Should the cloud target entities? | true |
-| `can-target-location` | Should the cloud target location? | true |
-| `potion-effects` | List of potion effects, check the format below | null |
-
-Format for the potion-effects:
-  - PotionType(string) durationInTicks(int) amplifier(int) ambient(boolean) particles(boolean) icon(boolean)
-
-# Spell Example:
+| Option | Description | Type | Default Value | ConfigData |
+|---|---|---|---|---|
+| `relative-offset` | Relative offset from the target/caster. | Vector | `0,0.5,0` | no |
+| `custom-name` | Name that displays above the cloud. | String | `null` | no |
+| `particle-name` | Particle used to make the cloud. | String | `EXPLOSION_NORMAL` | no |
+| `material` | [Material](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) of the particle. | String | "" | no |
+| `size` | Redstone size. | Float | `1` | no |
+| `dust-color` | Redstone color. | String | `FF0000` | no |
+| `color` | Potion color. | Integer | `0xFF0000` | yes |
+| `wait-time-ticks` | Wait time ticks. | Integer | `10` | yes |
+| `duration-ticks` | Duration ticks. | Integer | `60` | yes |
+| `duration-ticks-on-use` | Duration ticks on use. | Integer | `0` | yes |
+| `reapplication-delay-ticks` | Reapplication delay ticks. | Integer | `60` | yes |
+| `radius` | Radius of the cloud. | Float | `5` | yes |
+| `radius-on-use` | Radius on use. | Float | `0` | yes |
+| `radius-per-tick` | Radius per tick. | Float | `0` | yes |
+| `use-gravity` | Should the cloud use gravity? | Boolean | `false` | no |
+| `can-target-entities` | Should the cloud target entities? | Boolean | `true` | no |
+| `can-target-location` | Should the cloud target location? | Boolean | `true` | no |
+| `potion-effects` | List of potion effects, check the format below | String List | `null` | no |
 
 ```yaml
 particlecloud:

@@ -1,4 +1,4 @@
-[Source Code](https://github.com/Team-Sneakymouse/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spells/targeted/NovaSpell.java)
+[Source Code](https://github.com/Team-Sneakymouse/MagicSpells/blob/DvZ/core/src/main/java/com/nisovin/magicspells/spells/targeted/NovaSpell.java)
 
 ```yml
 spell-class: ".targeted.NovaSpell"
@@ -10,22 +10,22 @@ Creates an expanding block nova, which casts spells on its path.
 
 # Configuration Options:
 
-| Option  | Description | Default Value |
-| ------- | ----------- | ------------- |
-| `type` | [Block data](Other-Data-Types#block-data) | `water` |
-| `relative-offset`| Relative offset applied at the start location. | `0,0,0` |
-| `spell-on-end` | Spell to cast when all block waves disappear. (requires remove-previous-blocks set to false) | `""` |
-| `spell` | [Sub-spell](Spell-chaining#sub-spells) to cast at each block, when a new wave forms. | "" |
-| `spell-on-wave-remove` | [Sub-spell](Spell-chaining#sub-spells) to cast when the previous wave is removed. (requires `remove-previous-blocks` set to true) | `""` |
-| `radius` | Radius of the nova. | `3` |
-| `start-radius` | Start radius of the nova. | `0` |
-| `height-per-tick` | Height per new wave. | `0` |
-| `expand-interval` | Interval between forming a new wave. | `5` |
-| `expanding-radius-change` | Defines how big should each wave be, in blocks. | `1` |
-| `visible-range` | Visible range of the nova. | `20` |
-| `point-blank` | If set to `true`, the start location will be set to the caster's current location. | `true` |
-| `circle-shape` | If set to `true`, nova will form a circle, if set to false, a square. | `false` |
-| `remove-previous-blocks` | Whether it should remove the previous wave of blocks. | `true` |
+| Option | Description | Default Value | ConfigData |
+|---|---|---|---|
+| `type` | [Block data](Other-Data-Types#block-data) | water | yes |
+| `relative-offset` | Relative offset applied at the start location. | `0,0,0` | no |
+| `spell-on-end` | Spell to cast when all block waves disappear. (requires remove-previous-blocks set to false) | "" | no |
+| `spell` | [Sub-spell](Spell-chaining#sub-spells) to cast at each block, when a new wave forms. | "" | no |
+| `spell-on-wave-remove` | [Sub-spell](Spell-chaining#sub-spells) to cast when the previous wave is removed. (requires `remove-previous-blocks` set to true) | "" | no |
+| `radius` | Radius of the nova. | `3` | yes |
+| `start-radius` | Start radius of the nova. | `0` | yes |
+| `height-per-tick` | Height per new wave. | `0` | yes |
+| `expand-interval` | Interval between forming a new wave. | `5` | yes |
+| `expanding-radius-change` | Defines how big should each wave be, in blocks. | `1` | yes |
+| `visible-range` | Visible range of the nova. | `20` | yes |
+| `point-blank` | If set to `true`, the start location will be set to the caster's current location. | `true` | no |
+| `circle-shape` | If set to `true`, nova will form a circle, if set to false, a square. | `false` | no |
+| `remove-previous-blocks` | Whether it should remove the previous wave of blocks. | `true` | no |
 
 # Example:
 

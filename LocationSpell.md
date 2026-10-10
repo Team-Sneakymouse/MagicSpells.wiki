@@ -10,10 +10,10 @@ The Location Spell casts another spell at a configured location. Rather than use
 
 # Configuration Options:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `location` | The location at which the spell will cast, written as `worldname,x,y,z,yaw,pitch`. | `world,0,0,0` |
-| `spell` | The [sub-spell](Spell-chaining#sub-spells) to cast at the configured location. |  |
+| Option | Description | Default Value | ConfigData |
+|---|---|---|---|
+| `location` | The location at which the spell will cast, written as `worldname,x,y,z,yaw,pitch`. | `world,0,0,0` | no |
+| `spell` | The [sub-spell](Spell-chaining#sub-spells) to cast at the configured location. |  | no |
 
 # Example:
 

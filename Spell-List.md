@@ -134,6 +134,7 @@ Skim the one-liners to pick a type, then open the spell page. Agents: start at [
 * [[DoT Spell]] (`.targeted.DotSpell`) — deal damage over time to the target
 * [[Drainlife Spell]] (`.targeted.DrainlifeSpell`) — drain health/resources from the target (optionally heal the caster)
 * [[Entity Edit Spell]] (`.targeted.EntityEditSpell`) — edit living-entity attributes
+* [Entity Select Spell](EntitySelectSpell) (`.targeted.EntitySelectSpell`) — stores the looked-at entity for later retrieval
 * [Entity Silence Spell](EntitySilenceSpell) (`.targeted.EntitySilenceSpell`) — mute/unmute mob sounds
 * [Entomb Spell](EntombSpell) (`.targeted.EntombSpell`) — trap the target in a block cage
 * [Explode Spell](ExplodeSpell) (`.targeted.ExplodeSpell`) — create an explosion at the target location
@@ -178,6 +179,7 @@ Skim the one-liners to pick a type, then open the spell page. Agents: start at [
 * [Rewind Spell](RewindSpell) (`.targeted.RewindSpell`) — after a delay, rewind the target to an earlier position
 * [Riptide Spell](RiptideSpell) (`.targeted.RiptideSpell`) — play the riptide animation/motion on the target
 * [Rotate Spell](RotateSpell) (`.targeted.RotateSpell`) — change yaw/pitch or make target/caster face each other
+* [Scoreboard Data Spell](ScoreboardDataSpell) (`.targeted.ScoreboardDataSpell`) — copy a scoreboard objective score from the target into a variable
 * [Shadowstep Spell](ShadowstepSpell) (`.targeted.ShadowstepSpell`) — teleport the caster to the target entity
 * [Shear Spell](ShearSpell) (`.targeted.ShearSpell`) — shear a sheep
 * [[Silence Spell]] (`.targeted.SilenceSpell`) — prevent the target from casting spells
@@ -197,6 +199,7 @@ Skim the one-liners to pick a type, then open the spell page. Agents: start at [
 * [Transmute Spell](TransmuteSpell) (`.targeted.TransmuteSpell`) — change the targeted block to another material
 * [Tree Spell](TreeSpell) (`.targeted.TreeSpell`) — grow a tree at the target
 * [Undo Spell](UndoSpell) (`.targeted.UndoSpell`) — restore temporary Altered Block Manager changes near a location
+* [Update All Clones Spell](UpdateAllClonesSpell) (`.targeted.UpdateAllClonesSpell`) — refresh every CloneSpell fake player globally
 * [Update Clone Spell](UpdateCloneSpell) (`.targeted.UpdateCloneSpell`) — refresh CloneSpell fake players in an area
 * [Vines Spell](VinesSpell) (`.targeted.VinesSpell`) — grow vines on the targeted block
 * [[Volley Spell]] (`.targeted.VolleySpell`) — fire a volley of arrows at the target

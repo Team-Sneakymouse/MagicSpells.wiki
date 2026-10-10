@@ -10,16 +10,16 @@ Targeted Spell. Throws your opponent.
 
 # Configuration:
 
-| Option | Description | Variable Type | Default Value |
-|---|---|---|---|
-| `damage` | Defines the damage. | Integer | `0` |
-| `vertical-force` | Defines the vertical force. | Float | `10` |
-| `horizontal-force` | Defines horizontal force. | Float | `20` |
-| `rotation` | Defines the degrees to rotate the target. | Float | `0` |
-| `check-plugins` | Defines if events should be registered by other plugins. | Boolean | `true` |
-| `power-affects-force` | Defines if spell power should affect force. | Boolean | `true` |
-| `add-velocity-instead` | Defines if the velocity should be added instead of set. | Boolean | `false` |
-| `avoid-damage-modification` | Defines if damage should be modified by, for example, held items. | Boolean | `true` |
+| Option | Description | Type | Default Value | ConfigData |
+|---|---|---|---|---|
+| `damage` | Defines the damage. | Integer | `0` | no |
+| `vertical-force` | Defines the vertical force. | Double | `10` | yes |
+| `horizontal-force` | Defines horizontal force. | Double | `20` | yes |
+| `rotation` | Defines the degrees to rotate the target. | Float | `0` | yes |
+| `check-plugins` | Defines if events should be registered by other plugins. | Boolean | `true` | no |
+| `power-affects-force` | Defines if spell power should affect force. | Boolean | `true` | no |
+| `add-velocity-instead` | Defines if the velocity should be added instead of set. | Boolean | `false` | no |
+| `avoid-damage-modification` | Defines if damage should be modified by, for example, held items. | Boolean | `true` | no |
 
 # Example:
 

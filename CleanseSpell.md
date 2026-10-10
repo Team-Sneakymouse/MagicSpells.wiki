@@ -10,9 +10,9 @@ Targeted spell. Removes debuffs/buffs and Spells like buffs, stuns, etc.
 
 # Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `remove` | List of spells or [status effects](https://minecraft.gamepedia.com/Status_effect) to remove. | "fire", "hunger", "poison", "wither" |
+| Option | Description | Default Value | ConfigData |
+|---|---|---|---|
+| `remove` | List of spells or [status effects](https://minecraft.wiki/w/Status_effect) to remove. | `fire`, `hunger`, `poison`, `wither` | no |
 
 * To remove spells use those prefixes:
   * `dot:spellName`

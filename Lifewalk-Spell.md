@@ -14,10 +14,13 @@ A buff spell that causes flowers and shrubbery to grow where you walk.
 Buff spell **Uses** increment on `tick-interval`.
 
 # Configuration:
-| Option | Description | Default Value |
-|---|---|---|
-| `tick-interval` | How often, in ticks, the spell should update the caster's position to attempt to place more flowers and shrubs. | 15 |
-| `blocks` | material list with its chance to spawn | null |
+
+| Option | Description | Default Value | ConfigData |
+|---|---|---|---|
+| `tick-interval` | How often, in ticks, the spell should update the caster's position to attempt to place more flowers and shrubs. | 15 | no |
+| `blocks` | List of `material chance` entries. If omitted, defaults to tall_grass 25, fern 20, poppy 15, dandelion 10, oak_sapling 5. | null (built-in defaults) | no |
+
+Shared buff options: [[Buff Spell]]. Shared base options: [[Spell Configuration]].
 
 # Example:
 ```yaml

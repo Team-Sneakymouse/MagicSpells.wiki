@@ -10,13 +10,14 @@ A targeted spell that stuns the target both from moving and looking around.
 
 # Configuration:
 
-| Option | Description | Variable Type | Default Value |
+| Option | Description | Default Value | ConfigData |
 |---|---|---|---|
-| `duration` | Duration of the stun defined in server ticks. | Integer | 200 |
-| `interval` | Sets the interval of applying the stun, defined in server ticks. | Integer | 5 |
-| `stun-monitor` | Defines if the stun spell should stun the target's monitor movement. | Boolean | true |
-| `stun-body` | Defines if the stun spell should stun the target's body movement. | Boolean | true |
-| `use-target-location` | Defines whether the target should be teleported to the location they were at when they were targeted (true) or if the location they moved from (false). | Boolean | true |
+| `interval` | Interval of applying the stun, in server ticks. | 5 | no |
+| `duration` | Duration of the stun in server ticks. | 200 | yes |
+| `stun-body` | Whether the stun should freeze the target's body movement. | true | no |
+| `stun-monitor` | Whether the stun should freeze the target's look/monitor movement. | true | no |
+| `use-target-location` | If true, the target is held at the location where they were targeted; if false, at the location they moved from. | true | no |
+| `power-affects-duration` | Whether spell power affects duration. | true | no |
 
 # Example:
 

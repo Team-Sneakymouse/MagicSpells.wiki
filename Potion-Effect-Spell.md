@@ -10,17 +10,19 @@ A targeted spell that applies a potion effect to a target or the caster.
 
 # Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `type` | The type of potion to use. List of potion effects can be found [here](https://minecraft.gamepedia.com/Status_effect) | speed |
-| `duration` | How long, in ticks, to apply the potion effect for. | 0 |
-| `strength` | The level of potion to apply. This starts at 0, meaning `strength: 0` will give a level 1 potion effect. `strength: 1` will apply level 2, and so on. | 0 |
-| `hidden` | Makes the potion swirls invisible if turned on. | false |
-| `ambient` | Makes the potion swirls more translucent if turned on. | false |
-| `targeted` | By default this spell targets the caster. Set to true to make it target the targeted entity. | false |
-| `override` | Override existing effect type. | false |
-| `spell-power-affects-duration` | Whether spell power should affect the duration. | true |
-| `spell-power-affects-strength` | Whether spell power should affect the potion strength. | true |
+| Option | Description | Type | Default Value | ConfigData |
+|---|---|---|---|---|
+| `potion-effects` | List of potion effects to apply (see formats below). When set, used instead of the single-effect `type` path. | String List | `null` | no |
+| `type` | Potion effect type when not using `potion-effects`. | Potion Effect Type | `speed` | yes |
+| `duration` | How long, in ticks, to apply the potion effect for. | Integer | `0` | yes |
+| `strength` | The level of potion to apply. This starts at 0, meaning `strength: 0` will give a level 1 potion effect. `strength: 1` will apply level 2, and so on. | Integer | `0` | yes |
+| `icon` | Whether the potion effect shows an icon. | Boolean | `true` | yes |
+| `hidden` | Makes the potion swirls invisible if turned on. | Boolean | `false` | yes |
+| `ambient` | Makes the potion swirls more translucent if turned on. | Boolean | `false` | yes |
+| `targeted` | By default this spell targets the caster. Set to true to make it target the targeted entity. | Boolean | `false` | no |
+| `override` | Override existing effect type. | Boolean | `false` | no |
+| `spell-power-affects-duration` | Whether spell power should affect the duration. | Boolean | `true` | no |
+| `spell-power-affects-strength` | Whether spell power should affect the potion strength. | Boolean | `true` | no |
 
 # Example:
 

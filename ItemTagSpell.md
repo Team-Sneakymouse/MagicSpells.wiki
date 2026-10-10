@@ -12,16 +12,18 @@ See [[Magic Items]] and `enable-update-item-data` in [[General Configuration]].
 
 # Configuration
 
-| Option | Description | Default Value |
-|---|---|---|
-| `mapping` | Section of matchers. Each key is a mapping entry; subsection options are the same shape as a [[Magic Items]] definition, plus optional `internal-name`. | none |
+Owned options only; shared base options are on [[Spell Configuration]].
+
+| Option | Description | Default Value | ConfigData |
+|---|---|---|---|
+| `mapping` | Section of matchers. Each key is a mapping entry; subsection options are the same shape as a [[Magic Items]] definition, plus optional `internal-name`. | none | no |
 
 ## Mapping entry
 
-| Option | Description | Default Value |
-|---|---|---|
-| `internal-name` | PDC / items.yml name written when the stack matches. | The mapping key |
-| *(magic item fields)* | Used only as a match pattern. `amount` and `magicitem` name are ignored when matching. | — |
+| Option | Description | Default Value | ConfigData |
+|---|---|---|---|
+| `internal-name` | PDC / items.yml name written when the stack matches. | The mapping key | no |
+| *(magic item fields)* | Used only as a match pattern. `amount` and `magicitem` name are ignored when matching. | — | no |
 
 # Example
 

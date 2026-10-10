@@ -15,9 +15,11 @@ Buff spell **Uses** increment on mana regen event.
 
 # Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `regen-mod-amt` | The amount of additional mana to receive each mana regen "tick". | 3 |
+| Option | Description | Default Value | ConfigData |
+|---|---|---|---|
+| `regen-mod-amt` | The amount of additional mana to receive each mana regen tick. | 3 | yes |
+
+Shared buff options: [[Buff Spell]]. Shared base options: [[Spell Configuration]].
 
 # Example:
 ```yaml

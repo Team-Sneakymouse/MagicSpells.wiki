@@ -15,9 +15,11 @@ Buff spell **Uses** increment whenever every 20 ticks - hardcoded.
 
 # Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `speed` | The speed at which the player walks on water. | 0.05 |
+| Option | Description | Default Value | ConfigData |
+|---|---|---|---|
+| `speed` | The speed at which the player walks on water. | 0.05 | yes |
+
+Shared buff options: [[Buff Spell]]. Shared base options: [[Spell Configuration]].
 
 ## Example:
 ```yml

@@ -10,11 +10,11 @@ A targeted spell that updates all fake players that were spawned by the CloneSpe
 
 # Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `distance-x` | Maximum clone distance across the x-axis. | 1 |
-| `distance-y` | Maximum clone distance across the y-axis. | 1 |
-| `distance-z` | Maximum clone distance across the z-axis. | 1 |
+| Option | Description | Default Value | ConfigData |
+|---|---|---|---|
+| `distance-x` | Maximum clone distance across the x-axis. | 1 | yes |
+| `distance-y` | Maximum clone distance across the y-axis. | 1 | yes |
+| `distance-z` | Maximum clone distance across the z-axis. | 1 | yes |
 
 # Example:
 

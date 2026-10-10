@@ -8,15 +8,15 @@ spell-class: ".targeted.EntombSpell"
 
 Targeted Spell. Entombs the target
 
-# Configuration Options:
+# Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `block-type` | [Block material](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) used for the tomb. | glass |
-| `duration` | Duration of the entomb (in ticks). | 20 |
-| `allow-breaking` | If the target is allowed to break the tomb. | true |
-| `close-top-and-bottom` | Determines if the top and bottom of the tomb are open or not. | true |
-| `block-destroy-message` | Message to send when someone tries to break the entomb. | "" |
+| Option | Description | Default Value | ConfigData |
+|---|---|---|---|
+| `block-type` | [Block material](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) used for the tomb. | `glass` | no |
+| `duration` | Duration of the entomb (in ticks). | `20` | yes |
+| `allow-breaking` | Whether the tomb blocks can be broken. | `true` | no |
+| `close-top-and-bottom` | Whether the top and bottom of the tomb are closed. | `true` | no |
+| `block-destroy-message` | Message sent when someone tries to break the tomb. | `""` | no |
 
 # Spell Default:
 

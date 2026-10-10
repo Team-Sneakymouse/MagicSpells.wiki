@@ -10,9 +10,12 @@ Instant spell. Causes nearby monsters to attack each other.
 
 # Configuration Options:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `radius` | The radius of the spell. | 10 |
+Owned options only; shared base options are on [[Spell Configuration]].
+
+| Option | Description | Default Value | ConfigData |
+|---|---|---|---|
+| `radius` | The radius of the spell. | 10 | yes |
+| `power-affects-radius` | Whether spell power scales the radius. | true | no |
 
 # Example:
 

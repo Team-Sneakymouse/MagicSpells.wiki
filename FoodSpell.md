@@ -10,11 +10,13 @@ Instant spell. Restores Hunger and adds saturation.
 
 # Configuration Options:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `food` | How much hunger to restore. | 4 |
-| `saturation` | How much saturation to add before your hunger decays. | 2.5 |
-| `max-saturation` | Max saturation. | 0 |
+Owned options only; shared base options are on [[Spell Configuration]].
+
+| Option | Description | Default Value | ConfigData |
+|---|---|---|---|
+| `food` | How much hunger to restore. | 4 | yes |
+| `saturation` | How much saturation to add before your hunger decays. | 2.5 | yes |
+| `max-saturation` | Max saturation. | 0 | yes |
 
 # Example:
 

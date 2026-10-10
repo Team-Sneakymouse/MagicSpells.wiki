@@ -15,12 +15,14 @@ Buff spell **Uses** increment whenever the player moves.
 
 # Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `radius` | The radius that blocks get turned into glass. | 4 |
-| `unobfuscate` | If you are running a plugin that obfuscates ore, you will need to set this to true if you want the player to see the real ores when using this spell. You should leave this false to save system resources if you don't use such a plugin. | false |
-| `transparent-types` | A list of [blocks](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) to turn into a new block. | null |
-| `material` | [Block](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) to show the `transparent-types` as. | barrier |
+| Option | Description | Default Value | ConfigData |
+|---|---|---|---|
+| `radius` | The radius that blocks get turned into the replacement material. | 4 | yes |
+| `unobfuscate` | If you are running a plugin that obfuscates ore, set this to true so the player can see the real ores. Leave false if unused to save resources. | false | no |
+| `material` | [Block](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) shown in place of `transparent-types`. | `BARRIER` | no |
+| `transparent-types` | A list of [blocks](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) to replace client-side. | null | no |
+
+Shared buff options: [[Buff Spell]]. Shared base options: [[Spell Configuration]].
 
 # Example:
 ```yml

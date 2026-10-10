@@ -5,9 +5,9 @@
 
 # Configuration Options:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `require-entity-target` | Whether this spell requires the caster to target an entity. This is only on the targeted dummy spell. | true |
+| Option | Description | Default Value | ConfigData |
+|---|---|---|---|
+| `require-entity-target` | Whether this spell requires the caster to target an entity. This is only on the targeted dummy spell (`.targeted.DummySpell`). | true | no |
 
 ## Variable Example:
 ```yaml

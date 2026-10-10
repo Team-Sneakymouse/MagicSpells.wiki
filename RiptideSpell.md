@@ -10,9 +10,9 @@ Targeted spell. Causes the entity to play the Riptide animation for a specified 
 
 # Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `duration` | Duration specified in ticks before the Riptide animation ends. Set to 0 to define an infinite duration. | 40 (Integer) |
+| Option | Description | Default Value | ConfigData |
+|---|---|---|---|
+| `duration` | Duration in ticks before the Riptide animation ends. Set to `0` for an infinite duration. | 40 | yes |
 
 # Example:
 

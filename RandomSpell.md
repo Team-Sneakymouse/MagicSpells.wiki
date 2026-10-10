@@ -10,12 +10,12 @@ Casts a random spell from the specified options.
 
 # Configuration:
 
-| Option | Description | Default value |
-|---|---|---|
-| `pseudo-random` | When enabled, the same option won't be picked in sequence. | true |
-| `spells` | List of [sub-spells](Spell-chaining#sub-spells) to be picked. Must include probability weight (int) greater than 0 separated by a space. |  |
-| `check-individual-cooldowns` |  | true |
-| `check-individual-modifiers` |  | true |
+| Option | Description | Default Value | ConfigData |
+|---|---|---|---|
+| `pseudo-random` | When enabled, the same option won't be picked in sequence. | true | no |
+| `spells` | List of [sub-spells](Spell-chaining#sub-spells) to be picked. Must include probability weight (int) greater than 0 separated by a space. |  | no |
+| `check-individual-cooldowns` | Whether each listed spell's cooldown is checked before it can be selected. | true | no |
+| `check-individual-modifiers` | Whether each listed spell's modifiers are checked before it can be selected. | true | no |
 
 # Examples:
 

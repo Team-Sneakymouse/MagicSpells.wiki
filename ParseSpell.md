@@ -8,12 +8,17 @@ spell-class: ".targeted.ParseSpell"
 
 This spell is used to edit a string variable.
 
-# Configuration options:
+# Configuration Options:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `operation` | Valid operations: [`translate`](#translate) ([`normal`](#translate)), [`difference`](#difference), [`append`](#append), and [`regex`](#regex) ([`regexp`](#regex)) | "normal" |
-| `parse-to-variable` | Variable to store the result in after the operation is complete. |  |
+| Option | Description | Default Value | ConfigData |
+|---|---|---|---|
+| `operation` | Valid operations: [`translate`](#translate) ([`normal`](#translate)), [`difference`](#difference), [`append`](#append), and [`regex`](#regex) ([`regexp`](#regex)). | `normal` | no |
+| `parse-to` | Value used by translate/append/regex (replacement text, append string, etc.). Meaning depends on `operation`. | `""` | no |
+| `expected-value` | Expected/match value depending on `operation` (literal, `"any"` wildcard, or regex). | `""` | no |
+| `parse-to-variable` | Variable to store the result in after the operation is complete. | `""` | no |
+| `variable-to-parse` | Variable whose value is read for the operation. | `""` | no |
+| `first-variable` | First variable for the difference operation. | `""` | no |
+| `second-variable` | Second variable for the difference operation. | `""` | no |
 
 ## Translate:
 This mode changes the variable value to a new value if the `expected-value` matches the current value of `variable-to-parse`.

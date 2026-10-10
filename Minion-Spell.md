@@ -15,39 +15,41 @@ Buff spell **Uses** increment whenever the minion changes targets or deals damag
 
 # Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `mob-chances` | A list of the possible types of mobs this minion spell should summon. Can include a percentage chance. See the example below. | null |
-| `potion-effects` | A list of potion effects to apply to the summoned minion. | null |
-| `attributes` | [Attribute list](Other-Data-Types#attributes) to apply to the summoned minion. | null |
-| `main-hand` | The item to be held in the minion's main hand. | "" |
-| `off-hand` | The item to be held in the minion's off-hand. | "" |
-| `helmet` | The armor piece to show up in the helmet slot. | "" |
-| `chestplate` | The armor piece to show up in the chestplate slot. | "" |
-| `leggings` | The armor piece to show up in the leggings slot. | "" |
-| `boots` | The armor piece to show up in the boots slot. | "" |
-| `minion-targets` | [Target list](Valid-Target-List#list-based) | null |
-| `main-hand-drop-chance` | The chance to drop the item in the minion's main hand. | 0 |
-| `off-hand-drop-chance` | The chance to drop the item in the minion's off-hand. | 0 |
-| `helmet-drop-chance` | The chance to drop the minion's helmet. | 0 |
-| `chestplate-drop-chance` | The chance to drop the minion's chestplate. | 0 |
-| `leggings-drop-chance` | The chance to drop the minion's leggings. | 0 |
-| `boots-drop-chance` | The chance to drop the minion's boots. | 0 |
-| `spell-on-spawn` | [Sub-spell](Spell-chaining#sub-spells) to cast when the minion spawns. This is achieved, code-wise, by having the caster cast a spell at the minion's location. The minion itself is not the one casting the spell. Must be able to target location or the mob itself. | "" |
-| `spell-on-attack` | [Sub-spell](Spell-chaining#sub-spells) to cast when the minion lands a hit. This is achieved, code-wise, by having the caster cast a spell at the minion's target. The minion itself is not the one casting the spell. | "" |
-| `spell-on-death` | [Sub-spell](Spell-chaining#sub-spells) to cast when the minion dies. This is achieved, code-wise, by having the caster cast a spell at the minion's location. The minion itself is not the one casting the spell. Must be able to target location. | "" |
-| `spawn-offset` | The offset to use when spawning a minion. | 1,0,0 |
-| `follow-range` | The distance the minion should try to be from the caster. | 1.5 |
-| `follow-speed` | The speed at which the minion will run to the caster when it reaches max-distance. | 1 |
-| `max-distance` | The maximum distance the minion can be from the caster before running to them. | 30 |
-| `power-affects-health` | Whether to let spell power influence the health option. | false |
-| `power-health-factor` | The factor of which to change the mob's health based on spell power. | 1 |
-| `max-health` | The maximum health the minion is able to have. | 20 |
-| `health` | The beginning health of the mob on spawning. | 20 |
-| `minion-name` | The name of the minion. If defined, the nameplate will always display above the mob's head. | "" |
-| `gravity` | Whether the minion should follow gravity. | true |
-| `baby` | Whether the minion should be a baby version of the mob being summoned. | false |
-| `prevent-sun-burn` | Whether to prevent the minions from taking burn damage in the sun. | true |
+| Option | Description | Default Value | ConfigData |
+|---|---|---|---|
+| `mob-chances` | A list of possible minion types with chance. Format: `<EntityType> <chance>`. If empty/omitted, defaults to `Zombie 100`. | `[Zombie 100]` | no |
+| `potion-effects` | A list of potion effects to apply to the summoned minion. Format: `<type> [duration] [strength] [ambient]`. | null | no |
+| `attributes` | [Attribute list](Other-Data-Types#attributes) to apply to the summoned minion. Expression-capable via ConfigData. | null | yes |
+| `main-hand` | The item to be held in the minion's main hand. | `""` | no |
+| `off-hand` | The item to be held in the minion's off-hand. | `""` | no |
+| `helmet` | The armor piece to show up in the helmet slot. | `""` | no |
+| `chestplate` | The armor piece to show up in the chestplate slot. | `""` | no |
+| `leggings` | The armor piece to show up in the leggings slot. | `""` | no |
+| `boots` | The armor piece to show up in the boots slot. | `""` | no |
+| `minion-targets` | [Target list](Valid-Target-List#list-based) for what the minion may attack. | null | no |
+| `main-hand-drop-chance` | Chance (0–100) to drop the main-hand item. | 0 | no |
+| `off-hand-drop-chance` | Chance (0–100) to drop the off-hand item. | 0 | no |
+| `helmet-drop-chance` | Chance (0–100) to drop the helmet. | 0 | no |
+| `chestplate-drop-chance` | Chance (0–100) to drop the chestplate. | 0 | no |
+| `leggings-drop-chance` | Chance (0–100) to drop the leggings. | 0 | no |
+| `boots-drop-chance` | Chance (0–100) to drop the boots. | 0 | no |
+| `spell-on-spawn` | [Sub-spell](Spell-chaining#sub-spells) cast when the minion spawns (caster casts at the minion/location). | `""` | no |
+| `spell-on-attack` | [Sub-spell](Spell-chaining#sub-spells) cast when the minion lands a hit (caster casts at the target). | `""` | no |
+| `spell-on-death` | [Sub-spell](Spell-chaining#sub-spells) cast when the minion dies (caster casts at the location). | `""` | no |
+| `spawn-offset` | Spawn offset vector as `x,y,z`. | `1,0,0` | no |
+| `follow-range` | Distance the minion should try to stay from the caster. | 1.5 | no |
+| `follow-speed` | Speed at which the minion runs to the caster when too far. | 1 | no |
+| `max-distance` | Maximum distance from the caster before the minion runs back. | 30 | no |
+| `power-affects-health` | Whether spell power influences health. | false | no |
+| `power-health-factor` | Factor used when applying spell power to health. | 1 | no |
+| `max-health` | Maximum health the minion can have. | 20 | no |
+| `health` | Starting health of the minion on spawn. | 20 | no |
+| `minion-name` | Display name of the minion. If set, the nameplate always shows. | `""` | no |
+| `gravity` | Whether the minion should follow gravity. | true | no |
+| `baby` | Whether the minion should be a baby version of the mob. | false | no |
+| `prevent-sun-burn` | Whether to prevent the minion from taking sun burn damage. | true | no |
+
+Shared buff options: [[Buff Spell]]. Shared base options: [[Spell Configuration]].
 
 # Example:
 ```yaml

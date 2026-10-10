@@ -10,15 +10,15 @@ A targeted spell that prevents the target from moving. It's a potion effect spel
 
 # Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `effect-strength` | How fast the projectile travels. | 5 |
-| `effect-duration` | How fast the projectile travels. | 100 |
-| `portal-cooldown-ticks` | The number of ticks to set the target entity's portal cooldown to. This will not be used if it is less than the target's existing portal cooldown. | 100 |
-| `use-slowness-effect` | When set to true, the target will receive a slowness effect. | true |
-| `apply-portal-cooldown` | When set to true, this spell will set the portal cooldown field of the target, if the duration of the new cooldown is longer than the existing cooldown. | false |
-| `power-affects-duration` | Self-explanatory. | true |
-| `power-affects-portal-cooldown` | Self-explanatory. | true |
+| Option | Description | Default Value | ConfigData |
+|---|---|---|---|
+| `effect-strength` | Slowness potion amplifier when `use-slowness-effect` is `true`. | `5` | yes |
+| `effect-duration` | Slowness potion duration in ticks when `use-slowness-effect` is `true`. | `100` | yes |
+| `portal-cooldown-ticks` | Portal cooldown to apply (ticks). Ignored if shorter than the target's existing portal cooldown. | `100` | yes |
+| `use-slowness-effect` | Whether the target receives a slowness effect. | `true` | no |
+| `apply-portal-cooldown` | Whether to set the target's portal cooldown when the new value is longer than the existing one. | `false` | no |
+| `power-affects-duration` | Whether spell power multiplies `effect-duration`. | `true` | no |
+| `power-affects-portal-cooldown` | Whether spell power multiplies `portal-cooldown-ticks`. | `true` | no |
 
 
 ## Example:

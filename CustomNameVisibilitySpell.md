@@ -10,9 +10,9 @@ A targeted spell that sets entity's custom name visibility.
 
 # Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `target-state` | Target state (on/off/toggle). | toggle |
+| Option | Description | Default Value | ConfigData |
+|---|---|---|---|
+| `target-state` | Target state (`on` / `off` / `toggle`). | `toggle` | no |
 
 # Example:
 

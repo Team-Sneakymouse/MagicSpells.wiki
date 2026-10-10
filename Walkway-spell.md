@@ -15,10 +15,12 @@ Buff spell **Uses** increment whenever the player moves.
 
 # Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `platform-type` | What [block](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) should the platform be made of | `oak_wood` |
-| `size` | How big the platform is | `6` |
+| Option | Description | Default Value | ConfigData |
+|---|---|---|---|
+| `platform-type` | What [block](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) the platform is made of. | `OAK_WOOD` | no |
+| `size` | How big the platform is. | 6 | yes |
+
+Shared buff options: [[Buff Spell]]. Shared base options: [[Spell Configuration]].
 
 # Example:
 ```yml

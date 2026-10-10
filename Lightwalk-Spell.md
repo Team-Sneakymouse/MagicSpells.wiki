@@ -15,11 +15,13 @@ Buff spell **Uses** increment whenever the player moves.
 
 # Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `block-type` | [Block](Other-Data-Types#block-data) used as the light source. | `light` |
-| `allowed-types` | [Material](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) list to allow the light block to spawn. Due to default block changes, the only option is `air`. | `null` |
-| `y-offset` | Offset of the light block along the y-axis. | `0` |
+| Option | Description | Default Value | ConfigData |
+|---|---|---|---|
+| `y-offset` | Offset of the light block along the y-axis. | 0 | no |
+| `block-type` | [Block](Other-Data-Types#block-data) used as the light source. | `light` | no |
+| `allowed-types` | [Material](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) list of blocks the light source may replace. | `[air]` | no |
+
+Shared buff options: [[Buff Spell]]. Shared base options: [[Spell Configuration]].
 
 # Example:
 ```yml

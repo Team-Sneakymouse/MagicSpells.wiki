@@ -10,9 +10,9 @@ A targeted spell that allows you to manipulate levers, pressure plates and butto
 
 # Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `check-plugins` | Check block related plugins? | true |
+| Option | Description | Default Value | ConfigData |
+|---|---|---|---|
+| `check-plugins` | Check block-related plugins? | true | no |
 
 # Example:
 
@@ -21,12 +21,7 @@ telekinesis:
     spell-class: ".targeted.TelekinesisSpell"
     name: telekinesis
     spell-icon: lever
-    description: Manipulate switches and buttons remotely.
     cast-item: stick
     cooldown: 15
     range: 20
-    cost:
-        - mana 5
-    str-cost: 5 mana
-    str-no-target: You must target a switch or button.
 ```

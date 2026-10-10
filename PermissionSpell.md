@@ -10,10 +10,10 @@ Temporarily grants the caster the configured permission node.
 
 # Configuration Options:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `duration` | The duration, in ticks, the player will receive the permission for. | 0 |
-| `permission-nodes` | A list of permission nodes to grant to the caster. |  |
+| Option | Description | Default Value | ConfigData |
+|---|---|---|---|
+| `duration` | The duration, in ticks, the player will receive the permission for. | 0 | yes |
+| `permission-nodes` | A list of permission nodes to grant to the caster. |  | no |
 
 # Example:
 

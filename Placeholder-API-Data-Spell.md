@@ -8,12 +8,15 @@ spell-class: ".targeted.ext.PlaceholderAPIDataSpell"
 
 Requires [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) plugin. When used it will save the value of any placeholder supported by the PlaceholderAPI plugin to a playerstring type variable. Most up to date [list of placeholders](https://github.com/help-chat/PlaceholderAPI/wiki/Placeholders).
 
-# Options:
+# Configuration:
 
-| Options | Description |
-|---|---|
-| `variable-name` | Variable of playerstring type to save the placeholder value to. |
-| `placeholderapi-template` | The placeholder to save to the playerstring variable. This supports bracket placeholders and variable replacement. [List of placeholders.](https://github.com/help-chat/PlaceholderAPI/wiki/Placeholders). |
+| Option | Description | Default Value | ConfigData |
+|---|---|---|---|
+| `variable-name` | Variable of playerstring type to save the placeholder value to. | `null` | no |
+| `placeholderapi-template` | The placeholder to save to the playerstring variable. Supports bracket placeholders and variable replacement. [List of placeholders.](https://github.com/help-chat/PlaceholderAPI/wiki/Placeholders). | `An admin forgot to set placeholderapi-template` | no |
+| `use-target-variables` | If `true`, MagicSpells variable replacement treats the target as the primary player (caster/target swapped for `%var%` resolution). | `true` | no |
+| `set-target-variable` | If `true`, writes the result to the target's variable; otherwise to the caster's. | `false` | no |
+| `set-target-placeholders` | If `true`, PlaceholderAPI placeholders resolve against the target; otherwise against the caster. | `true` | no |
 
 # Examples:
 

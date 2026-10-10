@@ -1,7 +1,7 @@
-[Source Code](https://github.com/Team-Sneakymouse/MagicSpells/blob/DvZ/core/src/main/java/com/nisovin/magicspells/spells/buff/WindGlideSpell.java)
+[Source Code](https://github.com/Team-Sneakymouse/MagicSpells/blob/DvZ/core/src/main/java/com/nisovin/magicspells/spells/buff/WindglideSpell.java)
 
 ```yml
-spell-class: ".buff.WindGlideSpell"
+spell-class: ".buff.WindglideSpell"
 ```
 
 # Targeting:
@@ -15,15 +15,17 @@ Buff spell **Uses** increment on `interval`.
 
 # Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `spell` | [Sub-spell](Spell-chaining#sub-spells) to be casted | null |
-| `collision-spell` | [Sub-spell](Spell-chaining#sub-spells) to be casted when the caster collides with a block | null |
-| `block-collision-dmg` | Should damage on block collision be disabled? | true |
-| `cancel-on-collision` | Should the spell be cancelled on block collision? | false |
-| `velocity` | How fast the player moves | 20.0 |
-| `height` | Whether or not the player sinks or rises | 0.0 |
-| `interval` | How many ticks until the spell and velocity is executed | 4 |
+| Option | Description | Default Value | ConfigData |
+|---|---|---|---|
+| `spell` | [Sub-spell](Spell-chaining#sub-spells) cast on the interval while gliding. | `""` | no |
+| `collision-spell` | [Sub-spell](Spell-chaining#sub-spells) cast when the caster collides with a block. | `""` | no |
+| `block-collision-dmg` | Whether block-collision damage should be cancelled. | true | no |
+| `cancel-on-collision` | Whether the buff cancels on block collision. | false | no |
+| `height` | Vertical component applied while gliding (sink/rise). | 0 | yes |
+| `velocity` | How fast the player moves while gliding. | 20 | yes |
+| `interval` | Ticks between velocity/spell application. | 4 | no |
+
+Shared buff options: [[Buff Spell]]. Shared base options: [[Spell Configuration]].
 
 # Example:
 ```yaml

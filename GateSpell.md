@@ -10,11 +10,13 @@ Instant spell. Teleports you to the existing world and defined coordinates; both
 
 # Configuration Options:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `world` | Specify which world you would tp to. | `CURRENT` |
-| `coordinates` | Coordinates to teleport to. | `SPAWN` |
-| `str-gate-failed` | What to say when the teleport fails. | Unable to teleport. |
+Owned options only; shared base options are on [[Spell Configuration]].
+
+| Option | Description | Default Value | ConfigData |
+|---|---|---|---|
+| `world` | Specify which world you would tp to. | `CURRENT` | yes |
+| `coordinates` | Coordinates to teleport to. | `SPAWN` | yes |
+| `str-gate-failed` | What to say when the teleport fails. | Unable to teleport. | no |
 
 # Examples:
 
@@ -32,7 +34,7 @@ Gate:
   str-gate-failed: "Unable to teleport."
 ```
 
-Another Format for it is this just replace the x,y,z with actual numbers same for yaw and pitch, but they are optional, so you can remove them!.
+Another format for it is this — just replace the x,y,z with actual numbers; yaw and pitch are optional:
 ```yaml
 Gate:
   spell-class: ".instant.GateSpell"

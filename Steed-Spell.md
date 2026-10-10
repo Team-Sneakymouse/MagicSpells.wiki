@@ -10,16 +10,18 @@ Instant Spell that summons a rideable entity.
 
 # Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `type` | Type of the entity. | horse |
-| `gravity` | Whether gravity should be applied to the entity. | true |
-| `has-chest` | Whether mobs with chests should spawn with them. | false |
-| `jump-strength` | Jump strength for horses. | 1 |
-| `color` | Color of the horse. | "" |
-| `style` | Style of the horse. | "" |
-| `armor` | Armor of the horse. | "" |
-| `str-already-mounted` | Message sent to the caster when he tries to use this spell while riding an entity. | "You are already mounted!" |
+| Option | Description | Default Value | ConfigData |
+|---|---|---|---|
+| `type` | Type of the entity. | horse | no |
+| `gravity` | Whether gravity should be applied to the entity. | true | no |
+| `has-chest` | Whether mobs with chests should spawn with them. | false | no |
+| `jump-strength` | Jump strength for horses. | 1 | yes |
+| `color` | Color of the horse (only used when `type` is `horse`). | "" | no |
+| `style` | Style of the horse (only used when `type` is `horse`). | "" | no |
+| `armor` | Armor of the horse as a [[Magic Items]] string (only used when `type` is `horse`). | "" | no |
+| `spell-on-spawn` | [[Sub-spell\|Spell-chaining#sub-spells]] cast when the steed is spawned. | null | no |
+| `str-invalid-type` | Message sent when the configured entity type is invalid. | Invalid entity type. | no |
+| `str-already-mounted` | Message sent to the caster when they try to use this spell while riding an entity. | You are already mounted! | no |
 
 # Example:
 

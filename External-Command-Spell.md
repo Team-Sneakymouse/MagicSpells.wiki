@@ -10,22 +10,23 @@ Spell executes the specified commands. Can be specified to execute as the caster
 
 # Spell Options:
 
-| Option | Description | Default value |
-|---|---|---|
-| `command-to-block` | List of commands to be blocked. Leave out the first forward slash. The command is blocked if it starts with a listed item. |  |
-| `command-to-execute` | List of commands to be executed. Leave out the first forward slash. Supports parameters specified [here](#parameters). |  |
-| `temporary-permissions` | A list of temporary permission nodes to grant for casting specific commands they won't have permissions to execute. Using `temporary-op` is easier though. |  |
-| `command-delay` | The amount of delay in server ticks to execute the commands in `command-to-execute-later`. | 0 |
-| `temporary-op` | Self-explanatory. It's almost instant so you don't have to worry about players using commands they are not supposed to while they are opped. | false |
-| `block-chat-output` | Set to true to block chat output of specified commands. If you don't have ProtocolLib it will send `str-blocked-output` instead even if it's empty. *Note: This is broken in 1.19 and will be fixed in the Beta 13 release.* | false |
-| `str-blocked-output` | A custom message. The option above describes when this message will be sent. Due to a limitation, it has to be sent even if it's an empty line. | "" |
-| `require-player-target` | Self-explanatory. | false |
-| `do-variable-replacement` | Lets you use `%var` and `%playervar` parameters in commands. | false |
-| `execute-as-target-instead` | Executes specified commands as the targeted player if `require-player-target` is set to true. | false |
-| `command-to-execute-later` | Works just like `command-to-execute` but the commands are executed after the delay specified in the `command-delay` option. For some reason, the `%var` and `%playervar` parameters don't work with this option. |  |
-| `execute-on-console-instead` | Self explanatory. | false |
-| `use-target-variables-instead` | If `do-variable-replacement` and `require-player-target` is set to true, it will parse targeted player's variable values for the `%var` parameter. | false |
-| `str-cant-use-command` | String that gets sent when the player doesn't have permissions to execute specified commands. | &4You don't have permission to do that. |
+| Option | Description | Default Value | ConfigData |
+|---|---|---|---|
+| `command-to-block` | List of commands to be blocked. Leave out the first forward slash. The command is blocked if it starts with a listed item. |  | no |
+| `command-to-execute` | List of commands to be executed. Leave out the first forward slash. Supports parameters specified [here](#parameters). |  | yes |
+| `temporary-permissions` | A list of temporary permission nodes to grant for casting specific commands they won't have permissions to execute. Using `temporary-op` is easier though. |  | no |
+| `command-delay` | The amount of delay in server ticks to execute the commands in `command-to-execute-later`. | 0 | no |
+| `temporary-op` | Self-explanatory. It's almost instant so you don't have to worry about players using commands they are not supposed to while they are opped. | false | no |
+| `block-chat-output` | Set to true to block chat output of specified commands. If you don't have ProtocolLib it will send `str-blocked-output` instead even if it's empty. *Note: This is broken in 1.19 and will be fixed in the Beta 13 release.* | false | no |
+| `str-blocked-output` | A custom message. The option above describes when this message will be sent. Due to a limitation, it has to be sent even if it's an empty line. | "" | no |
+| `require-player-target` | Self-explanatory. | false | no |
+| `do-variable-replacement` | Lets you use `%var` and `%playervar` parameters in commands. | false | no |
+| `execute-as-target-instead` | Executes specified commands as the targeted player if `require-player-target` is set to true. | false | no |
+| `command-to-execute-later` | Works just like `command-to-execute` but the commands are executed after the delay specified in the `command-delay` option. For some reason, the `%var` and `%playervar` parameters don't work with this option. |  | yes |
+| `execute-on-console-instead` | Self explanatory. | false | no |
+| `use-target-variables-instead` | If `do-variable-replacement` and `require-player-target` is set to true, it will parse targeted player's variable values for the `%var` parameter. | false | no |
+| `str-no-target` | Message sent when no player target is found and one is required. | No target found. | no |
+| `str-cant-use-command` | String that gets sent when the player doesn't have permissions to execute specified commands. | &4You don't have permission to do that. | no |
 
 
 

@@ -10,9 +10,10 @@ A targeted spell that sets player's flying state.
 
 # Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `target-state` | Target state (on/off/toggle). | toggle |
+| Option | Description | Default Value | ConfigData |
+|---|---|---|---|
+| `set-flying` | If `true`, also sets the player's flying state when enabling flight. If `false`, only changes whether flight is allowed. | `true` | no |
+| `target-state` | Target state (on/off/toggle). | `toggle` | no |
 
 # Example:
 

@@ -10,23 +10,23 @@ Instant spell. The ritual spell allows you to create spells that must be cast by
 
 # Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `ritual-duration` | The duration of the ritual, in server ticks. | 200 |
-| `tick-interval` | How often the ritual updates, in server ticks. This affects how often the experience bar updates and how often it checks for player movement. | 5 |
-| `effect-interval` | How often to apply spell effects, in server ticks. This should be a multiple of tick-interval to work properly. | 20 |
-| `req-participants` | The number of ritual participants required for the ritual to be successful. | 3 |
-| `set-cooldown-for-all` | If this is true, all players who participate in the ritual will have their cooldown set for the ritual spell as well. | true |
-| `show-progress-on-exp-bar` | Whether to show the ritual's progress on the experience bar. | true |
-| `set-cooldown-immediately` | If this is true, the cooldown for the spell will begin at the beginning of the ritual. If this is false, the cooldown will not start until the end of the ritual, and only if the spell was successful. | true |
-| `need-spell-to-participate` | Whether a participant needs to know the spell to participate in the ritual. | false |
-| `charge-reagents-immediately` | If this is true, the reagents for the spell will be removed from the caster at the beginning of the ritual. If this is false, they will be removed at the end, and only if the spell was successful. | true |
-| `spell` | The internal name of the spell to cast when the ritual is complete. | (none) |
-| `str-ritual-left` | Message sent to someone who leaves an already-started ritual. | (empty) |
-| `str-ritual-joined` | Message sent to someone who joins an already-started ritual. | (empty) |
-| `str-ritual-success` | Message sent to all participants when the ritual is successful. | (empty) |
-| `str-ritual-interrupted` | Message sent to all participants when the ritual is interrupted by movement. | (empty) |
-| `str-ritual-failed` | Message sent to all participants when the ritual completes but fails (not enough participants). | (empty) |
+| Option | Description | Default Value | ConfigData |
+|---|---|---|---|
+| `ritual-duration` | The duration of the ritual, in server ticks. | 200 | yes |
+| `tick-interval` | How often the ritual updates, in server ticks. This affects how often the experience bar updates and how often it checks for player movement. | 5 | yes |
+| `effect-interval` | How often to apply spell effects, in server ticks. This should be a multiple of tick-interval to work properly. | 20 | yes |
+| `req-participants` | The number of ritual participants required for the ritual to be successful. | 3 | yes |
+| `set-cooldown-for-all` | If this is true, all players who participate in the ritual will have their cooldown set for the ritual spell as well. | true | no |
+| `show-progress-on-exp-bar` | Whether to show the ritual's progress on the experience bar. | true | no |
+| `set-cooldown-immediately` | If this is true, the cooldown for the spell will begin at the beginning of the ritual. If this is false, the cooldown will not start until the end of the ritual, and only if the spell was successful. | true | no |
+| `need-spell-to-participate` | Whether a participant needs to know the spell to participate in the ritual. | false | no |
+| `charge-reagents-immediately` | If this is true, the reagents for the spell will be removed from the caster at the beginning of the ritual. If this is false, they will be removed at the end, and only if the spell was successful. | true | no |
+| `spell` | The internal name of the spell to cast when the ritual is complete. | "" | no |
+| `str-ritual-left` | Message sent to someone who leaves an already-started ritual. | "" | no |
+| `str-ritual-joined` | Message sent to someone who joins an already-started ritual. | "" | no |
+| `str-ritual-success` | Message sent to all participants when the ritual is successful. | "" | no |
+| `str-ritual-interrupted` | Message sent to all participants when the ritual is interrupted by movement. | "" | no |
+| `str-ritual-failed` | Message sent to all participants when the ritual completes but fails (not enough participants). | "" | no |
 
 # Example:
 

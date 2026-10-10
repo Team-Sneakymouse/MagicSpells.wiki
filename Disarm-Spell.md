@@ -10,13 +10,13 @@ Targeted spell that removes the target's held item.
 
 # Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `disarmable-items` | List every item with the [[Cast Items]] format you want to be disarmable via this spell. Leave blank to disarm all items. | null |
-| `disarm-duration` | How long the disarm lasts in ticks. If `dont-drop` is false, will prevent the item from being picked back up by the target for the duration. | 100 |
-| `dont-drop` | If true, the item will simply vanish, then reappear in the chosen slot. If false, the item will drop on the ground and have to be picked up again by the target. | false |
-| `prevent-theft` | If true, this will prevent anyone but the targeted player from picking up the dropped item. | true |
-| `str-invalid-item` | String message, sent to the caster if the target's held item cannot be disarmed. | "Your target could not be disarmed." |
+| Option | Description | Default Value | ConfigData |
+|---|---|---|---|
+| `disarmable-items` | Items disarmable via this spell ([[Cast Items]] format). Omit to allow all items. | `null` | no |
+| `dont-drop` | If `true`, the item vanishes and later reappears in the slot. If `false`, it drops on the ground. | `false` | no |
+| `prevent-theft` | If `true`, only the targeted player can pick up the dropped item. | `true` | no |
+| `disarm-duration` | Disarm duration in ticks. If `dont-drop` is `false`, also blocks pickup by the target for this duration. | `100` | yes |
+| `str-invalid-item` | Message to the caster when the held item cannot be disarmed. | `Your target could not be disarmed.` | no |
 
 # Example:
 

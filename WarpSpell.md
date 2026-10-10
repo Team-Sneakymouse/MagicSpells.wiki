@@ -1,7 +1,7 @@
 [Source Code](https://github.com/Team-Sneakymouse/MagicSpells/blob/DvZ/core/src/main/java/com/nisovin/magicspells/spells/instant/ext/WarpSpell.java)
 
 ```yml
-spell-class: ".instant.WarpSpell"
+spell-class: ".instant.ext.WarpSpell"
 ```
 
 # Description:
@@ -10,11 +10,13 @@ Instant spell. Warps the caster to a CMI warp location. This spell is capable of
 
 # Configuration Options:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `warp-name` | The name of the CMI warp that will be used as the target location. | null|
-| `remember-offset` | Whether your distance to whichever warp is nearest to you will be remembered after the warp. | true |
-| `warp-name-contains` | If `remember-offset` is used, the name of the reference warp must contain the string in this config. | null |
+Owned options only; shared base options are on [[Spell Configuration]].
+
+| Option | Description | Default Value | ConfigData |
+|---|---|---|---|
+| `warp-name` | The name of the CMI warp that will be used as the target location. | null | no |
+| `warp-name-contains` | If `remember-offset` is used, the name of the reference warp must contain the string in this config. | null | no |
+| `remember-offset` | Whether your distance to whichever warp is nearest to you will be remembered after the warp. | true | no |
 
 # Example:
 

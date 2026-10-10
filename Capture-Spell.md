@@ -10,13 +10,13 @@ A targeted spell that allows the caster to capture a mob and a Mob Egg is droppe
 
 # Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `item-name` | The name of the spawned item. Use %name% to fill in the entity's name from the entity-names option in general.yml. | null |
-| `item-lore` | The lore (tooltip) of the spawned item. Use %name% to fill in the entity's name from the entity-names option in general.yml. | null |
-| `gravity` | Whether gravity should be enabled | true |
-| `add-to-inventory` | Whether to add the egg to the caster's inventory rather than dropping it on the ground. | false |
-| `power-affects-quantity` | Whether the Spell Power can affect the quantity of eggs dropped. | true |
+| Option | Description | Default Value | ConfigData |
+|---|---|---|---|
+| `item-name` | Name of the spawned egg item. Use `%name%` for the entity name from `entity-names` in general.yml. | `null` | no |
+| `item-lore` | Lore of the spawned egg item. Use `%name%` for the entity name from `entity-names` in general.yml. | `null` | no |
+| `gravity` | Whether the dropped egg has gravity. | `true` | no |
+| `add-to-inventory` | Whether to add the egg to the caster's inventory rather than dropping it. | `false` | no |
+| `power-affects-quantity` | Whether spell power affects the quantity of eggs. | `true` | no |
 
 # Example:
 

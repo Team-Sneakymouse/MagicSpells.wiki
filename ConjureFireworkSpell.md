@@ -10,15 +10,17 @@ Spell conjures a firework formatted by the configuration.
 
 # Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `count` | Amount of fireworks. | 1 |
-| `flight` | Flight duration. | 2 |
-| `pickup-delay` | If add-to-inventory is set to false, this will determine the pickup delay in server ticks. | 0 |
-| `gravity` | Defines whether the dropped item should float. | true |
-| `add-to-inventory` | Defines if the firework should be dropped or spawned in the next free slot. | true |
-| `firework-name` | Name of the firework. | "" |
-| `firework-effects` | Effects applied to the firework. | null |
+Owned options only; shared base options are on [[Spell Configuration]].
+
+| Option | Description | Default Value | ConfigData |
+|---|---|---|---|
+| `count` | Amount of fireworks. | 1 | yes |
+| `flight` | Flight duration. | 2 | yes |
+| `pickup-delay` | If add-to-inventory is set to false, this will determine the pickup delay in server ticks. | 0 | yes |
+| `gravity` | Defines whether the dropped item should float. | true | no |
+| `add-to-inventory` | Defines if the firework should be dropped or spawned in the next free slot. | true | no |
+| `firework-name` | Name of the firework. | `""` | no |
+| `firework-effects` | Effects applied to the firework. Space-separated tokens per entry (type, trail, twinkle/flicker, hex colors). | null | no |
 
 # Example:
 

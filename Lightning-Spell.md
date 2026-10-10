@@ -10,14 +10,14 @@ A targeted spell that casts a lightning strike on the targeted block or player.
 
 # Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `additional-damage` | The amount of damage to deal on the secondary hit that comes with vanilla lightning strikes. | 0 |
-| `zap-pigs` | Whether the bolt should be able to turn pigs into zombie pigmen. | true |
-| `no-damage` | Whether the initial strike should deal damage or not. | false |
-| `check-plugins` | Whether the spell should check damage related plugins. | true |
-| `charge-creepers` | Whether the bolt should be able to charge creepers. | true |
-| `require-entity-target` | Whether to require a target to strike the lightning bolt on, or to target the ground. | false |
+| Option | Description | Default Value | ConfigData |
+|---|---|---|---|
+| `additional-damage` | The amount of damage to deal on the secondary hit that comes with vanilla lightning strikes. | `0` | yes |
+| `zap-pigs` | Whether the bolt should be able to turn pigs into zombie pigmen. | `true` | no |
+| `no-damage` | Whether the initial strike should deal damage or not. | `false` | no |
+| `check-plugins` | Whether the spell should check damage related plugins. | `true` | no |
+| `charge-creepers` | Whether the bolt should be able to charge creepers. | `true` | no |
+| `require-entity-target` | Whether to require a target to strike the lightning bolt on, or to target the ground. | `false` | no |
 
 # Example:
 

@@ -14,11 +14,14 @@ A buff spell that allows players to see their target's health bar.
 * Buff spell doesn't have **Uses**.
 
 # Configuration:
-| Option | Description | Default Value |
-|---|---|---|
-| `bar-size` | Size of the health bar | 20 |
-| `update-interval` | The interval between the bar update | 5 |
-| `symbol` | Symbol used to create the bar | "=" |
+
+| Option | Description | Default Value | ConfigData |
+|---|---|---|---|
+| `bar-size` | Size of the health bar. | 20 | yes |
+| `update-interval` | Interval between bar updates, in ticks. | 5 | no |
+| `symbol` | Symbol used to create the bar. | `=` | no |
+
+Shared buff options: [[Buff Spell]]. Shared base options: [[Spell Configuration]].
 
 # Example:
 ```yaml

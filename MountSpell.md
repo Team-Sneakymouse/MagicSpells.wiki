@@ -10,10 +10,10 @@ A targeted spell that makes you ride your target.
 
 # Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `duration` | Duration of the spell (in ticks). | 0 |
-| `reverse` | Should the target ride you instead? | false |
+| Option | Description | Default Value | ConfigData |
+|---|---|---|---|
+| `duration` | Duration of the spell (in ticks). | `0` | yes |
+| `reverse` | Should the target ride you instead? | `false` | no |
 
 # Example:
 

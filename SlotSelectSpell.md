@@ -8,9 +8,9 @@ spell-class: ".targeted.SlotSelectSpell"
 
 This is a targeted spell that forces the target to select the slot configured by the options below.
 
-# Configuration Options:
+# Configuration:
 
-| Options | Description |
-|---|---|
-| `slot` | This property can be a pure integer of the slot, or it can be a string - a variable name. If it's a variable, the spell will set the selected slot to the target's value of the variable. |
-| `ignore-slot-bounds` | This spell will send errors in the console if the bounds of slots are not respected. This property can be set to true for the error to be ignored. |
+| Option | Description | Default Value | ConfigData |
+|---|---|---|---|
+| `slot` | Hotbar slot to select. Can be an integer, or a string variable name. If a variable, the spell sets the selected slot to the target's value of that variable. | 0 | no |
+| `ignore-slot-bounds` | If false, attempting a slot outside 0–8 logs a console error. Set to true to ignore that error. | false | no |

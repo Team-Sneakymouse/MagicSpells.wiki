@@ -1,12 +1,16 @@
-[Source Code](https://github.com/Team-Sneakymouse/MagicSpells/blob/DvZ/core/src/main/java/com/nisovin/magicspells/spells/targeted/CraftSpell.java)
+[Source Code](https://github.com/Team-Sneakymouse/MagicSpells/blob/DvZ/core/src/main/java/com/nisovin/magicspells/spells/instant/CraftSpell.java)
 
 ```yml
-spell-class: ".targeted.CraftSpell"
+spell-class: ".instant.CraftSpell"
 ```
 
 # Description:
 
 Instant spell. Opens a workbench without the need of having one.
+
+# Configuration:
+
+This spell has no exclusive options. See [[Spell Configuration]] for shared options.
 
 # Example:
 

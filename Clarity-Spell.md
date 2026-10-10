@@ -15,11 +15,14 @@ Buff spell **Uses** increment whenever a spell is cast with the buff active.
 
 # Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `multiplier` | A number to multiply spell costs by. If you want to reduce spell costs, this number should be less than 1. | 0.5 |
-| `power-affects-multiplier` | Self-explanatory. | true |
-|| This spell supports [[Spell Filter]] options. ||
+| Option | Description | Default Value | ConfigData |
+|---|---|---|---|
+| `multiplier` | A number to multiply spell costs by. If you want to reduce spell costs, this number should be less than 1. | 0.5 | yes |
+| `power-affects-multiplier` | Whether spell power affects the multiplier. | true | no |
+
+This spell supports [[Spell Filter]] options (loaded via `getConfigSpellFilter()`).
+
+Shared buff options: [[Buff Spell]]. Shared base options: [[Spell Configuration]].
 
 # Example:
 ```yaml

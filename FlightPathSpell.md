@@ -10,13 +10,15 @@ Instant spell. A spell that makes the player mount an entity and travels to the 
 
 # Configuration Options:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `speed` | The speed you travel at | 1.5 |
-| `x` | The x position to travel to | 0 |
-| `z` | The z position to travel to | 0 |
-| `interval` | Interval between traveling | 5 |
-| `cruising-altitude` | The height the caster will fly to before flying toward the target position. | 150 |
+Owned options only; shared base options are on [[Spell Configuration]].
+
+| Option | Description | Default Value | ConfigData |
+|---|---|---|---|
+| `speed` | The speed you travel at. | 1.5 | yes |
+| `x` | The x position to travel to. | 0 | yes |
+| `z` | The z position to travel to. | 0 | yes |
+| `interval` | Interval between traveling. | 5 | yes |
+| `cruising-altitude` | The height the caster will fly to before flying toward the target position. | 150 | yes |
 
 # Example:
 

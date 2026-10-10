@@ -15,13 +15,15 @@ Buff spell **Uses** increment whenever a spell targets the entity.
 
 # Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `shield-breakers` | List of spells which ignore the spell | null |
-| `delayed-reflection-spells` | List of spells | null |
-| `reflected-spell-power-multiplier` | Power multiplier for the reflected spell | 1 |
-| `spell-power-affects-reflected-power` | Whether spell power should affect reflected spell power | false |
-| `delayed-reflection-spells-use-payload-shield-breaker` |  | true |
+| Option | Description | Default Value | ConfigData |
+|---|---|---|---|
+| `shield-breakers` | List of spell names which ignore / break the reflect shield. | `[]` | no |
+| `delayed-reflection-spells` | List of spells handled via delayed reflection. | `[]` | no |
+| `reflected-spell-power-multiplier` | Power multiplier for the reflected spell. | 1 | yes |
+| `spell-power-affects-reflected-power` | Whether spell power should affect reflected spell power. | false | no |
+| `delayed-reflection-spells-use-payload-shield-breaker` | Whether delayed reflection spells use the payload shield-breaker check. | true | no |
+
+Shared buff options: [[Buff Spell]]. Shared base options: [[Spell Configuration]].
 
 # Example:
 ```yaml

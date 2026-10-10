@@ -10,10 +10,10 @@ A targeted spell that sets the targeted block to another material.
 
 # Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `transmute-type` | What [block](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) should it change to? | gold_block |
-| `transmutable-types` | List of [blocks](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) which this spell can target. | null |
+| Option | Description | Default Value | ConfigData |
+|---|---|---|---|
+| `transmutable-types` | List of [blocks](https://jd.papermc.io/paper/1.21/org/bukkit/Material.html) which this spell can target. | null | no |
+| `transmute-type` | What [block](https://jd.papermc.io/paper/1.21/org/bukkit/Material.html) should it change to? | gold_block | no |
 
 # Example:
 

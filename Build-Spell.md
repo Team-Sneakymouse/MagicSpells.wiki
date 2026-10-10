@@ -10,15 +10,15 @@ Targeted location spell that allows a player to build blocks from a distance, us
 
 # Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `slot` | The slot to use to build blocks. | `0` |
-| `consume-block` | Whether to use up the blocks in the defined slot. | `true` |
-| `check-plugins` | Whether to check plugins for block build permissions. | `true` |
-| `show-effect` | Whether to use the block-breaking effect as a spell animation. | `true` |
-| `allowed-types` | The [block types](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) that can be built with this spell, as a comma-separated list of block materials. | `grass_block,stone,dirt` |
-| `str-cant-build` | Message that appears when a player can't build, either because a plugin blocks it or because there is no target. | You can't build there. |
-| `str-invalid-block` | Message that appears when a player tries to build a block that isn't in the allowed list. | You can't build that block. |
+| Option | Description | Default Value | ConfigData |
+|---|---|---|---|
+| `slot` | Inventory slot to take blocks from. | `0` | yes |
+| `consume-block` | Whether to use up the blocks in the defined slot. | `true` | no |
+| `check-plugins` | Whether to check plugins for block build permissions. | `true` | no |
+| `show-effect` | Whether to use the block-breaking effect as a spell animation. | `true` | no |
+| `allowed-types` | List of [block materials](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) that can be built. If omitted, defaults to grass block, stone, and dirt. | `grass_block`, `stone`, `dirt` | no |
+| `str-cant-build` | Message when a player can't build (plugin block or no target). | `You can't build there.` | no |
+| `str-invalid-block` | Message when the block is not in `allowed-types`. | `You can't build that block.` | no |
 
 # Example:
 

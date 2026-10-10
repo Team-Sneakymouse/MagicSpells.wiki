@@ -15,13 +15,15 @@ Buff spell **Uses** increment on `tick-interval`.
 
 # Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `radius` | The area of effect to light things on fire from. | 8 |
-| `fire-ticks` | How long the fire should last, in ticks. | 80 |
-| `tick-interval` | How often to set new fires. | 100 |
-| `check-plugins` | Self-explanatory. | true |
-| `power-affects-fire-ticks` | Self-explanatory. | true |
+| Option | Description | Default Value | ConfigData |
+|---|---|---|---|
+| `radius` | The area of effect to light things on fire from. | 8 | yes |
+| `fire-ticks` | How long the fire should last, in ticks. | 80 | yes |
+| `tick-interval` | How often to set new fires, in ticks. | 100 | no |
+| `check-plugins` | Whether to check other plugins before setting entities on fire. | true | no |
+| `power-affects-fire-ticks` | Whether spell power affects fire ticks. | true | no |
+
+Shared buff options: [[Buff Spell]]. Shared base options: [[Spell Configuration]].
 
 # Example:
 ```yaml

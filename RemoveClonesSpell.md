@@ -10,11 +10,12 @@ A targeted spell that removes marks near a targeted location.
 
 # Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `radius` | Radius of the spell. | 10 |
-| `point-blank` | Should the spell search for marks at the caster's location? | true |
-| `clone-spells` | Internal name of the clone spells. If left blanc, it will affect all Clone Spells. | null |
+| Option | Description | Default Value | ConfigData |
+|---|---|---|---|
+| `radius` | Radius of the spell. | `10` | yes |
+| `point-blank` | Should the spell search for marks at the caster's location? | `true` | no |
+| `power-affects-radius` | Whether spell power multiplies `radius`. | `false` | no |
+| `clone-spells` | Internal name of the clone spells. If left blanc, it will affect all Clone Spells. | `null` | no |
 
 # Example:
 

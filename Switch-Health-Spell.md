@@ -10,10 +10,10 @@ A targeted spell that allows you to switch health with an enemy.
 
 # Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `require-greater-health-percent` | Whether to require that the caster have a higher health percentage than the target. | false |
-| `require-lesser-health-percent` | Whether to require that the caster have a lower health percentage than the target. | false |
+| Option | Description | Default Value | ConfigData |
+|---|---|---|---|
+| `require-lesser-health-percent` | Whether to require that the caster have a lower health percentage than the target. | false | no |
+| `require-greater-health-percent` | Whether to require that the caster have a higher health percentage than the target. | false | no |
 
 # Example:
 

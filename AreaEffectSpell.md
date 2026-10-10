@@ -10,20 +10,21 @@ The 'Area of Effect' spell is used for converting or applying, all spells listed
 
 # Configuration:
 
-| Option | Description | Type | Default Value |
-|---|---|---|---|
-| `spells` | List of [sub-spells](Spell-chaining#sub-spells) to cast. | String List | null |
-| `max-targets` | Max targets for the AOE. | Integer | `0` |
-| `circle-shape` | Whether the horizontal radius of the AOE should be circular.  | Boolean | `false` |
-| `cone` | If point-blank is set to true, which it is by default, this will make the AOE a cone instead of it being 360 degrees around the caster. Best way to explain it is that it works like the sweep attack on swords. Value is specified in degrees. | Double | `0` |
-| `vertical-radius` | Vertical hit radius for the AOE. | Double | `5` |
-| `horizontal-radius` | Horizontal hit radius for the AOE. | Double | `10` |
-| `use-proximity` | Defines if the AOE should select targets by proximity. This is only useful if you have defined `max-targets`. | Boolean | `false` |
-| `reverse-proximity` | Defines reverse proximity, if `use-proximity` is enabled. This makes the AOE look for further away targets instead. | Boolean | `false` |
-| `point-blank` | While set to true, when casted the start location of the AOE will be the caster's location. When it's set to false, the AOE center will be the block the caster was pointing at while casting the spell. | Boolean | `true` |
-| `fail-if-no-targets` | If set to false, if the AOE fails to find targets, it won't play any effects specified on it. | Boolean | `true` |
-| `spell-source-in-center` | If `point-blank` is set to false and this to true, it will attempt to make the source of all targeted spells the center of the AOE. For example, if the AOE casts a HomingMissileSpell, the missile will spawn in the center of the AOE. | Boolean | `false` |
-| `pass-targeting`| If `true`, the spell's can-target list will be passed down to targeted entity spells in spells when casting. | Boolean | `true` |
+| Option | Description | Type | Default Value | ConfigData |
+|---|---|---|---|---|
+| `spells` | List of [sub-spells](Spell-chaining#sub-spells) to cast. | String List | `null` | no |
+| `max-targets` | Max targets for the AOE. `0` means unlimited. | Integer | `0` | yes |
+| `cone` | If `point-blank` is true, limits the AOE to a cone in front of the caster (degrees), like a sword sweep. `0` means full 360°. | Double | `0` | yes |
+| `horizontal-cone` | If greater than `0`, excludes targets whose horizontal angle from the AOE facing exceeds this value (degrees). | Double | `0` | yes |
+| `vertical-radius` | Vertical hit radius for the AOE. | Double | `5` | yes |
+| `horizontal-radius` | Horizontal hit radius for the AOE. | Double | `10` | yes |
+| `point-blank` | If `true`, AOE center is the caster's location. If `false`, center is the targeted block. | Boolean | `true` | no |
+| `circle-shape` | Whether the horizontal radius of the AOE should be circular. | Boolean | `false` | no |
+| `use-proximity` | Select targets by proximity. Only useful with `max-targets`. | Boolean | `false` | no |
+| `pass-targeting` | If `true`, the spell's can-target list is passed down to targeted entity spells in `spells` when casting. | Boolean | `true` | no |
+| `fail-if-no-targets` | If `false`, missing targets still counts as a successful cast for effects. | Boolean | `true` | no |
+| `reverse-proximity` | If `use-proximity` is enabled, prefer farther targets instead of nearer ones. | Boolean | `false` | no |
+| `spell-source-in-center` | If `point-blank` is `false` and this is `true`, sub-spells use the AOE center as their source. | Boolean | `false` | no |
 
 # Examples:
 ```yaml

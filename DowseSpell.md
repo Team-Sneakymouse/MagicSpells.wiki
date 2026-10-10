@@ -6,18 +6,21 @@ spell-class: ".instant.DowseSpell"
 
 # Description:
 
-Instant spell. Finds blocks or entities in a certain radius
+Instant spell. Finds blocks or entities in a certain radius.
 
 # Configuration Options:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `block-type` | The [block type](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html) to find. Overrides entity-type. | "" |
-| `entity-type` | The [entity type](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/EntityType.html) to find | "" |
-| `str-not-found` | The message that is displayed when the block is not found. | No dowsing target found. |
-| `radius` | The search radius. Affected by Spell Power | 4 |
-| `set-compass` | Whether to set the compass target to the found block/entity. | true |
-| `rotate-player` | Whether to rotate the player to face the found block/entity. | true |
+Owned options only; shared base options are on [[Spell Configuration]].
+
+| Option | Description | Default Value | ConfigData |
+|---|---|---|---|
+| `block-type` | The [block type](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html) to find. Overrides entity-type. | `""` | no |
+| `entity-type` | The [entity type](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/EntityType.html) to find. | `""` | no |
+| `str-not-found` | The message that is displayed when the block is not found. | No dowsing target found. | no |
+| `radius` | The search radius. | 4 | yes |
+| `set-compass` | Whether to set the compass target to the found block/entity. | true | no |
+| `rotate-player` | Whether to rotate the player to face the found block/entity. | true | no |
+| `power-affects-radius` | Whether spell power scales the radius. | true | no |
 
 # Examples:
 

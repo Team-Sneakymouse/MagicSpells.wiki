@@ -15,10 +15,12 @@ Buff spell **Uses** increment whenever the carpet moves.
 
 # Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `platform-block` | What [material](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) the platform is made of. | `glass` |
-| `size` |  | `2` |
+| Option | Description | Default Value | ConfigData |
+|---|---|---|---|
+| `platform-block` | What [material](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) the platform is made of. | `GLASS` | no |
+| `size` | Size of the carpet platform. | `2` | yes |
+
+Shared buff options: [[Buff Spell]]. Shared base options: [[Spell Configuration]].
 
 # Example:
 ```yml

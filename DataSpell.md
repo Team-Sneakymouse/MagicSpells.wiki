@@ -8,12 +8,12 @@ spell-class: ".targeted.DataSpell"
 
 Targeted spell. Fetches a specific data-element and places it in a variable
 
-# Configuration Options:
+# Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `data-element` | Data elements can be found here [DataLivingEntity](https://github.com/Team-Sneakymouse/MagicSpells/blob/DvZ/core/src/main/java/com/nisovin/magicspells/util/data/DataLivingEntity.java) Or [DataEntity](https://github.com/Team-Sneakymouse/MagicSpells/blob/DvZ/core/src/main/java/com/nisovin/magicspells/util/data/DataEntity.java). | uuid |
-| `variable-name` | Which variable to place the data-element in. |  |
+| Option | Description | Default Value | ConfigData |
+|---|---|---|---|
+| `variable-name` | Variable to store the data element in. | `""` | no |
+| `data-element` | Data key. See [DataLivingEntity](https://github.com/Team-Sneakymouse/MagicSpells/blob/DvZ/core/src/main/java/com/nisovin/magicspells/util/data/DataLivingEntity.java) or [DataEntity](https://github.com/Team-Sneakymouse/MagicSpells/blob/DvZ/core/src/main/java/com/nisovin/magicspells/util/data/DataEntity.java). | `uuid` | no |
 
 # Example:
 

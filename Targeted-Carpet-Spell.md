@@ -10,16 +10,16 @@ Summon a carpet at the targeted block. When the carpet is temporary (`duration` 
 
 # Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `block` | [Block material](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) the platform is made of. | `white_carpet` |
-| `radius` | Radius of the platform (in blocks). | `1` |
-| `duration` | Duration of the platform (int ticks). | `0` |
-| `touch-check-interval` | How often should it check players touching the carpet? (int ticks) | `3` |
-| `circle` | Whether the carpets should form a circle. | `false` |
-| `remove-on-touch` | Whether the carpets should disappear when someone touches it. | `true` |
-| `power-affects-radius` | Self-explanatory. | `true` |
-| `spell-on-touch` | [Sub-spell](Spell-chaining#sub-spells) to cast when someone touches the carpet. | `""` |
+| Option | Description | Default Value | ConfigData |
+|---|---|---|---|
+| `block` | [Block material](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) the platform is made of. | `white_carpet` | no |
+| `radius` | Radius of the platform (in blocks). | `1` | yes |
+| `duration` | Duration of the platform (in ticks). `0` means permanent until otherwise removed. | `0` | yes |
+| `touch-check-interval` | How often to check for players touching the carpet (in ticks). | `3` | no |
+| `circle` | Whether the carpet forms a circle. | `false` | no |
+| `remove-on-touch` | Whether carpet blocks disappear when touched. | `true` | no |
+| `power-affects-radius` | Whether spell power multiplies `radius`. | `true` | no |
+| `spell-on-touch` | [Sub-spell](Spell-chaining#sub-spells) to cast when someone touches the carpet. | `""` | no |
 
 # Example:
 

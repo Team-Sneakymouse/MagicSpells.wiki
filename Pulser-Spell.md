@@ -10,22 +10,23 @@ A targeted spell creates a block at the targeted location, which then casts spel
 
 # Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `block-type` | The [type of block](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) the pulser will be. | diamond_block |
-| `y-offset` | The vertical offset to place the pulser block. | 0 |
-| `interval` | The time in ticks between each spellcast the pulser makes. | 30 |
-| `total-pulses` | How many times the pulser should attempt to cast its spells before expiring. | 5 |
-| `cap-per-player` | How many pulsers each player can have at once. | 10 |
-| `max-distance` | The maximum amount of blocks the player can be from their pulser block before it vanishes. | 30 |
-| `unbreakable` | Should the pulser block be unbreakable? | false |
-| `cancel-on-death` | Should the pulser end when the caster dies? | true |
-| `only-count-on-success` | If true, only successfully casted spells (requiring targets, as an example) will count towards `total-pulses`. Useful in making trap-style spells. | false |
-| `spell-on-break` | [Sub-spell](Spell-chaining#sub-spells) the pulser should cast if it is broken. | "" |
-| `spells` | The [sub-spells](Spell-chaining#sub-spells) the pulser should cast. Must be able to target a radius or the ground. | null |
-| `spells-on-right-click` | The [sub-spells](Spell-chaining#sub-spells) that will be cast when the pulser is right-clicked. This will use up a pulse. | null |
-| `spells-on-place` | The [sub-spells](Spell-chaining#sub-spells) that will be cast when the pulser is placed. | null |
-| `str-at-cap` | String message for if the player has the maximum amount of pulsers out already. | "You have too many effects at once." |
+| Option | Description | Default Value | ConfigData |
+|---|---|---|---|
+| `block-type` | The [type of block](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) the pulser will be. | `DIAMOND_BLOCK` | no |
+| `y-offset` | The vertical offset to place the pulser block. | `0` | yes |
+| `interval` | The time in ticks between each spellcast the pulser makes. | `30` | no |
+| `total-pulses` | How many times the pulser should attempt to cast its spells before expiring. | `5` | yes |
+| `cap-per-player` | How many pulsers each player can have at once. | `10` | no |
+| `max-distance` | The maximum amount of blocks the player can be from their pulser block before it vanishes. | `30` | yes |
+| `check-face` | Whether to check the block face when placing. | `true` | no |
+| `unbreakable` | Should the pulser block be unbreakable? | `false` | no |
+| `only-count-on-success` | If true, only successfully casted spells (requiring targets, as an example) will count towards `total-pulses`. Useful in making trap-style spells. | `false` | no |
+| `cancel-on-death` | Should the pulser end when the caster dies? | `true` | no |
+| `spells` | The [sub-spells](Spell-chaining#sub-spells) the pulser should cast. Must be able to target a radius or the ground. | `null` | no |
+| `spells-on-right-click` | The [sub-spells](Spell-chaining#sub-spells) that will be cast when the pulser is right-clicked. This will use up a pulse. | `null` | no |
+| `spells-on-place` | The [sub-spells](Spell-chaining#sub-spells) that will be cast when the pulser is placed. | `null` | no |
+| `spell-on-break` | [Sub-spell](Spell-chaining#sub-spells) the pulser should cast if it is broken. | "" | no |
+| `str-at-cap` | String message for if the player has the maximum amount of pulsers out already. | You have too many effects at once. | no |
 
 # Example:
 

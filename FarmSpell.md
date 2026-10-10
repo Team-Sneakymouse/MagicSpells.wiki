@@ -8,21 +8,23 @@ spell-class: ".targeted.FarmSpell"
 
 Targeted Spell. Make crops grow around the target location.
 
-# Configuration Options:
+# Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `crop-type` | The [crop type](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) to grow if the farmland is empty. | wheat |
-| `radius` | Radius of the growth. | 3 |
-| `growth` | Growth value. | 1 |
-| `requires-farmland` | If set to true, the growth spell will grow crops even if they are in illegal locations. | false |
-| `targeted` | If set to false, the growth location will be set to the player's current location. | false |
-| `grow-wart` | Whether the spell should grow warts. | false |
-| `grow-wheat` | Whether the spell should grow wheat. | true |
-| `grow-carrots` | Whether the spell should grow carrots. | true |
-| `grow-potatoes` | Whether the spell should grow potatoes. | true |
-| `grow-beetroot` | Whether the spell should grow beetroot. | false |
-| `grow-pitcher-plants` | Whether the spell should grow pitcher crops. | true |
+| Option | Description | Default Value | ConfigData |
+|---|---|---|---|
+| `crop-type` | [Crop material](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) to plant if farmland is empty. | `wheat` | no |
+| `radius` | Growth radius. | `3` | yes |
+| `growth` | Growth stages to apply. | `1` | yes |
+| `targeted` | If `false`, uses the caster's location instead of a targeted location. | `false` | no |
+| `requires-farmland` | If `true`, crops are only grown/planted on valid farmland. | `true` | no |
+| `grow-wart` | Whether the spell grows nether wart. | `false` | no |
+| `grow-wheat` | Whether the spell grows wheat. | `true` | no |
+| `grow-carrots` | Whether the spell grows carrots. | `true` | no |
+| `grow-potatoes` | Whether the spell grows potatoes. | `true` | no |
+| `grow-beetroot` | Whether the spell grows beetroot. | `false` | no |
+| `grow-pitcher-plants` | Whether the spell grows pitcher plants. | `true` | no |
+| `power-affects-radius` | Whether spell power multiplies `radius`. | `true` | no |
+| `resolve-growth-per-crop` | Resolve `growth` per crop instead of once per cast. | `false` | no |
 
 # Spell Default:
 

@@ -14,13 +14,13 @@ For undoing an entire PasteSpell cast at once (not a location radius), use [[Und
 
 # Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `radius` | Radius of the spell. | 10 |
-| `point-blank` | Should the spell search for changed blocks at the caster's location? | true |
-| `power-affects-radius` | Should the radius be affected by the spell's Power? | true |
-| `apply-physics` | Should a block update be forced when the change is undone? | true |
-| `spells` | Internal names of spells whose temporary changes to undo. If omitted or empty, all Altered Block Manager changes in the radius are undone. | null |
+| Option | Description | Default Value | ConfigData |
+|---|---|---|---|
+| `radius` | Radius of the spell. | 10 | yes |
+| `point-blank` | Should the spell search for changed blocks at the caster's location? | true | no |
+| `power-affects-radius` | Should the radius be affected by the spell's power? | true | no |
+| `apply-physics` | Should a block update be forced when the change is undone? | true | no |
+| `spells` | Internal names of spells whose temporary changes to undo. If omitted or empty, all Altered Block Manager changes in the radius are undone. | null | no |
 
 # Example:
 
@@ -31,32 +31,4 @@ undo:
     radius: 5
     spells:
         - replace1
-    effects:
-        fireworks1:
-            position: caster
-            effect: fireworks
-            flicker: yes
-            trail: no
-            colors: F247BA,F247BA,F247BA
-            fade-colors: 43A8BD,43A8BD,43A8BD
-            y-offset: 1
-            flight: 1
-        fireworks2:
-            position: target # Target position effects will play at the changed block
-            effect: fireworks
-            flicker: yes
-            trail: no
-            colors: 000000,000000,000000
-            fade-colors: 000000,000000,000000
-            y-offset: 1
-            flight: 1
-        fireworks3:
-            position: special # Special position effects will play at the targeted location (or the casters location if cast with point-blank)
-            effect: fireworks
-            flicker: yes
-            trail: no
-            colors: FFFFFF,FFFFFF,FFFFFF
-            fade-colors: FFFFFF,FFFFFF,FFFFFF
-            y-offset: 1
-            flight: 1
 ```

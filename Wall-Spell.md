@@ -10,23 +10,25 @@ A spell used to create walls.
 
 # Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `wall-types` | List of [block types](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) the wall is made of. | `null` |
-| `str-no-target` | Message sent to the caster when it's unable to create a wall. | `Unable to create a wall.` |
-| `spell-on-break` | [[Sub-spell\|Spell-chaining#sub-spells]] which is casted at the broken wall block. | `""` |
-| `y-offset` | Start height location | `-1` |
-| `distance` | Distance of the wall. | `3` |
-| `wall-width` | How many blocks wide? | `5` |
-| `wall-depth` | How thick the wall is. | `1` |
-| `wall-height` | Height of the wall. | `3` |
-| `wall-duration` | how many ticks the wall is activated for. | `15` |
-| `range` | How far the wall should be placed from where you cast it. | `3` |
-| `check-plugins` | Whether it should check world-related plugins. | `true` |
-| `prevent-drops` | Whether it should prevent block drops from the wall. | `true` |
-| `always-on-ground` | Whether the wall should always be spawned at the ground. | `false` |
-| `prevent-breaking` | Whether the wall is unable to break. | `false` |
-| `check-plugins-per-block` | Whether it should check world-related plugins. | `true` |
+| Option | Description | Default Value | ConfigData |
+|---|---|---|---|
+| `wall-types` | List of [block types](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) the wall is made of. | null | no |
+| `str-no-target` | Message sent to the caster when it's unable to create a wall. | Unable to create a wall. | no |
+| `spell-on-break` | [[Sub-spell\|Spell-chaining#sub-spells]] which is casted at the broken wall block. | "" | no |
+| `y-offset` | Start height location. | -1 | yes |
+| `distance` | Distance of the wall. | 3 | yes |
+| `wall-width` | How many blocks wide. | 5 | yes |
+| `wall-depth` | How thick the wall is. | 1 | yes |
+| `wall-height` | Height of the wall. | 3 | yes |
+| `wall-duration` | How many ticks the wall is activated for. | 15 | yes |
+| `check-plugins` | Whether it should check world-related plugins. | true | no |
+| `prevent-drops` | Whether it should prevent block drops from the wall. | true | no |
+| `always-on-ground` | Whether the wall should always be spawned at the ground. | false | no |
+| `prevent-breaking` | Whether the wall is unable to break. | false | no |
+| `check-plugins-per-block` | Whether it should check world-related plugins per block. Defaults to the same value as `check-plugins`. | same as `check-plugins` | no |
+| `power-affects-wall-width` | Whether spell power multiplies wall width. | true | no |
+| `power-affects-wall-height` | Whether spell power multiplies wall height. | true | no |
+| `power-affects-wall-duration` | Whether spell power multiplies wall duration. | true | no |
 
 # Example:
 

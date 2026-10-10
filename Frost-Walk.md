@@ -15,10 +15,12 @@ Buff spell **Uses** increment whenever the entity moves.
 
 # Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `size` | The size of the circle that freezes. | 2 |
-| `leave-frozen` | Whether to make the ice the caster creates permanent. | false |
+| Option | Description | Default Value | ConfigData |
+|---|---|---|---|
+| `size` | The size of the circle that freezes. | 2 | yes |
+| `leave-frozen` | Whether to make the ice the caster creates permanent. | false | no |
+
+Shared buff options: [[Buff Spell]]. Shared base options: [[Spell Configuration]].
 
 # Example:
 ```yaml

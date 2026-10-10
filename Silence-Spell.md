@@ -8,21 +8,26 @@ spell-class: ".targeted.SilenceSpell"
 
 A targeted spell that takes away the target's ability to cast spells.
 
+This spell depends on the [[Spell Filter]] options.
+
 # Configuration:
 
-| Option | Description | Variable Type | Default Value |
+| Option | Description | Default Value | ConfigData |
 |---|---|---|---|
-| `prevent-cast` | Whether to stop the target from casting spells. | Boolean | `true` |
-| `prevent-chat` | Whether to stop the target from using chat. | Boolean | `false` |
-| `prevent-commands` | Whether to stop the target from using commands. | Boolean | `false` |
-| `spell-on-denied-cast` | [Sub-spell](Spell-chaining#sub-spells) to cast whenever the target's spell was silenced. | String | null |
-| `spell-on-denied-chat` | [Sub-spell](Spell-chaining#sub-spells) to cast whenever the target's chat was silenced. | String | null |
-| `spell-on-denied-command` | [Sub-spell](Spell-chaining#sub-spells) to cast whenever the target's command was silenced. | String | null |
-| `duration` | How long, in ticks, the silence spell lasts. | Integer | `200` |
-| `str-silenced` | String message sent to any player who is silenced. | String | "You are silenced! |
-|| This spell depends on the [[Spell Filter]] options. ||
+| `str-silenced` | String message sent to any player who is silenced. | "You are silenced!" | no |
+| `duration` | How long, in ticks, the silence lasts. | 200 | yes |
+| `prevent-cast` | Whether to stop the target from casting spells. | true | no |
+| `prevent-chat` | Whether to stop the target from using chat. | false | no |
+| `prevent-commands` | Whether to stop the target from using commands. | false | no |
+| `notify-helper-spells` | Whether denied helper-spell casts should notify the silenced player with `str-silenced`. | false | no |
+| `notify-passive-spells` | Whether denied passive-spell casts should notify the silenced player with `str-silenced`. | false | no |
+| `power-affects-duration` | Whether spell power affects duration. | true | no |
+| `spell-on-denied-cast` | [Sub-spell](Spell-chaining#sub-spells) to cast whenever the target's spell was silenced. | "" | no |
+| `spell-on-denied-chat` | [Sub-spell](Spell-chaining#sub-spells) to cast whenever the target's chat was silenced. | "" | no |
+| `spell-on-denied-command` | [Sub-spell](Spell-chaining#sub-spells) to cast whenever the target's command was silenced. | "" | no |
 
 # Example:
+
 ```yaml
 Silence:
     spell-class: ".targeted.SilenceSpell"
@@ -35,11 +40,5 @@ Silence:
     allowed-spells:
         - list
         - help
-    cost:
-        - mana 35
-    str-cost: 35 mana
-    str-no-target: No target.
-    str-cast-self: "You silence %t."
-    str-cast-target: "%a silences you."
     str-silenced: "You are silenced."
 ```

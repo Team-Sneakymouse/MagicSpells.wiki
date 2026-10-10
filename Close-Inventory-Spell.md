@@ -10,6 +10,6 @@ Closes the target's inventory or menu.
 
 # Configuration:
 
-| Option | Description | Default value |
-|---|---|---|
-| `delay` | Delay in server ticks after which to close the inventory. | 0 |
+| Option | Description | Default Value | ConfigData |
+|---|---|---|---|
+| `delay` | Delay in server ticks after which to close the inventory. | `0` | yes |

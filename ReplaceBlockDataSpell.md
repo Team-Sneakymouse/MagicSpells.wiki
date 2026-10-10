@@ -8,22 +8,22 @@ spell-class: ".targeted.ReplaceBlockDataSpell"
 
 A targeted spell - replace specific block data using strings.
 
-> When replacing "open=false" with "open=true" or vice versa, this spell will also force lidded blocks into the open position
+> When replacing "open=false" with "open=true" or vice versa, this spell will also force lidded blocks into the open position.
 
 # Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `y-offset` | Modifies the start height location. | 0 |
-| `radius-up` | Radius of the spell up. | 0 |
-| `radius-down` | Radius of the spell down. | 0 |
-| `radius-horiz` | Horizontal radius of the spell. | 0 |
-| `circle-shape` | Whether the horizontal radius of the AOE should be circular. | false |
-| `point-blank` | Should it target blocks at the caster's location? | false |
-| `power-affects-radius` | Should spell power affect radius? | false |
-| `check-plugins` | Let plugins recognise the modification of this block by the player. | true |
-| `replace` | List of BlockData strings to replace. | null |
-| `replace-with` | The new string to replace the old one with. | null |
+| Option | Description | Default Value | ConfigData |
+|---|---|---|---|
+| `y-offset` | Modifies the start height location. | 0 | yes |
+| `radius-up` | Radius of the spell up. | 0 | yes |
+| `radius-down` | Radius of the spell down. | 0 | yes |
+| `radius-horiz` | Horizontal radius of the spell. | 0 | yes |
+| `point-blank` | Should it target blocks at the caster's location? | false | no |
+| `power-affects-radius` | Should spell power affect radius? | false | no |
+| `circle-shape` | Whether the horizontal radius of the AOE should be circular. | false | no |
+| `check-plugins` | Let plugins recognise the modification of this block by the player. | true | no |
+| `replace` | List of BlockData strings to replace. | null | no |
+| `replace-with` | List of BlockData strings to replace the old ones with (paired by index with `replace`). | null | no |
 
 # Example:
 

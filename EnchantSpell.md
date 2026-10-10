@@ -4,16 +4,19 @@
 spell-class: ".instant.EnchantSpell"
 ```
 
-#  Description:
-This spell allows the caster to enchant an item with the provided enchantments. 
+# Description:
+
+This spell allows the caster to enchant an item with the provided enchantments.
 You can find a list of enchantment names [here.](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/enchantments/Enchantment.html)
 
 # Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `enchantments` | Which enchantments to use for the spell, and what level they are. | null |
-| `safe-enchants` | Whether to use safe enchants | true |
+Owned options only; shared base options are on [[Spell Configuration]].
+
+| Option | Description | Default Value | ConfigData |
+|---|---|---|---|
+| `enchantments` | Which enchantments to use for the spell, and what level they are. Format: `<enchantment> [level]`. Level defaults to `1` if omitted. Enchantment levels support expressions via ConfigData. | null | yes |
+| `safe-enchants` | Whether to use safe enchants. | true | no |
 
 # Spell Example:
 
@@ -27,6 +30,7 @@ Holy_Sword:
 ```
 
 ### Notes:
+
 The formatting for the enchantment list is unlike most other spells, which may have you do something like:
 ```yaml
 enchantments:

@@ -15,13 +15,16 @@ Buff spell **Uses** increment whenever the player right clicks or left clicks.
 
 # Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `range` | The range, in blocks, which the caster can now place and break. | 15 |
-| `consume-blocks` | Whether to use blocks in the player's inventory as a cost for placement. | true |
-| `drop-blocks` | Whether broken blocks should drop as items. | true |
-| `disallowed-break-blocks` | A list of [blocks](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) that are not allowed to be broken by this spell. | null |
-| `disallowed-place-blocks` | A list of [blocks](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) that are not allowed to be placed by this spell. | null |
+| Option | Description | Default Value | ConfigData |
+|---|---|---|---|
+| `drop-blocks` | Whether broken blocks should drop as items. | true | no |
+| `consume-blocks` | Whether to use blocks in the player's inventory as a cost for placement. | true | no |
+| `disallowed-break-blocks` | A list of [blocks](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) that are not allowed to be broken by this spell. | null | no |
+| `disallowed-place-blocks` | A list of [blocks](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) that are not allowed to be placed by this spell. | null | no |
+
+Targeting distance uses the shared Spell `range` option ([[Spell Configuration]]); it is not owned by this class.
+
+Shared buff options: [[Buff Spell]]. Shared base options: [[Spell Configuration]].
 
 # Example:
 ```yml

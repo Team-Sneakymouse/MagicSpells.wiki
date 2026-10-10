@@ -10,28 +10,29 @@ A targeted spell that creates an orbit rotating around the target.
 
 # Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `can-hit` | [Target list](Valid-Target-List#list-based) | null |
-| `max-duration` | Max duration of the orbit (in seconds). | 20 |
-| `tick-interval` | How often to play the particle effect and check hitboxes (in ticks) | 2 |
-| `vert-expand-delay` | How often to expand the orbit vertically. (in ticks) (requires `vert-expand-radius`) | 0 |
-| `horiz-expand-delay` | How often to expand the orbit horizontally. (in ticks) (requires `horiz-expand-radius`) | 0 |
-| `y-offset` | Modifies the start height location. | 0.6 |
-| `hit-radius` | How far from the center of the orbit to look for entities to hit. | 1 |
-| `vertical-hit-radius` | How far vertically from the center of the orbit to look for entities to hit. | 1 |
-| `orbit-radius` | How far from the center of the start location should the orbit be? | 1 |
-| `start-horiz-offset` | Modifies the start location by rotating it around the defined angle. | 0 |
-| `vert-expand-radius` | How much to expand the orbit radius vertically?. (requires `vert-expand-delay`) | 0 |
-| `horiz-expand-radius` | How much to expand the orbit radius horizontally?. (requires `horiz-expand-delay`) | 0 |
-| `seconds-per-revolution` | How many seconds does the orbit need to make a full circle? | 3 |
-| `stop-on-hit-entity` | Should the orbit disappear when it hits an entity? | false |
-| `stop-on-hit-ground` | Should the orbit disappear when it hits the ground? | false |
-| `counter-clockwise` | Should the orbit rotate in a reverse way? | false |
-| `require-entity-target` | Should the orbit rotate around an entity target? | true |
-| `spell` | [Sub-spell](Spell-chaining#sub-spells) to cast at the orbit location. | "" |
-| `spell-on-hit-ground` | [Sub-spell](Spell-chaining#sub-spells) to cast at the orbit location when it hits the ground. | "" |
-| `spell-on-hit-entity` | [Sub-spell](Spell-chaining#sub-spells) to cast at the entity target. | "" |
+| Option | Description | Default Value | ConfigData |
+|---|---|---|---|
+| `can-hit` | [Target list](Valid-Target-List#list-based) | `null` | no |
+| `max-duration` | Max duration of the orbit (in seconds). | `20` | yes |
+| `tick-interval` | How often to play the particle effect and check hitboxes (in ticks) | `2` | yes |
+| `vert-expand-delay` | How often to expand the orbit vertically. (in ticks) (requires `vert-expand-radius`) | `0` | yes |
+| `horiz-expand-delay` | How often to expand the orbit horizontally. (in ticks) (requires `horiz-expand-radius`) | `0` | yes |
+| `y-offset` | Modifies the start height location. | `0.6` | yes |
+| `hit-radius` | How far from the center of the orbit to look for entities to hit. | `1` | yes |
+| `orbit-radius` | How far from the center of the start location should the orbit be? | `1` | yes |
+| `start-horiz-offset` | Modifies the start location by rotating it around the defined angle. | `0` | yes |
+| `vert-expand-radius` | How much to expand the orbit radius vertically?. (requires `vert-expand-delay`) | `0` | yes |
+| `vertical-hit-radius` | How far vertically from the center of the orbit to look for entities to hit. | `1` | yes |
+| `horiz-expand-radius` | How much to expand the orbit radius horizontally?. (requires `horiz-expand-delay`) | `0` | yes |
+| `seconds-per-revolution` | How many seconds does the orbit need to make a full circle? | `3` | yes |
+| `follow-yaw` | Whether the orbit follows the target's yaw. | `false` | no |
+| `stop-on-hit-entity` | Should the orbit disappear when it hits an entity? | `false` | no |
+| `stop-on-hit-ground` | Should the orbit disappear when it hits the ground? | `false` | no |
+| `counter-clockwise` | Should the orbit rotate in a reverse way? | `false` | no |
+| `require-entity-target` | Should the orbit rotate around an entity target? | `true` | no |
+| `spell` | [Sub-spell](Spell-chaining#sub-spells) to cast at the orbit location. | "" | no |
+| `spell-on-hit-ground` | [Sub-spell](Spell-chaining#sub-spells) to cast at the orbit location when it hits the ground. | "" | no |
+| `spell-on-hit-entity` | [Sub-spell](Spell-chaining#sub-spells) to cast at the entity target. | "" | no |
 
 # Examples:
 

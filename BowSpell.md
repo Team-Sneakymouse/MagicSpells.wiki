@@ -10,29 +10,29 @@ A spell that fires when a player shoots a bow or crossbow. Options exist for cas
 
 # Configuration Options:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `bindable` | Whether the bow spell can be bound to an item. | false |
-| `bow-name` | When defined, only bows with names that match this value exactly can trigger the bow spell. | - |
-| `bow-names` | When defined, only bows with names contained in this list can trigger the bow spell. | - | 
-| `bow-items` | When defined, only bows that match one of the listed items (using the [[Cast Items]] format) can trigger the spell. | - | 
-| `can-trigger` | [Target list](Valid-Target-List#mixed) | players |
-| `cancel-shot-on-fail` | When `true`, if the bow spell fails to cast, the bow's arrow shot is cancelled. | true |
-| `cancel-shot` | Cancels the bow's arrow shot if the bow spell successfully casts. | true |
-| `deny-offhand` | If `true`, the bow spell will not be cast if the arrow is being shot from a bow in the offhand. | false |
-| `disallowed-bow-names` | When defined, any bows with names contained in this list cannot trigger the bow spell. | - |
-| `disallowed-bow-items` | When defined, only bows that do not match one of the list items (using the [[Cast Items]] format) can trigger the spell. This option takes precedence over the option `bow-items`. | - |
-| `ammo-items` | When defined, only ammo (items used to fire a projectile) that match one of the listed magic items can trigger the spell. The option takes a list of strings, with the strings being magic items. | - | 
-| `disallowed-ammo-items` | When defined, only ammo (items used to fire a projectile) that do not match one of the list magic items can trigger the spell. This option takes precedence over the option `ammo-items`. | - | 
-| `maximum-force` | Maximum force (how far the bow is pulled back) for the bow spell to trigger. Ranges from 0.0 to 1.0 | 1.0 |
-| `minimum-force` | Minimum force (how far the bow is pulled back) for the bow spell to trigger. Ranges from 0.0 to 1.0 | 0.0 |
-| `remove-arrow` | Removes the arrow associated with a bow spell after casting spells from hitting the ground or an entity. | false |
-| `require-bind` | Requires bow spell to be bound to be cast. | false |
-| `spell-on-hit-entity` | [[Sub-spell\|Spell-chaining#sub-spells]] cast when the arrow associated with the bow spell hits an entity. | - |
-| `spell-on-hit-entity-location` | [[Sub-spell\|Spell-chaining#sub-spells]] cast when the arrow associated with the bow spell hits an entity, firing at the location the arrow hits the entity. For example, if the arrow hits the head of a zombie, the spell provided will be cast at the zombie's head. Must be a targeted spell that can hit the ground. | - |
-| `spell-on-hit-ground` | [[Sub-spell\|Spell-chaining#sub-spells]] cast when the arrow associated with the bow spell hits a block. | - |
-| `spell` | [[Sub-spell\|Spell-chaining#sub-spells]] casted when the bow is initially shot. | - |
-| `use-bow-force` | Uses the bow's force when shot as the power for the spells being cast. 0.0 force translates to 0.0 power; 1.0 force translates to 1.0 power. Spells by default have 1.0 power. | true |
+| Option | Description | Default Value | ConfigData |
+|---|---|---|---|
+| `bindable` | Whether the bow spell can be bound to an item. | false | no |
+| `bow-name` | When defined, only bows with names that match this value exactly can trigger the bow spell. | - | no |
+| `bow-names` | When defined, only bows with names contained in this list can trigger the bow spell. | - | no |
+| `bow-items` | When defined, only bows that match one of the listed items (using the [[Cast Items]] format) can trigger the spell. | - | no |
+| `can-trigger` | [Target list](Valid-Target-List#mixed) | players | no |
+| `cancel-shot-on-fail` | When `true`, if the bow spell fails to cast, the bow's arrow shot is cancelled. | true | no |
+| `cancel-shot` | Cancels the bow's arrow shot if the bow spell successfully casts. | true | no |
+| `deny-offhand` | If `true`, the bow spell will not be cast if the arrow is being shot from a bow in the offhand. | false | no |
+| `disallowed-bow-names` | When defined, any bows with names contained in this list cannot trigger the bow spell. | - | no |
+| `disallowed-bow-items` | When defined, only bows that do not match one of the list items (using the [[Cast Items]] format) can trigger the spell. This option takes precedence over the option `bow-items`. | - | no |
+| `ammo-items` | When defined, only ammo (items used to fire a projectile) that match one of the listed magic items can trigger the spell. The option takes a list of strings, with the strings being magic items. | - | no |
+| `disallowed-ammo-items` | When defined, only ammo (items used to fire a projectile) that do not match one of the list magic items can trigger the spell. This option takes precedence over the option `ammo-items`. | - | no |
+| `maximum-force` | Maximum force (how far the bow is pulled back) for the bow spell to trigger. Clamped to 0.0–3.0. | 3.0 | no |
+| `minimum-force` | Minimum force (how far the bow is pulled back) for the bow spell to trigger. Ranges from 0.0 to 1.0 (values above 1 are clamped specially in code). | 0.0 | no |
+| `remove-arrow` | Removes the arrow associated with a bow spell after casting spells from hitting the ground or an entity. | false | no |
+| `require-bind` | Requires bow spell to be bound to be cast. | false | no |
+| `spell-on-hit-entity` | [[Sub-spell\|Spell-chaining#sub-spells]] cast when the arrow associated with the bow spell hits an entity. | - | no |
+| `spell-on-entity-location` | [[Sub-spell\|Spell-chaining#sub-spells]] cast when the arrow associated with the bow spell hits an entity, firing at the location the arrow hits the entity. For example, if the arrow hits the head of a zombie, the spell provided will be cast at the zombie's head. Must be a targeted spell that can hit the ground. | - | no |
+| `spell-on-hit-ground` | [[Sub-spell\|Spell-chaining#sub-spells]] cast when the arrow associated with the bow spell hits a block. | - | no |
+| `spell` | [[Sub-spell\|Spell-chaining#sub-spells]] casted when the bow is initially shot. | - | no |
+| `use-bow-force` | Uses the bow's force when shot as the power for the spells being cast. 0.0 force translates to 0.0 power; 1.0 force translates to 1.0 power. Spells by default have 1.0 power. | true | no |
 
 # Examples:
 

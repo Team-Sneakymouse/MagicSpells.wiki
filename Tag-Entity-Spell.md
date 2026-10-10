@@ -10,7 +10,7 @@ Manages scoreboard tags of the targeted entity.
 
 # Configuration:
 
-| Option | Description | Variable Type | Default Value |
+| Option | Description | Default Value | ConfigData |
 |---|---|---|---|
-| `tag` | Defines the tag name. Supports variable replacement (of caster's variables). | String | "" |
-| `operation` | Valid operations: `add` (or `insert`), `remove` (or `take`), and `clear`. | String | add |
+| `tag` | Tag name. Supports variable replacement of the caster's variables. | null | no |
+| `operation` | Valid operations: `add` (or `insert`), `remove` (or `take`), and `clear`. | add | no |

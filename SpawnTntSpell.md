@@ -10,15 +10,15 @@ A targeted spell that spawns TNT at the target location.
 
 # Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `fuse` | Fuse time (in ticks). | 20 |
-| `velocity` | Velocity of the tnt. | 0 |
-| `up-velocity` | Up velocity of the tnt. | 0 |
-| `cancel-gravity` | Should the tnt cancel gravity? | false |
-| `cancel-explosion` | Should the tnt cancel its explosion? | false |
-| `prevent-block-damage` | Prevent block damage? | false |
-| `spell` | [Sub-spell](Spell-chaining#sub-spells) to cast at the TNT's explode location. | "" |
+| Option | Description | Default Value | ConfigData |
+|---|---|---|---|
+| `fuse` | Fuse time (in ticks). | 20 | yes |
+| `velocity` | Horizontal velocity of the TNT. | 0 | yes |
+| `up-velocity` | Upward velocity of the TNT. | same as `velocity` | yes |
+| `cancel-gravity` | Should the TNT cancel gravity? | false | no |
+| `cancel-explosion` | Should the TNT cancel its explosion? | false | no |
+| `prevent-block-damage` | Prevent block damage from the explosion? | false | no |
+| `spell` | [Sub-spell](Spell-chaining#sub-spells) to cast at the TNT's explode location. | "" | no |
 
 # Example:
 
@@ -28,5 +28,5 @@ tnt:
     range: 20
     fuse: 40
     velocity: 0
-    preven-block-damage: true
+    prevent-block-damage: true
 ```

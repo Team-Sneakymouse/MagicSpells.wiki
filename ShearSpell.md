@@ -8,21 +8,21 @@ spell-class: ".targeted.ShearSpell"
 
 Targeted Spell. Shears the targeted sheep.
 
-# Configuration Options:
+# Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `wool-color` | Color of the wool. | "" |
-| `min-wool-drop` | Minimal amount of wool to drop. | 1 |
-| `max-wool-drop` | Maximum amount of wool to drop | 3 |
-| `drop-offset` | Offset of the drop | 1 |
-| `force-wool-color` | Should wool's color be forced? | false |
-| `random-wool-color` | Should the wool's color be random | false |
+| Option | Description | Default Value | ConfigData |
+|---|---|---|---|
+| `wool-color` | Color of the wool. | "" | no |
+| `min-wool-drop` | Minimal amount of wool to drop. | 1 | yes |
+| `max-wool-drop` | Maximum amount of wool to drop. | 3 | yes |
+| `drop-offset` | Offset of the drop. | 1 | yes |
+| `force-wool-color` | Should wool's color be forced? | false | no |
+| `random-wool-color` | Should the wool's color be random? | false | no |
 
-# Spell Example:
+# Example:
 
 ```yaml
-shear: 
+shear:
     spell-class: ".targeted.ShearSpell"
     cooldown: 15
     wool-color: white

@@ -8,13 +8,13 @@ spell-class: ".targeted.AgeSpell"
 
 Targeted spell. A spell that sets the age of animals.
 
-# Configuration Options:
+# Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `age` | The age negative values will give you a baby. | 0 |
-| `set-maturity` | If set to false won't change the state of the animal. | true |
-| `apply-age-lock` | If set to true locks the animal at the set age. | false |
+| Option | Description | Default Value | ConfigData |
+|---|---|---|---|
+| `age` | Age to apply. Negative values make a baby. | `0` | yes |
+| `set-maturity` | If `false`, does not change the animal's age/maturity. | `true` | no |
+| `apply-age-lock` | If `true`, locks the animal at the set age. | `false` | no |
 
 # Example:
 

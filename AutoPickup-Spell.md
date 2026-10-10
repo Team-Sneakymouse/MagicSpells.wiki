@@ -12,19 +12,19 @@ A passive spell that automatically converts picked up items into variable values
 
 # Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `supress-pickup-sound` | If set to true, suppresses the pickup sound when items are converted. | false |
-| `options` | A section with multiple [pickup option](#option-configuration) sections. The key can be named whatever. | |
+| Option | Description | Default Value | ConfigData |
+|---|---|---|---|
+| `supress-pickup-sound` | If set to true, suppresses the pickup sound when items are converted. | false | yes |
+| `options` | A section with multiple [pickup option](#option-configuration) sections. The key can be named whatever. | | no |
 
 ## Option configuration:
 
-| Option | Description |
-|---|---|
-| `item` | Magic item that triggers this pickup option. Uses the [[Cast Items]] format. |
-| `variable` | The name of the variable to modify when items are picked up. Must be a PlayerVariable or GlobalVariable. |
-| `multiplier` | Multiplier for converting item count to variable value. For example, a multiplier of 10 means each item adds 10 to the variable. | 1 |
-| `modifiers` | [[Modifiers]] which determine whether this pickup option activates for the player. |
+| Option | Description | Default Value | ConfigData |
+|---|---|---|---|
+| `item` | Magic item that triggers this pickup option. Uses the [[Cast Items]] format. | | yes |
+| `variable` | The name of the variable to modify when items are picked up. Must be a PlayerVariable or GlobalVariable. | | yes |
+| `multiplier` | Multiplier for converting item count to variable value. For example, a multiplier of 10 means each item adds 10 to the variable. | 1 | yes |
+| `modifiers` | [[Modifiers]] which determine whether this pickup option activates for the player. | | no |
 
 # Behavior:
 

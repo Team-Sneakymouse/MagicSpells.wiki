@@ -8,20 +8,20 @@ spell-class: ".targeted.ShadowstepSpell"
 
 Targeted Spell. Teleports the caster to the target.
 
-# Configuration Options:
+# Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `yaw` | Modifies yaw of the location by the set value. | 0 |
-| `pitch` | Modifies pitch of the location by the set value. | 0 |
-| `distance` | Distance from the target. (overrides relative-offset) | -1 |
-| `relative-offset` | Relative offset applied at the target's location. | -1,0,0 |
-| `str-no-landing-spot` | Message sent to the caster when there isn't a safe spot to teleport. | "Cannot shadowstep there." |
+| Option | Description | Default Value | ConfigData |
+|---|---|---|---|
+| `yaw` | Modifies yaw of the location by the set value. | 0 | yes |
+| `pitch` | Modifies pitch of the location by the set value. | 0 | yes |
+| `distance` | Distance from the target (overrides `relative-offset` when not `-1`). | -1 | yes |
+| `relative-offset` | Relative offset applied at the target's location. | -1,0,0 | no |
+| `str-no-landing-spot` | Message sent to the caster when there isn't a safe spot to teleport. | "Cannot shadowstep there." | no |
 
-# Spell Example:
+# Example:
 
 ```yaml
-Shadowstep: 
+Shadowstep:
     spell-class: ".targeted.ShadowstepSpell"
     name: Shadowstep
     cast-item: stick

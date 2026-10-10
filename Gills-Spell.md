@@ -15,11 +15,13 @@ Buff spell **Uses** increment on `tick-interval`.
 
 # Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `head-effect` | Should the player get a block placed on their head | true |
-| `head-block` | [Material](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) name of the head block | glass |
-| `refill-air-bar` | Should the player's air bar be refilled? | true |
+| Option | Description | Default Value | ConfigData |
+|---|---|---|---|
+| `head-block` | [Material](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) name of the head block. | `GLASS` | no |
+| `head-effect` | Whether the player gets a block placed on their head. | true | no |
+| `refill-air-bar` | Whether the player's air bar should be refilled. | true | no |
+
+Shared buff options: [[Buff Spell]]. Shared base options: [[Spell Configuration]].
 
 # Example:
 ```yml

@@ -16,14 +16,19 @@ Items outside the selection receive no pickup-delay, gravity, movement, teleport
 
 # Configuration Options:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `radius` | Radius of the magnet spell. | 5 |
-| `max-targets` | Maximum number of eligible dropped item entities affected per cast. Supports expressions. Zero or negative values affect no items. | 100 |
-| `velocity` | The velocity the items are being pulled at. | 1 |
-| `teleport-items` | Whether to teleport the items to you or not (ignores velocity). | false |
-| `force-pickup` | Whether to force the pickup of the items or not. | false |
-| `remove-item-gravity` | Whether to remove gravity from items or not. | false |
+Owned options only; shared base options are on [[Spell Configuration]].
+
+| Option | Description | Default Value | ConfigData |
+|---|---|---|---|
+| `radius` | Radius of the magnet spell. | 5 | yes |
+| `velocity` | The velocity the items are being pulled at. | 1 | yes |
+| `max-targets` | Maximum number of eligible dropped item entities affected per cast. Zero or negative values affect no items. | 100 | yes |
+| `teleport-items` | Whether to teleport the items to you or not (ignores velocity). | false | no |
+| `force-pickup` | Whether to force the pickup of the items or not. | false | no |
+| `remove-item-gravity` | Whether to remove gravity from items or not. | false | no |
+| `power-affects-radius` | Whether spell power scales the radius. | true | no |
+| `power-affects-velocity` | Whether spell power scales velocity. | true | no |
+| `resolve-velocity-per-item` | Whether velocity ConfigData is resolved once per item rather than once per cast. | false | no |
 
 # Example:
 

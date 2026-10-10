@@ -10,10 +10,10 @@ Targeted entity spell: You can edit the entity's attributes using this spell.
 
 # Configuration:
 
-| Option | Description | Default Value |
-|--------|-------------|---------------|
-| `attributes` | [Attribute list](Other-Data-Types#attributes) | |
-| `toggle` | Toggles the applied modification. | `false` |
+| Option | Description | Default Value | ConfigData |
+|--------|-------------|---------------|------------|
+| `attributes` | [Attribute list](Other-Data-Types#attributes). Individual attribute values support ConfigData expressions. | `null` | yes |
+| `toggle` | If `true`, re-casting toggles the applied attribute modification off. | `false` | no |
 
 # Example:
 

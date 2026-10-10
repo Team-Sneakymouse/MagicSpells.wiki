@@ -10,13 +10,13 @@ Targeted spell. Teleports the targeted entity to your location.
 
 # Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `y-offset` | Height offset of the teleport location. (overrides relative-offset) | `0` |
-| `location-offset` | Forward offset of the teleport location. (overrides relative-offset) | `0` |
-| `check-ground` | Defines whether the spell should check ground while gripping the target. | true |
-| `relative-offset` | Relative offset of the teleport location. | "1,1,0" |
-| `str-cant-grip` | Message sent to the caster when the target cannot be teleported. | Empty |
+| Option | Description | Default Value | ConfigData |
+|---|---|---|---|
+| `y-offset` | Height offset of the teleport location. (overrides relative-offset) | `0` | yes |
+| `location-offset` | Forward offset of the teleport location. (overrides relative-offset) | `0` | yes |
+| `check-ground` | Defines whether the spell should check ground while gripping the target. | `true` | no |
+| `relative-offset` | Relative offset of the teleport location. | `1,1,0` | no |
+| `str-cant-grip` | Message sent to the caster when the target cannot be teleported. | "" | no |
 
 # Example:
 

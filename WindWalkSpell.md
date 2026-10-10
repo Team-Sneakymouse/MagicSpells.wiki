@@ -15,13 +15,17 @@ Buff spell **Uses** increment every 20 ticks - hardcoded.
 
 # Configuration Options:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `fly-speed` | The speed the player flies. | 0.1 |
-| `launch-speed` | If this is greater than zero, the caster will be thrown into the air upon casting the spell (and won't fall because they'll be flying). The bigger the number, the higher they'll go. | 1 |
-| `max-y` | The maximum height y-value a player can fly. | 260 |
-| `max-altitude` | The maximum altitude (blocks above ground) the player can fly. | 100 |
-| `cancel-on-land` | Whether the wind walk effect is cancelled upon landing on the ground. | true |
+| Option | Description | Default Value | ConfigData |
+|---|---|---|---|
+| `max-y` | Maximum world Y the player can fly to. | 260 | yes |
+| `max-altitude` | Maximum altitude (blocks above ground) the player can fly. | 100 | yes |
+| `enable-max-y` | Whether the `max-y` limit is enforced. | true | no |
+| `fly-speed` | The speed the player flies. | 0.1 | yes |
+| `launch-speed` | If greater than zero, the caster is thrown into the air on cast. | 1 | yes |
+| `always-fly` | Whether flight stays forced on while the buff is active. | false | no |
+| `cancel-on-land` | Whether the wind walk effect is cancelled upon landing. | true | no |
+
+Shared buff options: [[Buff Spell]]. Shared base options: [[Spell Configuration]].
 
 # Spell Default:
 ```yaml

@@ -15,12 +15,15 @@ Buff spell **Uses** increment whenever a spell's power is modified.
 
 # Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `power-multiplier` | The amount to multiply spell power by. 1 means the spell power stays the same. | 1.5 |
-| `max-power-multiplier` | The maximum you can multiply your spell power to. Useful to prevent stacking. | 1.5 |
-| `power-affects-multiplier` | Self-explanatory. | true |
-|| This spell supports [[Spell Filter]] options. ||
+| Option | Description | Default Value | ConfigData |
+|---|---|---|---|
+| `power-multiplier` | The amount to multiply spell power by. 1 means the spell power stays the same. | 1.5 | yes |
+| `max-power-multiplier` | The maximum you can multiply your spell power to. Useful to prevent stacking. | 1.5 | yes |
+| `power-affects-multiplier` | Whether spell power affects the multiplier. | true | no |
+
+This spell supports [[Spell Filter]] options (loaded via `getConfigSpellFilter()`).
+
+Shared buff options: [[Buff Spell]]. Shared base options: [[Spell Configuration]].
 
 # Example:
 ```yaml

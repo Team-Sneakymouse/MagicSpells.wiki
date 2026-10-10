@@ -14,7 +14,10 @@ This spell allows the entity to walk across the water by spawning lily pads bene
 Buff spell **Uses** increment whenever the entity moves.
 
 # Configuration:
-This buff spell has no individual options.
+
+This buff spell has no individual options (no `getConfig*` / `getConfigData*` keys on `LilywalkSpell`).
+
+Shared buff options: [[Buff Spell]]. Shared base options: [[Spell Configuration]].
 
 # Example:
 ```yaml

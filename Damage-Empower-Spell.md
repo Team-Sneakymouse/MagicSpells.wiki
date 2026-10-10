@@ -15,10 +15,13 @@ Buff spell **Uses** increment whenever a damage spell is cast with the buff acti
 
 # Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `damage-multiplier` | A number to multiply spell damage by. If you want to reduce spell damage, this number should be less than 1. | 1.5 |
-|| This spell supports [[Spell Filter]] options. ||
+| Option | Description | Default Value | ConfigData |
+|---|---|---|---|
+| `damage-multiplier` | A number to multiply spell damage by. If you want to reduce spell damage, this number should be less than 1. | 1.5 | yes |
+
+This spell supports [[Spell Filter]] options (loaded via `getConfigSpellFilter()`).
+
+Shared buff options: [[Buff Spell]]. Shared base options: [[Spell Configuration]].
 
 # Example:
 ```yaml

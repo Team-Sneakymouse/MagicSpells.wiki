@@ -10,11 +10,11 @@ Instant Spell that forces nearby enemies to attack you.
 
 # Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `radius` | Radius of the spell. | 8 |
-| `str-no-target` | Message sent to the caster when there are no targets. | "No targets found." |
-| `cancel-if-no-targets` | Whether the spell should be cancelled when there are no targets. | true |
+| Option | Description | Default Value | ConfigData |
+|---|---|---|---|
+| `radius` | Radius of the spell. | 8 | yes |
+| `str-no-target` | Message sent to the caster when there are no targets. | No targets found. | no |
+| `cancel-if-no-targets` | Whether the spell should be cancelled when there are no targets. | true | no |
 
 # Example:
 

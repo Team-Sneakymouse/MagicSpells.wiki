@@ -10,11 +10,14 @@ A targeted spell that changes the cooldown of specified spells.
 
 # Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `seconds` | Amount of seconds to remove from cooldowns. This applies before the multiplier is used. | 1 |
-| `multiplier` | A number to multiply the cooldown by. Accepts decimal inputs. Applied after the seconds have been removed from the cooldown. | 0 |
-|  | This spell depends on the [[Spell Filter]] options. |  |
+| Option | Description | Default Value | ConfigData |
+|---|---|---|---|
+| `seconds` | Amount of seconds to remove from cooldowns. This applies before the multiplier is used. | `1` | yes |
+| `multiplier` | A number to multiply the cooldown by. Accepts decimal inputs. Applied after the seconds have been removed from the cooldown. | `1` | yes |
+| `power-affects-seconds` | Whether spell power multiplies `seconds`. | `true` | no |
+| `power-affects-multiplier` | Whether spell power multiplies `multiplier`. | `true` | no |
+
+This spell uses [[Spell Filter]] options (`spells`, `denied-spells`, `spell-tags`, `denied-spell-tags`).
 
 # Example:
 

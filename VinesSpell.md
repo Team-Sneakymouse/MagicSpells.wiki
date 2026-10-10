@@ -10,12 +10,12 @@ A targeted spell that makes vines grow on the targeted block.
 
 # Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `up` | How far to spread the vines up. | 3 |
-| `down` | How far to spread the vines down. | 1 |
-| `width` | How far to spread the vines horizontally. | 1 |
-| `animate-interval` | Interval between spawning vines. | 0 |
+| Option | Description | Default Value | ConfigData |
+|---|---|---|---|
+| `up` | How far to spread the vines up. | 3 | yes |
+| `down` | How far to spread the vines down. | 1 | yes |
+| `width` | How far to spread the vines horizontally. | 1 | yes |
+| `animate-interval` | Interval between spawning vines. | 0 | yes |
 
 # Example:
 

@@ -10,13 +10,16 @@ Instant spell. Pushes away nearby entities from the caster.
 
 # Configuration Options:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `radius` | Radius of the push. | 3 |
-| `pushback-force` | Force of the push. | 30 |
-| `additional-vertical-force` | Additional vertical force of the push. | 15 |
-| `max-vertical-force` | Max vertical force of the push. | 20 |
-| `add-velocity-instead` | Whether the spell should add velocity instead of setting it. | false |
+Owned options only; shared base options are on [[Spell Configuration]].
+
+| Option | Description | Default Value | ConfigData |
+|---|---|---|---|
+| `radius` | Radius of the push. | 3 | yes |
+| `pushback-force` | Force of the push. | 30 | yes |
+| `additional-vertical-force` | Additional vertical force of the push. | 15 | yes |
+| `max-vertical-force` | Max vertical force of the push. | 20 | yes |
+| `power-affects-force` | Whether spell power scales the force. | true | no |
+| `add-velocity-instead` | Whether the spell should add velocity instead of setting it. | false | no |
 
 # Example:
 

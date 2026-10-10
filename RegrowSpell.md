@@ -10,11 +10,11 @@ A targeted spell that regrows sheep's wool.
 
 # Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `wool-color` | Color of the wool. | "" |
-| `force-wool-color` | Should it force the wool's color? | false |
-| `random-wool-color` | Should it make the wool color random? | false |
+| Option | Description | Default Value | ConfigData |
+|---|---|---|---|
+| `wool-color` | Color of the wool. | "" | no |
+| `force-wool-color` | Should it force the wool's color? | `false` | no |
+| `random-wool-color` | Should it make the wool color random? | `false` | no |
 
 # Example:
 

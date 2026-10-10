@@ -8,11 +8,11 @@ spell-class: ".targeted.SwitchSpell"
 
 A targeted spell that switches you with your target.
 
-# Configuration Options:
+# Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `switch-back` | Defines should caster swaps back with target after some time. Defines in ticks. | 0 |
+| Option | Description | Default Value | ConfigData |
+|---|---|---|---|
+| `switch-back` | If greater than `0`, switches the caster and target back after this many ticks. | 0 | yes |
 
 # Example:
 

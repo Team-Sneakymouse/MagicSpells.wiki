@@ -8,19 +8,21 @@ spell-class: ".targeted.ExplodeSpell"
 
 Targeted Spell. Creates an explosion at the targeted location.
 
-# Configuration Options:
+# Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `explosion-size` | Size of the explosion. | 4 |
-| `backfire-chance` | Backfire chance. | 0 |
-| `damage-multiplier` | Damage multiplier. | 0 |
-| `add-fire` | Whether fire should be added into the explosion. | false |
-| `simulate-tnt` | Whether the explosion should simulate tnt. | true |
-| `ignore-cancelled` | Whether a cancelled explosion should be ignored. | false |
-| `prevent-block-damage` | Whether the explosion should prevent blocks from taking damage. | false |
-| `prevent-player-damage` | Whether the explosion should prevent players from taking damage. | false |
-| `prevent-animal-damage` | Whether the explosion should prevent animals from taking damage. | false |
+| Option | Description | Default Value | ConfigData |
+|---|---|---|---|
+| `backfire-chance` | Chance the explosion backfires on the caster. | `0` | yes |
+| `explosion-size` | Size of the explosion. | `4` | yes |
+| `damage-multiplier` | Damage multiplier. `0` means vanilla explosion damage. | `0` | yes |
+| `add-fire` | Whether the explosion spreads fire. | `false` | no |
+| `simulate-tnt` | Whether the explosion should simulate TNT. | `true` | no |
+| `ignore-cancelled` | Whether a cancelled explosion event should still proceed. | `false` | no |
+| `prevent-block-damage` | Whether blocks take explosion damage. | `false` | no |
+| `prevent-player-damage` | Whether players take explosion damage. | `false` | no |
+| `prevent-animal-damage` | Whether animals take explosion damage. | `false` | no |
+| `power-affects-explosion-size` | Whether spell power multiplies `explosion-size`. | `true` | no |
+| `power-affects-damage-multiplier` | Whether spell power multiplies `damage-multiplier`. | `true` | no |
 
 # Spell Default:
 

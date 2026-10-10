@@ -11,9 +11,12 @@ A buff spell that makes you immune to Invisibility Spells.
 * Buff spell doesn't have **Uses**.
 
 # Configuration:
-| Option | Description | Default Value |
-|---|---|---|
-| `invisibility-spells` | The names of all Invisibility Spells that this spell counters. If left blanc, it will counter all of them. | null |
+
+| Option | Description | Default Value | ConfigData |
+|---|---|---|---|
+| `invisibility-spells` | Internal names of [[Invisibility-Spell]] instances this counters. If null/empty, counters all invisibility spells. | null | no |
+
+Shared buff options: [[Buff Spell]]. Shared base options: [[Spell Configuration]].
 
 # Example:
 ```yaml

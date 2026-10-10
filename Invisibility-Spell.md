@@ -11,10 +11,13 @@ A buff spell that makes the player completely invisible to all entities.
 The buff spell doesn't have **Uses**.
 
 # Configuration:
-| Option | Description | Default Value |
-|---|---|---|
-| `prevent-pickups` | Stop the caster from picking up any items while vanishing. | true |
-| `mob-radius` | If any creature is within the radius and targets you, its target is set to null | true |
+
+| Option | Description | Default Value | ConfigData |
+|---|---|---|---|
+| `mob-radius` | If any creature within this radius targets you, its target is cleared. | 30 | yes |
+| `prevent-pickups` | Whether the caster is stopped from picking up items while invisible. | true | no |
+
+Shared buff options: [[Buff Spell]]. Shared base options: [[Spell Configuration]].
 
 # Example:
 ```yaml

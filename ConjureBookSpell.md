@@ -12,16 +12,18 @@ Spell conjures a book formatted by the configuration.
 
 # Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `pickup-delay` | If add-to-inventory is set to false, this will determine the pickup delay in server ticks. | `0` |
-| `gravity` | Defines whether the dropped item should float. | `true` |
-| `open-instead` | Whether the book should be opened when the spell is casted. If this option is set to `true` , the book will not be added to the caster's inventory or dropped. | `false` |
-| `add-to-inventory` | Defines if the book should be dropped or spawned in the next free slot. | `true` |
-| `title` | Title of the book. | "Book" |
-| `author` | Author of the book. | "Steve" |
-| `pages` | String list. Supports color codes. | `null` |
-| `lore` | Item lore. Supports color codes. | `null` |
+Owned options only; shared base options are on [[Spell Configuration]].
+
+| Option | Description | Default Value | ConfigData |
+|---|---|---|---|
+| `open-instead` | Whether the book should be opened when the spell is cast. If this option is set to `true`, the book will not be added to the caster's inventory or dropped. | false | no |
+| `pickup-delay` | If add-to-inventory is set to false, this will determine the pickup delay in server ticks. | 0 | yes |
+| `gravity` | Defines whether the dropped item should float. | true | no |
+| `add-to-inventory` | Defines if the book should be dropped or spawned in the next free slot. | true | no |
+| `title` | Title of the book. | Book | no |
+| `author` | Author of the book. | Steve | no |
+| `pages` | String list of page contents. Supports color codes / MiniMessage. | `[]` | no |
+| `lore` | Item lore. Supports color codes. | `[]` | no |
 
 # Example:
 

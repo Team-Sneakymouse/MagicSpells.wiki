@@ -14,7 +14,10 @@ A buff spell that prevents the entity from being targeted by other entities. Thi
 Buff spell **Uses** increment whenever an aggressive entity targets the entity.
 
 # Configuration:
-This buff spell has no individual options.
+
+This buff spell has no individual options (no `getConfig*` / `getConfigData*` keys on `StealthSpell`).
+
+Shared buff options: [[Buff Spell]]. Shared base options: [[Spell Configuration]].
 
 # Example:
 ```yaml

@@ -11,12 +11,12 @@ While not officially a targeted spell, MarkSpell implements "TargetedLocationSpe
 
 # Configuration Options:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `permanent-marks` | Whether the marks are permanent. | true |
-| `enable-default-marks` | Whether to enable default marks. | false |
-| `use-as-respawn-location` | Whether the mark should be used as a respawn location. | false |
-| `default-mark` | Location of the default mark, format: world, x, y, z, yaw, pitch | world,0,0,0 |
+| Option | Description | Default Value | ConfigData |
+|---|---|---|---|
+| `permanent-marks` | Whether the marks are permanent. | true | no |
+| `enable-default-marks` | Whether to enable default marks. | false | no |
+| `use-as-respawn-location` | Whether the mark should be used as a respawn location. | false | no |
+| `default-mark` | Location of the default mark, format: `world,x,y,z` or `world,x,y,z,yaw,pitch`. Only used when `enable-default-marks` is true. | world,0,0,0 | no |
 
 # Example:
 

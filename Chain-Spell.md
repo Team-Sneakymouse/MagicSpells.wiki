@@ -10,12 +10,12 @@ A targeted spell that will bounce from target to target.
 
 # Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `spell` | [Sub-spell](Spell-chaining#sub-spells) to cast on each target. | heal |
-| `bounces` | Number of times this spell should bounce. | 3 |
-| `interval` | The interval between bounces, in server ticks. | 10 |
-| `bounce-range` | How far to look for a bounce target. | 8 |
+| Option | Description | Default Value | ConfigData |
+|---|---|---|---|
+| `bounces` | Number of times this spell should bounce. | `3` | yes |
+| `interval` | Interval between bounces, in server ticks. | `10` | yes |
+| `bounce-range` | How far to look for a bounce target. | `8` | yes |
+| `spell` | [Sub-spell](Spell-chaining#sub-spells) to cast on each target. | `""` | no |
 
 # Example:
 

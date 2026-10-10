@@ -10,13 +10,13 @@ Targeted Spell. Phase through blocks.
 
 # Configuration Options:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `phasable-blocks` | A list of [block types](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) that can be phased through. If this option is empty or left out, all blocks can be phased through. | (empty) |
-| `non-phasable-blocks` | A list of [block types](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) that cannot be phased through. | (empty) |
-| `max-distance` | The maximum distance the caster can travel through solid matter to reach open air. This includes the distance leading up to the wall (the range). | 15 |
-| `range` | The maximum distance the caster can be from the wall they are trying to phase through. | 5 |
-| `str-cant-phase` | The message that appears if the spell fails. | Unable to find a place to phase to. |
+| Option | Description | Default Value | ConfigData |
+|---|---|---|---|
+| `phasable-blocks` | A list of [block types](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) that can be phased through. If this option is empty or left out, all blocks can be phased through. | null | no |
+| `non-phasable-blocks` | A list of [block types](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) that cannot be phased through. | null | no |
+| `max-distance` | The maximum distance the caster can travel through solid matter to reach open air. This includes the distance leading up to the wall (the range). | 15 | yes |
+| `power-affects-max-distance` | Whether spell power multiplies `max-distance`. | true | no |
+| `str-cant-phase` | The message that appears if the spell fails. | Unable to find place to phase to. | no |
 
 # Spell Default:
 

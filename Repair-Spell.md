@@ -10,13 +10,13 @@ Instant Spell that repairs durability on items and armor.
 
 # Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `repair-amount` | How much to repair. | 300 |
-| `to-repair` | A list of inventory slots to repair. See the example for the list of options. |  |
-| `ignore-items` | A list of [item types](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) to ignore. |  |
-| `allowed-items` | A list of [item types](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) to repair. |  |
-| `str-nothing-to-repair` | The message that appears when there is nothing to repair. | Nothing to repair. |
+| Option | Description | Default Value | ConfigData |
+|---|---|---|---|
+| `repair-amount` | How much durability to restore. | 300 | yes |
+| `to-repair` | A list of inventory slots to repair. Valid values: `held`, `hotbar`, `inventory`, `helmet`, `chestplate`, `leggings`, `boots`. | `[held]` | no |
+| `ignore-items` | A list of [item types](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) to ignore. | null | no |
+| `allowed-items` | A list of [item types](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) to repair. If empty/null, all items are allowed (except those in `ignore-items`). | null | no |
+| `str-nothing-to-repair` | The message that appears when there is nothing to repair. | Nothing to repair. | no |
 
 # Example:
 

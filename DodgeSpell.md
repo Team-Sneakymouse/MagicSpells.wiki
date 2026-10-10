@@ -15,12 +15,15 @@ Buff spell **Uses** increment whenever the entity dodges a projectile.
 
 # Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `distance` | Distance away from the projectile where the player will be teleported. | 2 |
-| `spell-before-dodge` | [Sub-spell](Spell-chaining#sub-spells) to be cast at the caster location before the dodge. | "" |
-| `spell-after-dodge` | [Sub-spell](Spell-chaining#sub-spells) to be cast at the caster location after the dodge. | "" |
-|| This spell supports [[Spell Filter]] options. ||
+| Option | Description | Default Value | ConfigData |
+|---|---|---|---|
+| `distance` | Distance away from the projectile where the player will be teleported. | 2 | yes |
+| `spell-before-dodge` | [Sub-spell](Spell-chaining#sub-spells) to be cast at the caster location before the dodge. | `""` | no |
+| `spell-after-dodge` | [Sub-spell](Spell-chaining#sub-spells) to be cast at the caster location after the dodge. | `""` | no |
+
+This spell supports [[Spell Filter]] options (loaded via `getConfigSpellFilter()`).
+
+Shared buff options: [[Buff Spell]]. Shared base options: [[Spell Configuration]].
 
 # Example:
 ```yaml

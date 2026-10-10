@@ -8,14 +8,14 @@ spell-class: ".targeted.BombSpell"
 
 Targeted spell. Spawns a block which disappears after a delay, casting a spell at its location.
 
-# Configuration Options:
+# Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `block` | [Material](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) of the block. | stone |
-| `fuse` | Delay before the block disappears | 100 |
-| `interval` | Interval between playing effects | 20 |
-| `spell` | [Sub-spell](Spell-chaining#sub-spells) to cast after the block disappears | "" |
+| Option | Description | Default Value | ConfigData |
+|---|---|---|---|
+| `block` | [Material](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) of the block. | `stone` | no |
+| `fuse` | Delay in ticks before the block disappears. | `100` | yes |
+| `interval` | Interval in ticks between playing effects. | `20` | yes |
+| `spell` | [Sub-spell](Spell-chaining#sub-spells) to cast after the block disappears. | `""` | no |
 
 # Example:
 

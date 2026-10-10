@@ -10,11 +10,12 @@ A targeted spell that removes marks near a targeted location.
 
 # Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `radius` | Radius of the spell. | 10 |
-| `point-blank` | Should the spell search for marks at the caster's location? | false |
-| `mark-spell` | Internal name of the mark spell. | "" |
+| Option | Description | Default Value | ConfigData |
+|---|---|---|---|
+| `radius` | Radius of the spell. | 10 | yes |
+| `point-blank` | Should the spell search for marks at the caster's location? | false | no |
+| `power-affects-radius` | Should the radius be affected by the spell's power? | true | no |
+| `mark-spell` | Internal name of the mark spell. | "" | no |
 
 # Example:
 

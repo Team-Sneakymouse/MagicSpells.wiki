@@ -10,11 +10,13 @@ Instant spell. Casts a spell at your mark.
 
 # Configuration Options:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `mark-spell` | The internal name of the mark spell. | "" |
-| `spell` | The internal name of the spell you want to cast at the mark. | "" |
-| `str-no-mark` | The message to send when the player doesn't have a mark set. | You do not have a mark specified |
+Owned options only; shared base options are on [[Spell Configuration]].
+
+| Option | Description | Default Value | ConfigData |
+|---|---|---|---|
+| `mark-spell` | The internal name of the mark spell. | `""` | no |
+| `spell` | The internal name of the spell you want to cast at the mark. | `""` | no |
+| `str-no-mark` | The message to send when the player doesn't have a mark set. | You do not have a mark specified | no |
 
 # Example:
 

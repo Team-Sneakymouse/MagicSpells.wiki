@@ -16,14 +16,15 @@ The buff spell doesn't have **Uses**.
 
 # Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `player-name` | player name if the disguise entity is a player | "" |
-| `skin-name` | skin name if the disguise entity is a player | player-name |
-| `data` | data used for disguises | 0 |
-| `burning` | Should the disguised entity burn? | false |
-| `glowing` | Should the disguised entity glow? | false |
-| `disguise` | [[Entity Data]] config section | - |
+| Option | Description | Default Value | ConfigData |
+|---|---|---|---|
+| `player-name` | Player name if the disguise entity is a player. | `""` | no |
+| `skin-name` | Skin name if the disguise entity is a player. Defaults to `player-name` when unset. | (player-name) | no |
+| `burning` | Whether the disguised entity appears to burn. | false | no |
+| `glowing` | Whether the disguised entity appears to glow. | false | no |
+| `disguise` | Disguise definition. Prefer a LibsDisguises disguise **string** (supports expressions via ConfigData). A legacy [[Entity Data]] config **section** is still accepted but planned for removal. | null | yes |
+
+Shared buff options: [[Buff Spell]]. Shared base options: [[Spell Configuration]].
 
 # Example:
 

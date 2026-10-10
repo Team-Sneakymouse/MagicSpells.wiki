@@ -6,14 +6,14 @@ spell-class: ".targeted.ResourcePackSpell"
 
 # Description:
 
-A targeted spell that sends a resourcepack request to the player.
+A targeted spell that sends a resource pack request to the player.
 
 # Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `url` | Url of the resourcepack. | `null` |
-| `hash` | Hash of the resourcepack. | `null` |
-| `hash-variable` | The name of the globalstring variable that stores the resource pack hash. If both this and `hash` are specified, then the `hash-variable` will be used. | `null` |
-| `required` | Whether or not the resource pack should be required to join the server. If `true`, the client will be disconnected from the server when it declines to use the resource pack. | `false` |
-| `prompt` |  The optional custom prompt message to be shown to client. | `""` |
+| Option | Description | Default Value | ConfigData |
+|---|---|---|---|
+| `url` | URL of the resource pack. | null | no |
+| `hash` | Hash of the resource pack. | null | no |
+| `hash-variable` | The name of the global string variable that stores the resource pack hash. If both this and `hash` are specified, then `hash-variable` will be used. | null | no |
+| `prompt` | The optional custom prompt message to be shown to the client. | "" | no |
+| `required` | Whether or not the resource pack should be required. If `true`, the client will be disconnected when it declines to use the resource pack. | false | no |

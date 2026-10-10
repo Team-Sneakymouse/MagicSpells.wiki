@@ -10,14 +10,14 @@ A targeted spell that fills up a sphere shape from bottom to top with a flood fi
 
 # Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `point-blank` | Should it target blocks at the caster's location? | false |
-| `full-sphere` | if `false`, the flood fill algorithm will only fill blocks that are underneath the target, making a half sphere instead of a full one. | true |
-| `max-fill-blocks` | How many blocks are filled in with every casting of this spell. | 1 |
-| `radius` | The radius of sphere that the algorithm will attempt to flood. | 5 |
-| `to-replace` | List of [blocks](Other-Data-Types#block-data) which can be replaced by the flood fill algorithm. | air |
-| `replace-with` | List of [blocks](Other-Data-Types#block-data) that will be randomized from in the flood fill algorithm. | air |
+| Option | Description | Default Value | ConfigData |
+|---|---|---|---|
+| `point-blank` | If `true`, fills at the caster's location instead of a targeted block. | `false` | no |
+| `full-sphere` | If `false`, only fills blocks underneath the target (half sphere). | `true` | no |
+| `max-fill-blocks` | Max blocks filled per cast. `-1` means unlimited. | `-1` | no |
+| `to-replace` | List of [blocks](Other-Data-Types#block-data) the flood fill may replace. | `air` | no |
+| `replace-with` | List of [blocks](Other-Data-Types#block-data) randomly chosen for placement. | `dirt` | no |
+| `radius` | Radius of the sphere the algorithm attempts to flood. | `5` | no |
 
 # Example:
 

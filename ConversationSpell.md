@@ -10,28 +10,28 @@ Opens a chat prompt that can be used to store the target's response in a variabl
 
 # Configuration:
 
-| Option | Description |
-|--------|-------------|
-| `conversation` | Starts a section with a number of options. Will fail if not defined. |
+| Option | Description | Default Value | ConfigData |
+|--------|-------------|---------------|------------|
+| `conversation` | Section with conversation options. Required. Nested keys are read from this section (not ConfigData). | — | no |
 
 ## Conversation Options:
 
-| Option | Description | Data Type |
-|--------|-------------|-----------|
-| `prefix` | Accepts a string (**in quotes**), must be within the conversation section. | String |
-| `local-echo` | Whether or not to let the player see their responses in chat. | Boolean (True/False) |
-| `timeout-seconds` | The amount of time until the conversation automatically closes. | Int |
-| `escape-sequence` | The string (**in quotes**) the player can send to exit the conversation spell. | String |
-| `first-prompt` | Starts a section with a number of options. Will fail if not defined. | [Prompt Options](#prompt-options) |
+| Option | Description | Default Value | ConfigData |
+|--------|-------------|---------------|------------|
+| `prefix` | String (**in quotes**) shown as the conversation prefix. | `null` | no |
+| `local-echo` | Whether the player sees their responses in chat. | `true` | no |
+| `timeout-seconds` | Seconds until the conversation automatically closes. | `30` | no |
+| `escape-sequence` | String (**in quotes**) the player can send to exit. | `null` | no |
+| `first-prompt` | Section with prompt options. Required. | — | no |
 
 ## Prompt Options:
 
-| Option | Description |
-|--------|-------------|
-| `prompt-type` | Accepts the values regex, fixed-set, or enum. More info [here](https://github.com/Team-Sneakymouse/MagicSpells/blob/DvZ/MagicSpells%20Config%20Objects.md#conversationfactory). |
-| `prompt-text` | Accepts a string. The message that will be sent to the player upon the spell being cast. |
-| `variable-name` | The variable to save the response to. |
-| `spell-on-end` | The subspell to cast when the conversation is answered. |
+| Option | Description | Default Value | ConfigData |
+|--------|-------------|---------------|------------|
+| `prompt-type` | `regex`, `fixed-set`, or `enum`. More info [here](https://github.com/Team-Sneakymouse/MagicSpells/blob/DvZ/MagicSpells%20Config%20Objects.md#conversationfactory). | — | no |
+| `prompt-text` | Message sent to the player when the prompt starts. | — | no |
+| `variable-name` | Variable to save the response to. | — | no |
+| `spell-on-end` | [Sub-spell](Spell-chaining#sub-spells) to cast when the conversation is answered. | — | no |
 
 # Example:
 
