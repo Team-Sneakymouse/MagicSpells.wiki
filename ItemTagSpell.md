@@ -6,7 +6,7 @@ spell-class: ".instant.ItemTagSpell"
 
 # Description
 
-Registers attribute matchers that stamp a `magicitem` PDC name onto legacy stacks that predates named magic items. Casting scans the caster's inventories. While at least one ItemTagSpell is loaded, the same tag-then-update pipeline also runs on MagicSpells' shared item listeners (join / character load, inventory open, chunk load, and world item spawns that are not player Q/death drops). Tagging always runs before an attribute rebuild so untagged stacks can be updated afterward.
+Registers attribute matchers that stamp a `magicitem` PDC name onto legacy stacks that predates named magic items. Casting scans the caster's inventories. While at least one ItemTagSpell is loaded, the same tag-then-update pipeline also runs on MagicSpells' shared item listeners (join / character load, inventory open, chunk load, and world item spawns that are not player Q/death drops). Tagging always runs before definition-version checks and attribute rebuilds, so untagged stacks can be named and then updated (see [[Magic Items]] definition versioning).
 
 See [[Magic Items]] and `enable-update-item-data` in [[General Configuration]].
 
