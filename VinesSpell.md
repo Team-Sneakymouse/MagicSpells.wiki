@@ -4,12 +4,12 @@
 spell-class: ".targeted.VinesSpell"
 ```
 
-# Description:
-
+# Description
 A targeted spell that makes vines grow on the targeted block.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `up` | How far to spread the vines up. | 3 | yes |

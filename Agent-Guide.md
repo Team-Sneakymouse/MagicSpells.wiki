@@ -1,47 +1,78 @@
 # Agent Guide
 
-Entrypoint for choosing and writing MagicSpells YAML on this fork. Humans can use it too; the layout is meant for agents that should load little context until a spell type is chosen.
+Entrypoint for choosing and writing MagicSpells YAML on this fork. Humans can use it too; the layout is meant for agents that should load little context until a type is chosen.
 
 ## How to pick a spell
 
-1. Open [[Spell List]] and skim the one-liners for intent (glue, damage, items, menus, movement, world edit, etc.).
-2. Open only the matching spell page for options, defaults, and a minimal YAML example.
-3. Pull shared options only as needed:
+1. Skim the **Task → spell** table below, or open [[Spell List]] and pick by one-liner.
+2. Open only the matching spell page for owned options (see **ConfigData** column) and a minimal YAML example.
+3. Pull shared docs only as needed:
    - [[Spell Configuration]] — base keys every spell shares
    - [[Spell chaining]] — main vs sub-spells, `helper-spell`, cast modes
    - [[Cast arguments]] — `mode=`, `power=`, delays on sub-spell strings
-   - [[Modifiers]] — conditions on cast / targets
+   - [[Modifiers]] / [[Modifier Condition List]] — conditions on cast / targets
    - [[Spell Effects]] — particles, sounds, titles under `effects:`
-   - [[Variables]] — `variable-mods-*`, expressions
+   - [[Variables]] — types, `variable-mods-*`, expressions
    - [[Magic Items]] / [[Cast Items]] — item definitions and cast triggers
+4. Before inventing a novel structure, check [[Spell Cookbook]] and [[Spell Anti-Patterns]].
+5. Page shape and deprecation banners: [[Wiki Conventions]].
 
-Do not invent a new `spell-class` when an existing list entry already matches the job.
+Do not invent a new `spell-class` when an existing [[Spell List]] entry already matches the job.
+
+## Task → spell
+
+| I need to… | Reach for | `spell-class` |
+|---|---|---|
+| Glue: messages, variables, effects-only | [[Dummy Spell]] | `.instant.DummySpell` / `.targeted.DummySpell` / `.buff.DummySpell` |
+| Run several helpers in order | [[Multi Spell]] | `.MultiSpell` |
+| Same, but keep entity/location target | [[Targeted Multi Spell]] | `.TargetedMultiSpell` |
+| React to an event (join, click, damage, …) | [[Passive Spell]] | `.PassiveSpell` |
+| Deal instant damage | [[Pain Spell]] | `.targeted.PainSpell` |
+| Apply potion effect(s) | [[Potion Effect Spell]] | `.targeted.PotionEffectSpell` |
+| Hit everyone in a radius with helpers | [[Area Effect Spell]] | `.targeted.AreaEffectSpell` |
+| Give / drop items | [[Conjure Spell]] | `.instant.ConjureSpell` |
+| Run a Bukkit/console command | [[External Command Spell]] | `.ExternalCommandSpell` |
+| Open a GUI that casts spells | [[Menu Spell]] | `.MenuSpell` |
+| Fire a particle projectile | [[Particle Projectile Spell]] | `.instant.ParticleProjectileSpell` |
+| Throw an item as a projectile | [[Item Projectile Spell]] | `.instant.ItemProjectileSpell` |
+| Place a ticking block helper | [[Pulser Spell]] | `.targeted.PulserSpell` |
+| Repeat casts for a duration | [[Loop Spell]] | `.targeted.LoopSpell` |
+| Armor-stand pulse totem | [[Totem Spell]] | `.targeted.TotemSpell` |
+| Temporary / permanent block replace | [[Replace Spell]] | `.targeted.ReplaceSpell` |
+| Undo temporary block changes | [[Undo Spell]] | `.targeted.UndoSpell` |
+| Scan blocks and cast on matches | [[Area Scan Spell]] | `.targeted.AreaScanSpell` |
+| Buff: speed / flight / armor / … | [[Spell List]] buff section | `.buff.*` |
+| Learn / bind / list spells (commands) | [[Spell List]] command section | `.command.*` |
 
 ## Composition defaults
 
-These types dominate real configs. Reach for them first:
+These types dominate real configs:
 
 | Reach for | `spell-class` | When |
 |---|---|---|
-| **Dummy** | `.instant.DummySpell`, `.targeted.DummySpell`, `.buff.DummySpell` | Glue: messages, `variable-mods-*`, effects-only, no world change |
-| **Multi** | `.MultiSpell` | Cast several helpers in sequence (or randomly one) from one entry |
-| **Targeted Multi** | `.TargetedMultiSpell` | Same as Multi, but keep the original entity/location target across helpers |
-| **Passive** | `.PassiveSpell` | Event entrypoint (`triggers:`); cannot be cast as a normal sub-spell |
-| **Conjure** | `.instant.ConjureSpell` | Give or drop items (inventory, bag, ender chest, world) |
-| **External Command** | `.ExternalCommandSpell` | Run Bukkit/console commands (bridges to other plugins) |
-| **Area Effect** | `.targeted.AreaEffectSpell` | Apply listed spells to entities in a radius |
-| **Menu** | `.MenuSpell` | Open a GUI that casts other spells |
+| **Dummy** | `.instant.DummySpell`, `.targeted.DummySpell`, `.buff.DummySpell` | Glue: messages, `variable-mods-*`, effects-only |
+| **Multi** | `.MultiSpell` | Cast several helpers (or randomly one) |
+| **Targeted Multi** | `.TargetedMultiSpell` | Multi that keeps the original target |
+| **Passive** | `.PassiveSpell` | Event entrypoint (`triggers:`); not a normal sub-spell |
+| **Conjure** | `.instant.ConjureSpell` | Inventory / bag / ender chest / drops |
+| **External Command** | `.ExternalCommandSpell` | Bridge to other plugins |
+| **Area Effect** | `.targeted.AreaEffectSpell` | Helpers on entities in a radius |
+| **Menu** | `.MenuSpell` | GUI slots cast other spells |
 
-Typical chain shape: **Passive or cast-item main** → **Multi / Targeted Multi** → **Dummy / Conjure / damage / command helpers** (`helper-spell: true` on the helpers).
+Typical chain: **Passive or cast-item main** → **Multi / Targeted Multi** → **Dummy / Conjure / damage / command helpers** (`helper-spell: true` on the helpers).
 
 ## Authoring checklist
 
-- Sub-spells that are only fired by other spells: set `helper-spell: true` (see [[Spell chaining]]).
-- Main spells need grant/teach/`always-granted` / `permission-name`; helpers should not generate permissions.
-- Sub-spells cast in `partial` mode by default; use `(mode=full)` on a sub-spell string when you need cooldown, cost, or `str-*` messages.
-- Prefer reading an existing similar spell page before copying unusual option names.
-- In this workspace, test on `./gradlew runServer` with `MagicSpells/core/run/plugins/MagicSpells/spells-test.yml` (or a new `spells-*.yml` there). Reload with `/ms reload`.
+- Sub-spells only fired by others: `helper-spell: true` ([[Spell chaining]]).
+- Mains need grant/teach / `always-granted` / `permission-name`; helpers should not generate permissions.
+- Sub-spells default to `partial` cast mode; use `(mode=full)` when you need cooldown, cost, or `str-*` messages.
+- Prefer an existing similar spell page before copying unusual option names.
+- In this workspace, test with `./gradlew runServer` and `MagicSpells/core/run/plugins/MagicSpells/spells-test.yml`. Reload: `/ms reload`.
+
+## Machine index
+
+- [`spell-index.json`](spell-index.json) — generated map of `spell-class` → wiki page → owned options / ConfigData flags. Regenerate with `MagicSpells.wiki/scripts/generate-spell-index.py` from the workspace root.
 
 ## After code changes
 
-If you add or change a spell/effect/config surface in `MagicSpells/`, update this wiki in the same task: feature page, [[Spell List]] one-liner (or [[Spell Effects]] entry), defaults matching Java.
+Update this wiki in the same task: feature page, [[Spell List]] one-liner (or [[Spell Effects]] / [[Modifier Condition List]] entry), ConfigData column accurate to Java. Follow [[Wiki Conventions]].

@@ -4,12 +4,12 @@
 spell-class: ".targeted.CleanseSpell"
 ```
 
-# Description:
-
+# Description
 Targeted spell. Removes debuffs/buffs and Spells like buffs, stuns, etc.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `remove` | List of spells or [status effects](https://minecraft.wiki/w/Status_effect) to remove. | `fire`, `hunger`, `poison`, `wither` | no |

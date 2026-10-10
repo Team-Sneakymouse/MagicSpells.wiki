@@ -4,12 +4,12 @@
 spell-class: ".targeted.DotSpell"
 ```
 
-# Description:
-
+# Description
 A targeted spell that deals damage over time to a specified target.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Type | Default Value | ConfigData |
 |---|---|---|---|---|
 | `delay` | Delay before the first damage tick (server ticks). | Integer | `1` | yes |

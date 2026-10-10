@@ -4,12 +4,12 @@
 spell-class: ".command.UnbindSpell"
 ```
 
-# Description:
-
+# Description
 Removes a spell binding from the held item. Usage: `/cast unbind <spell>`, or `/cast unbind *` to clear all bindings on the held item.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `allowed-spells` | Optional list of spell internal names that may be unbound with this command. If unset, any bound spell may be unbound (subject to other checks). | null | no |

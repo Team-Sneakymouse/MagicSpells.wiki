@@ -4,12 +4,12 @@
 spell-class: ".targeted.ConversationSpell"
 ```
 
-# Description:
-
+# Description
 Opens a chat prompt that can be used to store the target's response in a variable.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |--------|-------------|---------------|------------|
 | `conversation` | Section with conversation options. Required. Nested keys are read from this section (not ConfigData). | — | no |

@@ -4,12 +4,12 @@
 spell-class: ".instant.ManaSpell"
 ```
 
-# Description:
-
+# Description
 Instant spell. A spell that restores mana.
 
-# Configuration Options:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `mana` | How much mana to restore. Negative value takes mana instead. | 25 | yes |

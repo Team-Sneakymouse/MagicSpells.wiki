@@ -4,15 +4,15 @@
 spell-class: ".command.AdminTeachSpell"
 ```
 
-# Description:
-
+# Description
 Console-oriented admin tool that grants spells to a player by permission-node names. Intended to be fast for admins; it does not perform many safety checks. Currently only casts from console.
 
 Usage: `/cast <spell> <player> <node> [node...]` — asynchronously resolves spells matching the given permission nodes and adds them to the target's spellbook.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
-This spell has no exclusive configuration options. Shared options are documented on [[Spell Configuration]] and [[Spell Effects]].
+# Configuration
+This spell has no exclusive configuration options.
 
 # Example:
 

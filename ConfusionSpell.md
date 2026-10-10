@@ -4,14 +4,12 @@
 spell-class: ".instant.ConfusionSpell"
 ```
 
-# Description:
-
+# Description
 Instant spell. Causes nearby monsters to attack each other.
 
-# Configuration Options:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
-Owned options only; shared base options are on [[Spell Configuration]].
-
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `radius` | The radius of the spell. | 10 | yes |

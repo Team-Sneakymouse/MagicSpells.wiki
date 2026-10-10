@@ -4,12 +4,12 @@
 spell-class: ".targeted.RewindSpell"
 ```
 
-# Description:
-
+# Description
 A targeted spell that rewinds the targeted entity in time after a set delay.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `tick-interval` | Interval between saving location (in ticks). | 4 | yes |

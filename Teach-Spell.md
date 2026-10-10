@@ -4,12 +4,12 @@
 spell-class: ".command.TeachSpell"
 ```
 
-# Description:
-
+# Description
 Teaches a spell to another player. Usage: `/cast teach <target> <spell>`. Also supports console casting.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `require-known-spell` | If true, the teacher must know the spell (unless teaching rules allow otherwise via teach perms). | true | no |

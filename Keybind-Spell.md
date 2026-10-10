@@ -4,14 +4,14 @@
 spell-class: ".command.KeybindSpell"
 ```
 
-# Description:
-
+# Description
 Binds spells to hotbar slots for wand-style casting. Hold an empty hand on a slot and cast with a spell name to keybind it; use `clear` / `clearall` to remove binds. Keybinds are stored under `plugins/MagicSpells/spellbooks/keybinds-<player>.txt`.
 
 Selecting a keybound slot while holding the wand item (or interacting) casts the bound spell.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `wand-item` | Magic item / material string for the wand used to cast keybound spells. | blaze_rod | no |

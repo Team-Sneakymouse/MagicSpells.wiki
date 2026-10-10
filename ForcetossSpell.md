@@ -4,12 +4,12 @@
 spell-class: ".targeted.ForcetossSpell"
 ```
 
-# Description:
-
+# Description
 Targeted Spell. Throws your opponent.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Type | Default Value | ConfigData |
 |---|---|---|---|---|
 | `damage` | Defines the damage. | Integer | `0` | no |

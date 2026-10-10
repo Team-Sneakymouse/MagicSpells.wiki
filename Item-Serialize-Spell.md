@@ -4,14 +4,14 @@
 spell-class: ".command.ItemSerializeSpell"
 ```
 
-# Description:
-
+# Description
 Serializes the item in the caster's main hand to YAML and writes it under `plugins/MagicSpells/items/` as a magic-item-shaped section (MagicSpells does not auto-load those files — move them into a spell file or `general.yml` like other [[Magic Items]]). Uses Spigot ItemStack serialization via the configured serializer key.
 
 **Warning:** this spell is subject to breaking changes.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `serializer-key` | Alternative item reader/serializer key. Leave default unless you know you need another. | external::spigot | no |

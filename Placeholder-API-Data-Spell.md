@@ -4,12 +4,12 @@
 spell-class: ".targeted.ext.PlaceholderAPIDataSpell"
 ```
 
-# Description:
-
+# Description
 Requires [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) plugin. When used it will save the value of any placeholder supported by the PlaceholderAPI plugin to a playerstring type variable. Most up to date [list of placeholders](https://github.com/help-chat/PlaceholderAPI/wiki/Placeholders).
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `variable-name` | Variable of playerstring type to save the placeholder value to. | `null` | no |

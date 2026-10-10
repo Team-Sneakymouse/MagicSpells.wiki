@@ -4,12 +4,12 @@
 spell-class: ".instant.RitualSpell"
 ```
 
-# Description:
-
+# Description
 Instant spell. The ritual spell allows you to create spells that must be cast by more than one person. It works well for spells that might be normally too powerful. A person casts the spell to begin the ritual, then anyone nearby can right click on the caster to join the ritual. Movement by any participant will interrupt the ritual. Once the ritual is complete, if there were enough participants the spell will be activated. This spell does nothing on its own, it just casts another spell upon completion.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `ritual-duration` | The duration of the ritual, in server ticks. | 200 | yes |

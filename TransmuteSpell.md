@@ -4,12 +4,12 @@
 spell-class: ".targeted.TransmuteSpell"
 ```
 
-# Description:
-
+# Description
 A targeted spell that sets the targeted block to another material.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `transmutable-types` | List of [blocks](https://jd.papermc.io/paper/1.21/org/bukkit/Material.html) which this spell can target. | null | no |

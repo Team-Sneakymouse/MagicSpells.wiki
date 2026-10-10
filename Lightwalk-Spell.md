@@ -7,21 +7,20 @@ spell-class: ".buff.LightwalkSpell"
 # Targeting:
 This spell can only be cast by/on players.
 
-# Description:
+# Description
 A buff spell that lights up the player's path.
 
 # [Buff Uses:](Buff-Spell#uses)
 Buff spell **Uses** increment whenever the player moves.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]] and [[Buff Spell]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `y-offset` | Offset of the light block along the y-axis. | 0 | no |
 | `block-type` | [Block](Other-Data-Types#block-data) used as the light source. | `light` | no |
 | `allowed-types` | [Material](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) list of blocks the light source may replace. | `[air]` | no |
-
-Shared buff options: [[Buff Spell]]. Shared base options: [[Spell Configuration]].
 
 # Example:
 ```yml

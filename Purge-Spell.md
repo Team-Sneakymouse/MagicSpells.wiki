@@ -4,12 +4,12 @@
 spell-class: ".instant.PurgeSpell"
 ```
 
-# Description:
-
+# Description
 An instant spell that kills all monsters and animals around you.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `radius` | Radius of the spell. | 15 | yes |

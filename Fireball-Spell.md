@@ -4,12 +4,12 @@
 spell-class: ".targeted.FireballSpell"
 ```
 
-# Description:
-
+# Description
 A targeted spell that launches a fireball from the player.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `explosion-size` | How large the explosion should be. Typical use won't require a number higher than 3. | `0` | yes |

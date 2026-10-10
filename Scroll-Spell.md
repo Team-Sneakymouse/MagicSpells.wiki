@@ -4,14 +4,14 @@
 spell-class: ".command.ScrollSpell"
 ```
 
-# Description:
-
+# Description
 Creates a usable spell scroll from a blank item of `item-id` (default paper). Usage while holding one blank scroll item: `/cast scroll <spell> [uses]`. Clicking a scroll casts the stored spell and decrements uses.
 
 Also supports console creation and optional predefined scrolls by item durability/data id.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `predefined-scrolls` | List of predefined scrolls: `<id> <spellInternalName> [uses]`. | null | no |

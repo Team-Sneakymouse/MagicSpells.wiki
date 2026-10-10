@@ -4,14 +4,12 @@
 spell-class: ".instant.ConjureSpell"
 ```
 
-# Description:
-
+# Description
 Spawns items in different ways.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
-Owned options only; shared base options are on [[Spell Configuration]].
-
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `delay` | The delay between casting the spell and the item(s) being conjured. | -1 | no |

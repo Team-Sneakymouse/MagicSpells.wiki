@@ -4,12 +4,12 @@
 spell-class: ".targeted.TotemSpell"
 ```
 
-# Description:
-
+# Description
 Totem spell spawns an armor stand which can pulse spells.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `main-hand` | Item in the main hand. | "" | no |

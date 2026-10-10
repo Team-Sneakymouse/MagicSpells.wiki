@@ -4,15 +4,15 @@
 spell-class: ".targeted.UpdateAllClonesSpell"
 ```
 
-# Description:
-
+# Description
 Forces an update of all fake players (clones) tracked by the volatile/NMS handler — i.e. every CloneSpell-style false player, not only those near a location (contrast [[Update Clone Spell]]).
 
 This class defines no exclusive YAML options.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
-This spell has no exclusive configuration options. Shared options are documented on [[Spell Configuration]] and [[Spell Effects]].
+# Configuration
+This spell has no exclusive configuration options.
 
 # Example:
 

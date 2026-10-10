@@ -4,13 +4,13 @@
 spell-class: ".targeted.PasteSpell"
 ```
 
-# Description:
-
+# Description
 Targeted Spell that pastes a WorldEdit schematic at the target location.
 Create a .schem file with WorldEdit and put it into MagicSpells/schematics folder.
 
-# Configuration Options:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `schematic` | Name of the schematic file. | `none` | no |

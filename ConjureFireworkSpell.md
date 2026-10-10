@@ -4,14 +4,12 @@
 spell-class: ".instant.ConjureFireworkSpell"
 ```
 
-# Description:
-
+# Description
 Spell conjures a firework formatted by the configuration.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
-Owned options only; shared base options are on [[Spell Configuration]].
-
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `count` | Amount of fireworks. | 1 | yes |

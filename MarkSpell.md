@@ -4,13 +4,13 @@
 spell-class: ".instant.MarkSpell"
 ```
 
-# Description:
-
+# Description
 Instant spell. Marks the caster's location, used with other spells.
 While not officially a targeted spell, MarkSpell implements "TargetedLocationSpell" and can be cast in other targeted spells.
 
-# Configuration Options:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `permanent-marks` | Whether the marks are permanent. | true | no |

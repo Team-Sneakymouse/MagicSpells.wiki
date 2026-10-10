@@ -4,12 +4,12 @@
 spell-class: ".PermissionSpell"
 ```
 
-# Description:
-
+# Description
 Temporarily grants the caster the configured permission node.
 
-# Configuration Options:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `duration` | The duration, in ticks, the player will receive the permission for. | 0 | yes |

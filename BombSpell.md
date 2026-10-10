@@ -4,12 +4,12 @@
 spell-class: ".targeted.BombSpell"
 ```
 
-# Description:
-
+# Description
 Targeted spell. Spawns a block which disappears after a delay, casting a spell at its location.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `block` | [Material](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) of the block. | `stone` | no |

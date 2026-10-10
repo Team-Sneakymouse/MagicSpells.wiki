@@ -4,12 +4,12 @@
 spell-class: ".targeted.TreeSpell"
 ```
 
-# Description:
-
+# Description
 A targeted spell that makes a tree grow at the targeted location.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `tree-type` | [Type of the tree](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/TreeType.html). | tree | no |

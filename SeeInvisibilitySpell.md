@@ -4,19 +4,18 @@
 spell-class: ".buff.SeeInvisibilitySpell"
 ```
 
-# Description:
+# Description
 A buff spell that makes you immune to Invisibility Spells.
 
 # [Buff Uses:](Buff-Spell#uses)
 * Buff spell doesn't have **Uses**.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]] and [[Buff Spell]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `invisibility-spells` | Internal names of [[Invisibility-Spell]] instances this counters. If null/empty, counters all invisibility spells. | null | no |
-
-Shared buff options: [[Buff Spell]]. Shared base options: [[Spell Configuration]].
 
 # Example:
 ```yaml

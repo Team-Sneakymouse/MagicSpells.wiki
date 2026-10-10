@@ -4,12 +4,12 @@
 spell-class: ".targeted.VolleySpell"
 ```
 
-# Description:
-
+# Description
 A targeted spell that shoots a large number of arrows at a targeted block.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `fire` | How long to set the targets on fire. | 0 | yes |

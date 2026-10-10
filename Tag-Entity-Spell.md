@@ -4,12 +4,12 @@
 spell-class: ".targeted.TagEntitySpell"
 ```
 
-# Description:
-
+# Description
 Manages scoreboard tags of the targeted entity.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `tag` | Tag name. Supports variable replacement of the caster's variables. | null | no |

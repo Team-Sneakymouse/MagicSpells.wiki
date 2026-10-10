@@ -4,12 +4,12 @@
 spell-class: ".TargetedMultiSpell"
 ```
 
-# Description:
-
+# Description
 This is a special type of [Multi Spell](MultiSpell) that only works with targeted spells. It works with any spell that can target an entity or the ground. The difference with this spell is that it maintains the initial target, even if the caster moves or looks around, unlike the normal Multi Spell.
 
-# Configuration Options:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `require-entity-target` | Whether this spell requires the caster to target an entity. | false | no |

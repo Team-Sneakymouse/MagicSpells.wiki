@@ -4,12 +4,12 @@
 spell-class: ".targeted.ParticleCloudSpell"
 ```
 
-# Description:
-
+# Description
 Targeted Spell that creates a particle cloud at the target location applying potion effects.
 
-# Configuration Options:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Type | Default Value | ConfigData |
 |---|---|---|---|---|
 | `relative-offset` | Relative offset from the target/caster. | Vector | `0,0.5,0` | no |

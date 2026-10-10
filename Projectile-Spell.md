@@ -4,12 +4,12 @@
 spell-class: ".instant.ProjectileSpell"
 ```
 
-# Description:
-
+# Description
 Projectile Spell that shoots a normal entity projectile.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `projectile-type` | The [type of projectile](Other-Data-Types#projectile-types). | arrow | no |

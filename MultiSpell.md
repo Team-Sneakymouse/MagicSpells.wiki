@@ -4,12 +4,12 @@
 spell-class: ".MultiSpell"
 ```
 
-# Description:
-
+# Description
 MultiSpells can be used to combine spells to form new spells, to cast more than one spell at once, or to randomly cast one of several spells.
 
-# Configuration Options:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `can-cast-with-item` | Whether this spell can be cast with a cast item. | true | no |

@@ -4,14 +4,14 @@
 spell-class: ".command.BindSpell"
 ```
 
-# Description:
-
+# Description
 Binds a known spell to the item currently held in the caster's main hand (or to an empty fist if allowed). Usage: `/cast bind <spell name>`.
 
 Players with the advanced bind permission can bind spells they do not personally know, subject to teach permissions and bindability rules.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `bindable-items` | Optional list of allowed cast items (Cast Item / magic item strings). If unset, any item may be used subject to the spell's own bind rules. | null | no |

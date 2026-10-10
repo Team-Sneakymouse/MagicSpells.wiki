@@ -4,12 +4,12 @@
 spell-class: ".targeted.EntityEditSpell"
 ```
 
-# Description:
-
+# Description
 Targeted entity spell: You can edit the entity's attributes using this spell.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |--------|-------------|---------------|------------|
 | `attributes` | [Attribute list](Other-Data-Types#attributes). Individual attribute values support ConfigData expressions. | `null` | yes |

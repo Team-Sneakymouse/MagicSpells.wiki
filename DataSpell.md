@@ -4,12 +4,12 @@
 spell-class: ".targeted.DataSpell"
 ```
 
-# Description:
-
+# Description
 Targeted spell. Fetches a specific data-element and places it in a variable
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `variable-name` | Variable to store the data element in. | `""` | no |

@@ -4,13 +4,13 @@
 spell-class: ".targeted.RotateSpell"
 ```
 
-# Description:
-
+# Description
 Targeted Spell. Rotates the target's yaw or pitch by a specified amount.
 Other options allow the caster to make the target face them and vice versa.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `rotation-yaw` | Amount of degrees the target's yaw rotates by. | 10 | yes |

@@ -4,12 +4,12 @@
 spell-class: ".MenuSpell"
 ```
 
-# Description:
-
+# Description
 A spell that opens a GUI with options.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `title` | The title of the menu. Supports variable replacement. | "Window Title \<spellName\>" | no |

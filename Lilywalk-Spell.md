@@ -7,17 +7,16 @@ spell-class: ".buff.LilywalkSpell"
 # Targeting:
 This spell can be cast by/on all living entities.
 
-# Description:
+# Description
 This spell allows the entity to walk across the water by spawning lily pads beneath its feet. Spell Power does not affect this spell.
 
 # [Buff Uses:](Buff-Spell#uses)
 Buff spell **Uses** increment whenever the entity moves.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]] and [[Buff Spell]]. This page lists only options this type owns.
 
+# Configuration
 This buff spell has no individual options (no `getConfig*` / `getConfigData*` keys on `LilywalkSpell`).
-
-Shared buff options: [[Buff Spell]]. Shared base options: [[Spell Configuration]].
 
 # Example:
 ```yaml

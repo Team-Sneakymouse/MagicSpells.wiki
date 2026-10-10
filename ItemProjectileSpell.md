@@ -4,14 +4,12 @@
 spell-class: ".instant.ItemProjectileSpell"
 ```
 
-# Description:
-
+# Description
 A spell throws an item like a projectile, for example, throwing a block of ice as a projectile.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
-Owned options only; shared base options are on [[Spell Configuration]].
-
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `item` | Type of the item. Supports [[Magic Items]] and [[Cast Items]] format. | iron_sword | yes |

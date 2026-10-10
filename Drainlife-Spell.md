@@ -4,12 +4,12 @@
 spell-class: ".targeted.DrainlifeSpell"
 ```
 
-# Description:
-
+# Description
 Spell used to drain resources from the target.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Type | Default Value | ConfigData |
 |---|---|---|---|---|
 | `take-type` | What to take from the target: `health`, `mana`, `hunger`, or `experience`. | String | `health` | no |

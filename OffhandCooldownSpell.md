@@ -4,12 +4,12 @@
 spell-class: ".OffhandCooldownSpell"
 ```
 
-# Description:
-
+# Description
 Displays the cooldown of the configured spell on the item stack in the player's offhand slot.
 
-# Configuration Options:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `item` | The item is placed in the slot and used to display the cooldown. Can be in string format using the [[Cast Items]] format or a configuration section using the [[Magic Items]] format. | stone | no |

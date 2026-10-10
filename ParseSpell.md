@@ -4,12 +4,12 @@
 spell-class: ".targeted.ParseSpell"
 ```
 
-# Description:
-
+# Description
 This spell is used to edit a string variable.
 
-# Configuration Options:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `operation` | Valid operations: [`translate`](#translate) ([`normal`](#translate)), [`difference`](#difference), [`append`](#append), and [`regex`](#regex) ([`regexp`](#regex)). | `normal` | no |

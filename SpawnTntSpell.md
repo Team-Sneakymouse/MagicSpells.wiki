@@ -4,12 +4,12 @@
 spell-class: ".targeted.SpawnTntSpell"
 ```
 
-# Description:
-
+# Description
 A targeted spell that spawns TNT at the target location.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `fuse` | Fuse time (in ticks). | 20 | yes |

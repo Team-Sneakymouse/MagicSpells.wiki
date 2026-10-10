@@ -4,15 +4,13 @@
 spell-class: ".instant.EnchantSpell"
 ```
 
-# Description:
-
+# Description
 This spell allows the caster to enchant an item with the provided enchantments.
 You can find a list of enchantment names [here.](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/enchantments/Enchantment.html)
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
-Owned options only; shared base options are on [[Spell Configuration]].
-
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `enchantments` | Which enchantments to use for the spell, and what level they are. Format: `<enchantment> [level]`. Level defaults to `1` if omitted. Enchantment levels support expressions via ConfigData. | null | yes |

@@ -4,13 +4,13 @@
 spell-class: ".targeted.ext.GlowSpell"
 ```
 
-# Description:
-
+# Description
 [ProtocolLib](https://www.spigotmc.org/resources/protocollib.1997/) and [XGlow](https://github.com/Xezard/XGlow) are required for this spell to work.
 Targeted spell. Causes the entity to glow, depending on the options below.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `duration` | Duration specified in ticks before the glow expires. Set to 0 to define an infinite duration. | `0` | yes |

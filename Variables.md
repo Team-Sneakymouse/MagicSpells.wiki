@@ -12,6 +12,23 @@ The variable name (`varName`) should follow a naming convention:
 - It should not contain certain special characters to avoid systems processing the variable name assuming that the special character is some sort of operation. For instance, if the name contains `-`, something might assume that you're trying to do subtraction.
 - It should follow `lowerCamelCase`, `UpperCamelCase` or `snake_case` format. (Example: `meta_location_x`)
 
+### Type index
+
+| type | When to use | Java kind |
+|---|---|---|
+| [`global`](#global-type) | Shared numeric value for the whole server (no owner) | Double |
+| [`player`](#player-type) | Per-player numeric value | Double |
+| [`globalstring`](#globalstring-type) | Shared string for the whole server (no owner) | String |
+| [`playerstring`](#playerstring-type) | Per-player string | String |
+| [`character`](#character-type) | Per-character numeric value (SneakyCharacterManager) | Double |
+| [`characterstring`](#characterstring-type) | Per-character string (SneakyCharacterManager) | String |
+| [`locationvariable`](#locationvariable-type) | Numeric value keyed by block/region location | Double |
+| [`locationstringvariable`](#locationstringvariable-type) | String value keyed by block/region location | String |
+| [`distancetolocation`](#distancetolocation-type) | Read-only distance from a player to a fixed location | Double |
+| [`squareddistancetolocation`](#squareddistancetolocation-type) | Same as distance, but squared (cheaper comparisons) | Double |
+
+Built-in `meta_*` names (entity/player/server state) are listed under [Meta variables](#meta-variables); they are not declared with `type:`.
+
 ### General Configuration:
 
 | Option | Description | Variable Type | Default Value |

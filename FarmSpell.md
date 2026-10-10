@@ -4,12 +4,12 @@
 spell-class: ".targeted.FarmSpell"
 ```
 
-# Description:
-
+# Description
 Targeted Spell. Make crops grow around the target location.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `crop-type` | [Crop material](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) to plant if farmland is empty. | `wheat` | no |

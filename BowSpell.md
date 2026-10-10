@@ -4,12 +4,12 @@
 spell-class: ".BowSpell"
 ```
 
-# Description:
-
+# Description
 A spell that fires when a player shoots a bow or crossbow. Options exist for casting a spell on shooting, hitting an entity or hitting a block.
 
-# Configuration Options:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `bindable` | Whether the bow spell can be bound to an item. | false | no |

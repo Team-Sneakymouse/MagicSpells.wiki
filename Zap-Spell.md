@@ -4,12 +4,12 @@
 spell-class: ".targeted.ZapSpell"
 ```
 
-# Description:
-
+# Description
 A targeted spell that instantly breaks the block the caster is looking at.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `allowed-block-types` | A list of allowed [block types](https://jd.papermc.io/paper/1.21/org/bukkit/Material.html) to break. If unset, all blocks are allowed (except disallowed). | null | no |

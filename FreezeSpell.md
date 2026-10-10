@@ -2,8 +2,9 @@
 
 Instant spell. Spray snowballs that slow and damage entities
 
-## Configuration Options:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+## Configuration
 | Option | Description | Default Value |
 |---|---|---|
 | `snowballs` | The amount of snowballs to spray. | 15 |

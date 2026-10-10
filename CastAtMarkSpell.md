@@ -4,14 +4,12 @@
 spell-class: ".instant.CastAtMarkSpell"
 ```
 
-# Description:
-
+# Description
 Instant spell. Casts a spell at your mark.
 
-# Configuration Options:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
-Owned options only; shared base options are on [[Spell Configuration]].
-
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `mark-spell` | The internal name of the mark spell. | `""` | no |

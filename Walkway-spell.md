@@ -7,20 +7,19 @@ spell-class: ".buff.WalkwaySpell"
 # Targeting:
 This spell can be cast by/on all living entities.
 
-# Description:
+# Description
 Creates a magical walkway of blocks that always stays ahead of the entity. This spell can be glitchy - use the Windwalk Spell as an alternative.
 
 # [Buff Uses:](Buff-Spell#uses)
 Buff spell **Uses** increment whenever the player moves.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]] and [[Buff Spell]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `platform-type` | What [block](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) the platform is made of. | `OAK_WOOD` | no |
 | `size` | How big the platform is. | 6 | yes |
-
-Shared buff options: [[Buff Spell]]. Shared base options: [[Spell Configuration]].
 
 # Example:
 ```yml

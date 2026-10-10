@@ -7,19 +7,18 @@ spell-class: ".buff.WaterwalkSpell"
 # Targeting:
 This spell can only be cast by/on players.
 
-# Description:
+# Description
 A buff spell that causes the player to hover above the water. It activates flying for the player but prevents them from flying above the water, and deactivates it if they move over land.
 
 # [Buff Uses:](Buff-Spell#uses)
 Buff spell **Uses** increment whenever every 20 ticks - hardcoded.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]] and [[Buff Spell]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `speed` | The speed at which the player walks on water. | 0.05 | yes |
-
-Shared buff options: [[Buff Spell]]. Shared base options: [[Spell Configuration]].
 
 ## Example:
 ```yml

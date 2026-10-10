@@ -4,12 +4,12 @@
 spell-class: ".targeted.BlinkSpell"
 ```
 
-# Description:
-
+# Description
 Targeted spell. Warps to targeted block
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 Range option controls how far the caster can blink.
 
 | Option | Description | Default Value | ConfigData |

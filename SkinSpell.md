@@ -4,14 +4,14 @@
 spell-class: ".targeted.SkinSpell"
 ```
 
-# Description:
-
+# Description
 A targeted spell that sets the player's skin.
 
 Use [this website](https://mineskin.org) to generate the skin data.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `texture` | The value of the texture. | null | no |

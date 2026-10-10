@@ -7,14 +7,15 @@ spell-class: ".buff.MinionSpell"
 # Targeting:
 This spell can only be cast by/on players.
 
-# Description:
+# Description
 A buff spell that summons a minion bound to the player.
 
 # [Buff Uses:](Buff-Spell#uses)
 Buff spell **Uses** increment whenever the minion changes targets or deals damage.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]] and [[Buff Spell]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `mob-chances` | A list of possible minion types with chance. Format: `<EntityType> <chance>`. If empty/omitted, defaults to `Zombie 100`. | `[Zombie 100]` | no |
@@ -48,8 +49,6 @@ Buff spell **Uses** increment whenever the minion changes targets or deals damag
 | `gravity` | Whether the minion should follow gravity. | true | no |
 | `baby` | Whether the minion should be a baby version of the mob. | false | no |
 | `prevent-sun-burn` | Whether to prevent the minion from taking sun burn damage. | true | no |
-
-Shared buff options: [[Buff Spell]]. Shared base options: [[Spell Configuration]].
 
 # Example:
 ```yaml

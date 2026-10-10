@@ -20,12 +20,12 @@ crime-darkarts-loop:
         - crime-darkarts-projectile(mode=FULL)
 ```
 
-# Description:
-
+# Description
 Targeted spell. The LoopSpell allows for the caster to repeatedly cast spells at either a target, the target's location or their own location for some duration of time and a certain amount of iterations. The `LoopSpell` can also be used without a target or location if the `targeted` option is set to `false`.
 
-# Configuration Options:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Type | Default Value | ConfigData |
 |---|---|---|---|---|
 | `iterations` | Defines how many total iterations the loop will do. If less than or equal to 0, the loop will last indefinitely unless duration is specified. | Integer | `0` | yes |

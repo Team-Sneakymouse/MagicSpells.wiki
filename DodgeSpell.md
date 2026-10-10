@@ -7,14 +7,15 @@ spell-class: ".buff.DodgeSpell"
 # Targeting:
 This spell can be cast by/on all living entities.
 
-# Description:
+# Description
 A buff spell that makes the entity dodge an incoming [[Particle Projectile Spell]].
 
 # [Buff Uses:](Buff-Spell#uses)
 Buff spell **Uses** increment whenever the entity dodges a projectile.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]] and [[Buff Spell]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `distance` | Distance away from the projectile where the player will be teleported. | 2 | yes |
@@ -22,8 +23,6 @@ Buff spell **Uses** increment whenever the entity dodges a projectile.
 | `spell-after-dodge` | [Sub-spell](Spell-chaining#sub-spells) to be cast at the caster location after the dodge. | `""` | no |
 
 This spell supports [[Spell Filter]] options (loaded via `getConfigSpellFilter()`).
-
-Shared buff options: [[Buff Spell]]. Shared base options: [[Spell Configuration]].
 
 # Example:
 ```yaml

@@ -4,16 +4,14 @@
 spell-class: ".instant.ConjureBookSpell"
 ```
 
-# Description:
-
+# Description
 Spell conjures a book formatted by the configuration.
 
 **Note:** Books conjured via the ConjureBookSpell can now make use of the MiniMessage format in regards to their `title` , `author` , and `pages`. Documentation about the MiniMessage format can be found [here](https://docs.adventure.kyori.net/minimessage/)!
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
-Owned options only; shared base options are on [[Spell Configuration]].
-
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `open-instead` | Whether the book should be opened when the spell is cast. If this option is set to `true`, the book will not be added to the caster's inventory or dropped. | false | no |

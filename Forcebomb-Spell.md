@@ -4,12 +4,12 @@
 spell-class: ".targeted.ForcebombSpell"
 ```
 
-# Description:
-
+# Description
 A targeted spell that causes a knockback effect at the targeted location.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `pushback-force` | The strength of the knockback effect. Can accept negative values which will pull people towards the caster instead. | `30` | yes |

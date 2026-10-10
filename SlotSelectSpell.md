@@ -4,12 +4,12 @@
 spell-class: ".targeted.SlotSelectSpell"
 ```
 
-# Description:
-
+# Description
 This is a targeted spell that forces the target to select the slot configured by the options below.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `slot` | Hotbar slot to select. Can be an integer, or a string variable name. If a variable, the spell sets the selected slot to the target's value of that variable. | 0 | no |

@@ -4,12 +4,12 @@
 spell-class: ".targeted.SlimeSizeSpell"
 ```
 
-# Description:
-
+# Description
 Targeted Spell. Sets a slime's size.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `size` | Sets the slime's size through [variable modification](Variable-Modification#varmod). | `=5` | no |

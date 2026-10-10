@@ -1,6 +1,8 @@
 Projectile Spell that shoots a wither skull in the direction the caster is facing.
 
-## Configuration:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
+
+## Configuration
 | Option | Description | Default Value |
 |---|---|---|
 | `charged` | Relating to the Charged Wither Skull | false |

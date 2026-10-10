@@ -4,14 +4,14 @@
 spell-class: ".command.ForgetSpell"
 ```
 
-# Description:
-
+# Description
 Makes a player forget a learned spell (or all spells with `*`). Self-forget: `/cast forget <spell>`. With the advanced forget permission: `/cast forget <player> <spell>`.
 
 Supports console casting to make another player forget a spell.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `allow-self-forget` | Whether a player may forget their own spells without naming a target. | true | no |

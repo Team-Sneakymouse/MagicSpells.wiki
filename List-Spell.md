@@ -4,12 +4,12 @@
 spell-class: ".command.ListSpell"
 ```
 
-# Description:
-
+# Description
 Lists spells the caster knows (or another player's spells with the advanced list permission). Passive spells and hidden entries are omitted according to the options below.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `spells-to-hide` | Internal names of spells to omit from the list. | null | no |

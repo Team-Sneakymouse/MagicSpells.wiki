@@ -4,11 +4,12 @@
 spell-class: ".instant.ParticleProjectileSpell"
 ```
 
-# Description:
+# Description
 Fires a projectile that aims to hit a target with spells. You can configure it to have effects.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Variable Type | Default Value | ConfigData |
 |---|---|---|---|---|
 | `start-forward-offset` | Legacy alias used as the default for `start-x-offset` when that key is unset. | Float | 1 | yes |

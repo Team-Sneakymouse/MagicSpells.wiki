@@ -4,12 +4,12 @@
 spell-class: ".targeted.SwitchHealthSpell"
 ```
 
-# Description:
-
+# Description
 A targeted spell that allows you to switch health with an enemy.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `require-lesser-health-percent` | Whether to require that the caster have a lower health percentage than the target. | false | no |

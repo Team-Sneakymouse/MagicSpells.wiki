@@ -4,12 +4,12 @@
 spell-class: ".targeted.ShadowstepSpell"
 ```
 
-# Description:
-
+# Description
 Targeted Spell. Teleports the caster to the target.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `yaw` | Modifies yaw of the location by the set value. | 0 | yes |

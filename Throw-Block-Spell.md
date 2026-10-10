@@ -4,12 +4,12 @@
 spell-class: ".instant.ThrowBlockSpell"
 ```
 
-# Description:
-
+# Description
 Instant spell. Throws a block of the given type, which turns into a regular block when it lands. `block-type` may also be `primedtnt:<fuse>` for primed TNT (fuse may be an expression).
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `block-type` | The [type of block](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) to throw, or `primedtnt:<fuse>`. | stone | no |

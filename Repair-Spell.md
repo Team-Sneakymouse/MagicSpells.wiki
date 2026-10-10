@@ -4,12 +4,12 @@
 spell-class: ".instant.RepairSpell"
 ```
 
-# Description:
-
+# Description
 Instant Spell that repairs durability on items and armor.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `repair-amount` | How much durability to restore. | 300 | yes |

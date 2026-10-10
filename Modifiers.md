@@ -35,6 +35,8 @@ Some conditions do not have a dualistic sibling (e.g. night and day), an inverte
 
 ## Conditions:
 
+Agents: skim [[Modifier Condition List]] first.
+
 Some conditions don't require a condition variable. If they do it will be specified throughout this documentation as  "**ConditionVar**".
 
 | Condition | Description |
@@ -99,6 +101,9 @@ Some conditions don't require a condition variable. If they do it will be specif
 | `locationmatchesschematic` | Checks if the location matches the worldedit schematic specified in the **ConditionVar**. The **ConditionVar** must include the file extension. The schematic must be saved in `plugins/MagicSpells/schematics`. The tested block location will be matched against the origin point of the schematic (the coordinates that you were standing in when you copied the location). Air blocks in the schematic will be ignored, unless you add `;true` to the end of the **ConditionVar**. |
 | `loopactive` | Checks if the target currently has a loop active in the spell specified in the **ConditionVar**. |
 | `lookingatblock` | If the entity is looking at the [block](Other-Data-Types#block-data) specified in **ConditionVar**. This can be one block or multiple separated by a comma, with no space after. |
+| `los` | Passes if the caster has line of sight to the targeted entity or location. |
+| `magicxpabove` | Passes if the player's Magic XP for each listed school is at or above the amount. **ConditionVar** format: `school:amount` (comma-separated list). Requires Magic XP handler. |
+| `magicxpbelow` | Passes if the player's Magic XP for each listed school is at or below the amount. **ConditionVar** format: `school:amount` (comma-separated list). Requires Magic XP handler. |
 | `mana` | Checks the player's mana using the **ConditionVar** format:  [`[operator]`](#operator)`[number](%)` |
 | `maxmana` | Checks the player's max mana using the **ConditionVar** format:  [`[operator]`](#operator)`[number](%)` |
 | `money` | Checks the player's money using the **ConditionVar** format:  [`[operator]`](#operator)`[number]` |
@@ -119,11 +124,12 @@ Some conditions don't require a condition variable. If they do it will be specif
 | `openslots` | Check the player's empty inventory slots using the **ConditionVar** format:  [`[operator]`](#operator)`[number]` |
 | `outside` | Passes if the entity or location has no blocks above it. |
 | `overblock` | Passes if the entity or location has blocks specified in **ConditionVar** using the format: `block;height`. `block` refers to [block data](Other-Data-Types#block-data), and it can be multiple block types separated by a comma, no space after. If the height is negative, it will check the blocks above you instead. |
+| `overground` | Passes if a solid, collidable block is found within **ConditionVar** depth (integer blocks) below the entity/location (starting one block underfoot). |
 | `ownedbuffactive` | Passes if the entity has a buff spell active cast by the caster of this modifier. **ConditionVar** accepts an internal name of a buff spell. |
 | `ownedloopactive` | Checks if the target currently has a loop active that was cast by the caster in the spell specified in the **ConditionVar**. |
 | `oxygen` | Check's the entity's oxygen level using the **ConditionVar** format:  [`[operator]`](#operator)`[number]` |
 | `permission` | Passes if the player has the permission specified in **ConditionVar**. This passes anyway if they have the wildcard permission. |
-| `pathfinding` | Passes if the player is currently pathfinding with the GPS-PathFinder plugin. |
+| `pathfinding` | ~~Passes if the player is currently pathfinding with the GPS-PathFinder plugin.~~ **Not registered in this fork** — do not use. |
 | `pitch` | Checks the entity's pitch using the **ConditionVar** format:  [`[operator]`](#operator)`[number]` |
 | `playercount` | Checks the server's player count using the **ConditionVar** format:  [`[operator]`](#operator)`[number]` |
 | `playeronline` | Passes if an online player's username matches the **ConditionVar**. |
@@ -155,6 +161,7 @@ Some conditions don't require a condition variable. If they do it will be specif
 | `underblock` | Passes if the entity or location is under a block. **ConditionVar** format: `block;height`. `block` refers to [block data](Other-Data-Types#block-data), and it can be multiple blocks separated by a comma, with no space after. |
 | `underwater` | Passes if the entity is underwater. |
 | `uptime` | Passes if the time in seconds since the server started is greater than the amount specified in **ConditionVar**. |
+| `velocityactive` | Passes if the entity is currently being jumped by the [[Velocity Spell]] whose internal name is **ConditionVar**. |
 | `variable` | Checks the player's or location's variable using the **ConditionVar** format:  `[varName]`[`[operator]`](#operator)`[number/variableName]` |
 | `variablematches` | Passes if the player's value of the variable matches the value of the target's (player or location) variable. The **ConditionVar** must be the variable name. |
 | `variablestringequals` | Passes if the player's or location's string variable value matches the one specified. **ConditionVar** format: `varName:value` . The value must be a string, with no space character. Value can be "null" to check for empty values. |

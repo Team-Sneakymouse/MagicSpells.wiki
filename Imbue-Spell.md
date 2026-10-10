@@ -4,14 +4,14 @@
 spell-class: ".command.ImbueSpell"
 ```
 
-# Description:
-
+# Description
 Imbues the held item with a spell so left/right-click can cast it a limited number of times. Usage: `/cast imbue <spell> [uses]`.
 
 Requires the held material to be listed in `allowed-items`. Advanced permission can override use-count limits when specifying uses is otherwise disallowed.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `allowed-items` | List of material names that may be imbued. Required for imbuing to succeed. | null | no |

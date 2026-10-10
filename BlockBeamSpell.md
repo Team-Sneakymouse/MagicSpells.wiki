@@ -4,14 +4,12 @@
 spell-class: ".instant.BlockBeamSpell"
 ```
 
-# Description:
+# Description
+Instant spell: A ranged mechanic which shoots in a line that travels instantly to its end destination, using a block effect.
 
-Instant spell: A ranged mechanic which shoots in a line that travels instantly to its end destination, using a block effect.  
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
-# Configuration:
-
-Owned options only; shared base options are on [[Spell Configuration]].
-
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `block-type` | Type of the [block](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) used in the spell (also accepts [[Magic Items]] strings). | `stone` | no |

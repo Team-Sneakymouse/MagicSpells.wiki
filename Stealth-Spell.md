@@ -7,17 +7,16 @@ spell-class: ".buff.StealthSpell"
 # Targeting:
 This spell can be cast by/on all living entities.
 
-# Description:
+# Description
 A buff spell that prevents the entity from being targeted by other entities. This refers to aggressive entities, not spell targeting.
 
 # [Buff Uses:](Buff-Spell#uses)
 Buff spell **Uses** increment whenever an aggressive entity targets the entity.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]] and [[Buff Spell]]. This page lists only options this type owns.
 
+# Configuration
 This buff spell has no individual options (no `getConfig*` / `getConfigData*` keys on `StealthSpell`).
-
-Shared buff options: [[Buff Spell]]. Shared base options: [[Spell Configuration]].
 
 # Example:
 ```yaml

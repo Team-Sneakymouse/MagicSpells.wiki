@@ -4,12 +4,12 @@
 spell-class: ".command.SublistSpell"
 ```
 
-# Description:
-
+# Description
 Like [[List Spell]], but can restrict the listing to an explicit show/hide set of spell internal names. With the advanced list permission, can list another player's spells.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `spells-to-hide` | Internal names always omitted from the list. | null | no |

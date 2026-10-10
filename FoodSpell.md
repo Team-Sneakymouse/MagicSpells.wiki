@@ -4,14 +4,12 @@
 spell-class: ".instant.FoodSpell"
 ```
 
-# Description:
-
+# Description
 Instant spell. Restores Hunger and adds saturation.
 
-# Configuration Options:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
-Owned options only; shared base options are on [[Spell Configuration]].
-
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `food` | How much hunger to restore. | 4 | yes |

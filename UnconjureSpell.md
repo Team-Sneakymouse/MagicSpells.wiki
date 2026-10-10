@@ -4,12 +4,12 @@
 spell-class: ".instant.UnconjureSpell"
 ```
 
-# Description:
-
+# Description
 Instant Spell. Removes specified items from the caster's inventory including the hovered item.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `items` | A list of items written using the [[Cast Items]] format that should be unconjured. Quantity can be specified by separating it by a space from the item to make it match against stacks instead. | null | no |

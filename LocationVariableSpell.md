@@ -8,8 +8,9 @@ spell-class: ".targeted.LocationVariableSpell"
 
 The **LocationVariableSpell** is a targeted location spell that allows you to define regions (cuboids or cylinders) and associate them with a variable value at runtime. This is useful for creating zone-based effects or data tracking (e.g., claiming land, setting temperature zones, etc.).
 
-## Configuration:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+## Configuration
 | Option | Description | Type | Default Value | ConfigData |
 |---|---|---|---|---|
 | `variable` | The name of the `locationvariable` or `locationstringvariable` to modify. | String | `""` | no |

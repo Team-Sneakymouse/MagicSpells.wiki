@@ -4,12 +4,12 @@
 spell-class: ".targeted.HealSpell"
 ```
 
-# Description:
-
+# Description
 Targeted Spell that heals the target.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `heal-amount` | Defines the amount of health to heal. | `10` | yes |

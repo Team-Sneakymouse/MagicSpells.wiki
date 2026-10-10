@@ -4,14 +4,14 @@
 spell-class: ".command.SpellbookSpell"
 ```
 
-# Description:
-
+# Description
 Creates a world spellbook on a targeted block (default bookshelf). Looking at the block and casting `/cast spellbook <spell> [uses]` stores the spell there; other players can learn it by interacting with the bookcase.
 
 Uses remaining are tracked per book. Advanced permission is required to destroy spellbook blocks; op can reload stored books.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `spellbook-block` | Block material that can hold a spellbook. | bookshelf | no |

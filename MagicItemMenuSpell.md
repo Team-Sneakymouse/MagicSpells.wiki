@@ -4,12 +4,12 @@
 spell-class: ".MagicItemMenuSpell"
 ```
 
-# Description:
-
+# Description
 This spell opens a menu with every Magic Item currently in MagicSpells.
 
-# Configuration Options:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `title` | Supports color codes, variable replacement, and replaces `%a` with caster's username. | `ItemMenuSpell '<internalName>'` | no |

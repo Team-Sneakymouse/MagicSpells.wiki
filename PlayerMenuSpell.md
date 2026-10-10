@@ -4,12 +4,12 @@
 spell-class: ".PlayerMenuSpell"
 ```
 
-# Description:
-
+# Description
 This spell opens a menu with player heads of the current online players. Spells can be cast targeting selected players. Most options are "optional", as in they aren't required. For instance, you can specifically use the function of the spell to store the clicked player's name in a variable. You can limit who shows up in the menu using special modifiers or ranges.
 
-# Configuration Options:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `title` | Supports color codes, variable replacement, and replaces `%a` with caster's username. | `PlayerMenuSpell '<internalName>'` | no |

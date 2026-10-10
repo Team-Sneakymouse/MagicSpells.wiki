@@ -4,12 +4,12 @@
 spell-class: ".targeted.RegrowSpell"
 ```
 
-# Description:
-
+# Description
 A targeted spell that regrows sheep's wool.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `wool-color` | Color of the wool. | "" | no |

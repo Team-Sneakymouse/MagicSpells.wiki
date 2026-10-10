@@ -3,8 +3,9 @@
 * These spells have very few exclusive configuration options but can be used in a variety of ways because of that.
 * For example, using the `instant_dummy` spell to change [[variables]].
 
-# Configuration Options:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `require-entity-target` | Whether this spell requires the caster to target an entity. This is only on the targeted dummy spell (`.targeted.DummySpell`). | true | no |

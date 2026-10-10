@@ -4,12 +4,12 @@
 spell-class: ".targeted.EntombSpell"
 ```
 
-# Description:
-
+# Description
 Targeted Spell. Entombs the target
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `block-type` | [Block material](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) used for the tomb. | `glass` | no |

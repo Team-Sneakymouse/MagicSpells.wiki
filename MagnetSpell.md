@@ -4,8 +4,7 @@
 spell-class: ".instant.MagnetSpell"
 ```
 
-# Description:
-
+# Description
 Instant spell. A spell that pulls nearby items to you.
 
 Each cast affects at most `max-targets` eligible dropped item entities. This applies to both caster-centered and location-targeted casts.
@@ -14,10 +13,9 @@ The spell makes one full-radius entity query and groups eligible items into eigh
 
 Items outside the selection receive no pickup-delay, gravity, movement, teleport, or projectile-effect changes. The limit bounds affected items, not the cost of the full-radius query.
 
-# Configuration Options:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
-Owned options only; shared base options are on [[Spell Configuration]].
-
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `radius` | Radius of the magnet spell. | 5 | yes |

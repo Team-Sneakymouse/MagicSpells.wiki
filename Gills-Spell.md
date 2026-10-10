@@ -7,21 +7,20 @@ spell-class: ".buff.GillsSpell"
 # Targeting:
 This spell can be cast by/on all living entities.
 
-# Description:
+# Description
 A buff spell that allows the entity to breathe underwater.
 
 # [Buff Uses:](Buff-Spell#uses)
 Buff spell **Uses** increment on `tick-interval`.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]] and [[Buff Spell]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `head-block` | [Material](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) name of the head block. | `GLASS` | no |
 | `head-effect` | Whether the player gets a block placed on their head. | true | no |
 | `refill-air-bar` | Whether the player's air bar should be refilled. | true | no |
-
-Shared buff options: [[Buff Spell]]. Shared base options: [[Spell Configuration]].
 
 # Example:
 ```yml

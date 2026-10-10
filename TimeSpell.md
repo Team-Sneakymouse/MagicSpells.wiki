@@ -4,12 +4,12 @@
 spell-class: ".instant.TimeSpell"
 ```
 
-# Description:
-
+# Description
 Instant spell. This spell changes the time of the world the caster is in. Spell Power does not affect this spell.
 
-# Configuration Options:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `time-to-set` | The time to set. This is a number from 0 to 24000. Some approximate values are: 0 is dawn, 6000 is noon, 12000 is dusk, and 18000 is midnight. | 0 | yes |

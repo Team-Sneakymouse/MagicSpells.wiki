@@ -4,12 +4,12 @@
 spell-class: ".targeted.GripSpell"
 ```
 
-# Description:
-
+# Description
 Targeted spell. Teleports the targeted entity to your location.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `y-offset` | Height offset of the teleport location. (overrides relative-offset) | `0` | yes |

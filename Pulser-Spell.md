@@ -4,12 +4,12 @@
 spell-class: ".targeted.PulserSpell"
 ```
 
-# Description:
-
+# Description
 A targeted spell creates a block at the targeted location, which then casts spells.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `block-type` | The [type of block](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) the pulser will be. | `DIAMOND_BLOCK` | no |

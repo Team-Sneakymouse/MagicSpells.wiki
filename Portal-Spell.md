@@ -4,12 +4,12 @@
 spell-class: ".instant.PortalSpell"
 ```
 
-# Description:
-
+# Description
 Instant Spell that opens a portal to your marked location for a short time, which can be used multiple times by other players.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `mark-spell` | Internal name of the mark spell. | "" | no |

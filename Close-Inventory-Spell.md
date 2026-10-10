@@ -4,12 +4,12 @@
 spell-class: ".targeted.CloseInventorySpell"
 ```
 
-# Description:
-
+# Description
 Closes the target's inventory or menu.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `delay` | Delay in server ticks after which to close the inventory. | `0` | yes |

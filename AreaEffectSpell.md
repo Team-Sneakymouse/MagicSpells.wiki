@@ -4,12 +4,12 @@
 spell-class: ".targeted.AreaEffectSpell"
 ```
 
-# Description:
-
+# Description
 The 'Area of Effect' spell is used for converting or applying, all spells listed in its string to an area, which is defined and limited by its configuration options.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Type | Default Value | ConfigData |
 |---|---|---|---|---|
 | `spells` | List of [sub-spells](Spell-chaining#sub-spells) to cast. | String List | `null` | no |

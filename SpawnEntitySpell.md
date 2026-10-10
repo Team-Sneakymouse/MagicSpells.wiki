@@ -4,12 +4,12 @@
 spell-class: ".targeted.SpawnEntitySpell"
 ```
 
-# Description:
-
+# Description
 Targeted Spell. Spawns an entity at the targeted location.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `entity` | [[Entity Data]] config section. | null | no |

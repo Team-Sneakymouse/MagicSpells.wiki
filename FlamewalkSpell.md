@@ -7,14 +7,15 @@ spell-class: ".buff.FlamewalkSpell"
 # Targeting:
 This spell can be cast by/on all living entities.
 
-# Description:
+# Description
 A buff spell that lights nearby targets on fire.
 
 # [Buff Uses:](Buff-Spell#uses)
 Buff spell **Uses** increment on `tick-interval`.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]] and [[Buff Spell]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `radius` | The area of effect to light things on fire from. | 8 | yes |
@@ -22,8 +23,6 @@ Buff spell **Uses** increment on `tick-interval`.
 | `tick-interval` | How often to set new fires, in ticks. | 100 | no |
 | `check-plugins` | Whether to check other plugins before setting entities on fire. | true | no |
 | `power-affects-fire-ticks` | Whether spell power affects fire ticks. | true | no |
-
-Shared buff options: [[Buff Spell]]. Shared base options: [[Spell Configuration]].
 
 # Example:
 ```yaml

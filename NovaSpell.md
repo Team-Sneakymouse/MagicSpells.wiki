@@ -4,12 +4,12 @@
 spell-class: ".targeted.NovaSpell"
 ```
 
-# Description:
-
+# Description
 Creates an expanding block nova, which casts spells on its path.
 
-# Configuration Options:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `type` | [Block data](Other-Data-Types#block-data) | water | yes |

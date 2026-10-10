@@ -4,14 +4,16 @@
 spell-class: ".targeted.UndoDestroySpell"
 ```
 
-# Description:
-
+# Description
 A targeted spell that undoes DestroySpells near a targeted location. This only affects DestroySpells that have a duration.
 
-> **Note:** `UndoDestroySpell.java` was removed from this fork (DestroySpell duration rework). Options and ConfigData below match the last committed source (`getConfigDataFloat` for `radius`; other keys static). Prefer [[UndoSpell]] for current temporary-block undo.
+> **Deprecated / removed:** `UndoDestroySpell` was removed from this fork (DestroySpell duration rework). Prefer [[UndoSpell]]. Last source: [3cf9fa6](https://github.com/Team-Sneakymouse/MagicSpells/blob/3cf9fa6032e1aa1895a3edb671e7287d9ed95e13/core/src/main/java/com/nisovin/magicspells/spells/targeted/UndoDestroySpell.java).
 
-# Configuration:
+Options and ConfigData below match that last committed source (`getConfigDataFloat` for `radius`; other keys static).
 
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
+
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `radius` | Radius of the spell. | 10 | yes |

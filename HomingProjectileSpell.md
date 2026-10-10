@@ -4,12 +4,12 @@
 spell-class: ".targeted.HomingProjectileSpell"
 ```
 
-# Description:
-
+# Description
 A targeted spell that shoots a homing missile made of a projectile.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `projectile-type` | The [type of projectile](Other-Data-Types#projectile-types). | `arrow` | no |

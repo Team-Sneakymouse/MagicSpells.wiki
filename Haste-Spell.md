@@ -7,14 +7,15 @@ spell-class: ".buff.HasteSpell"
 # Targeting:
 This spell can only be cast by/on players.
 
-# Description:
+# Description
 A buff spell that heavily increases the player's sprint speed.
 
 # [Buff Uses:](Buff-Spell#uses)
 Buff spell **Uses** increment whenever the player activates sprint.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]] and [[Buff Spell]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `effect-strength` | How strong the speed granted is. | 3 | yes |
@@ -25,8 +26,6 @@ Buff spell **Uses** increment whenever the player activates sprint.
 | `acceleration-interval` | Interval before each acceleration, in ticks. | 0 | yes |
 | `hidden` | Whether the potion effect particles are hidden. | false | no |
 | `power-affects-strength` | Whether spell power affects effect strength. | true | no |
-
-Shared buff options: [[Buff Spell]]. Shared base options: [[Spell Configuration]].
 
 > This is **HasteSpell** (sprint speed). For cast-time/cooldown haste see [[Spell-Haste-Spell]].
 

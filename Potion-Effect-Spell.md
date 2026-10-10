@@ -4,12 +4,12 @@
 spell-class: ".targeted.PotionEffectSpell"
 ```
 
-# Description:
-
+# Description
 A targeted spell that applies a potion effect to a target or the caster.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Type | Default Value | ConfigData |
 |---|---|---|---|---|
 | `potion-effects` | List of potion effects to apply (see formats below). When set, used instead of the single-effect `type` path. | String List | `null` | no |

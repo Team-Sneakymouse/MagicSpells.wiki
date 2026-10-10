@@ -4,12 +4,12 @@
 spell-class: ".targeted.BuildSpell"
 ```
 
-# Description:
-
+# Description
 Targeted location spell that allows a player to build blocks from a distance, using blocks from a configurable location in their inventory (the first hotbar slot by default).
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `slot` | Inventory slot to take blocks from. | `0` | yes |

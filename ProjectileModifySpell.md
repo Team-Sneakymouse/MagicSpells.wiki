@@ -4,12 +4,12 @@
 spell-class: ".targeted.ProjectileModifySpell"
 ```
 
-# Description:
-
+# Description
 `ProjectileModifySpell` modifies all nearby [[ParticleProjectiles\|Particle-Projectile-Spell]].
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Type | Default Value | ConfigData |
 |---|---|---|---|---|
 | `stop` | Whether matching projectiles should be stopped. | Boolean | `false` | yes |

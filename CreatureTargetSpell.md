@@ -8,8 +8,9 @@ spell-class: ".targeted.CreatureTargetSpell"
 
 Targeted spell - If the caster is a mob it will cast a `spell` on the mob's current target.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `spell` | [Sub-spell](Spell-chaining#sub-spells) to cast on the creature's current target. | `""` | no |

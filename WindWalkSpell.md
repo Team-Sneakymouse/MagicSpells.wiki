@@ -7,14 +7,15 @@ spell-class: ".buff.WindwalkSpell"
 # Targeting:
 This spell can be cast by/on all living entities.
 
-# Description:
+# Description
 This spell lets the caster fly through the air, which works the same as creative mode flying.
 
 # [Buff Uses:](Buff-Spell#uses)
 Buff spell **Uses** increment every 20 ticks - hardcoded.
 
-# Configuration Options:
+> **Shared options:** [[Spell Configuration]] and [[Buff Spell]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `max-y` | Maximum world Y the player can fly to. | 260 | yes |
@@ -24,8 +25,6 @@ Buff spell **Uses** increment every 20 ticks - hardcoded.
 | `launch-speed` | If greater than zero, the caster is thrown into the air on cast. | 1 | yes |
 | `always-fly` | Whether flight stays forced on while the buff is active. | false | no |
 | `cancel-on-land` | Whether the wind walk effect is cancelled upon landing. | true | no |
-
-Shared buff options: [[Buff Spell]]. Shared base options: [[Spell Configuration]].
 
 # Spell Default:
 ```yaml

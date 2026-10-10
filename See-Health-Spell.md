@@ -7,21 +7,20 @@ spell-class: ".buff.SeeHealthSpell"
 # Targeting:
 This spell can only be cast by/on players.
 
-# Description:
+# Description
 A buff spell that allows players to see their target's health bar.
 
 # [Buff Uses:](Buff-Spell#uses)
 * Buff spell doesn't have **Uses**.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]] and [[Buff Spell]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `bar-size` | Size of the health bar. | 20 | yes |
 | `update-interval` | Interval between bar updates, in ticks. | 5 | no |
 | `symbol` | Symbol used to create the bar. | `=` | no |
-
-Shared buff options: [[Buff Spell]]. Shared base options: [[Spell Configuration]].
 
 # Example:
 ```yaml

@@ -4,12 +4,12 @@
 spell-class: ".targeted.RiptideSpell"
 ```
 
-# Description:
-
+# Description
 Targeted spell. Causes the entity to play the Riptide animation for a specified duration of time.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `duration` | Duration in ticks before the Riptide animation ends. Set to `0` for an infinite duration. | 40 | yes |

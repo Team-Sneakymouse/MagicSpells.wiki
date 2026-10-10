@@ -4,8 +4,7 @@
 spell-class: ".TransmogrifyMenuSpell"
 ```
 
-# Description:
-
+# Description
 Opens a GUI that lets the caster change the `minecraft:item_model` of the **magic item** in their main hand. The first option always reverts to the magic item definition's default `item-model` (or clears `item_model` if the definition has none). Remaining options are admin-defined models. Before applying a model, the spell verifies the item in the original held slot is still the same magic item (ignoring `item_model` differences so re-selection with `stay-open` works).
 
 When a model is applied, the spell writes `item-model` to the stack's `ignored_attributes` PDC so config reloads and the item updater preserve the transmogrified model without requiring `ignored-attributes: item-model` on the magic item definition. Revert removes that entry from the PDC.
@@ -14,8 +13,9 @@ Costs to **open** the menu use the normal spell `cost`. Costs to **select** a mo
 
 When there are more than 52 options (revert + models), the menu paginates like [[Player Menu Spell]]: 52 options per page, previous page in slot 52, next page in slot 53.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `title` | Inventory title. Supports color codes and variable replacement. | `"Transmogrify <spellName>"` | no |
@@ -47,8 +47,6 @@ When there are more than 52 options (revert + models), the menu paginates like [
 | `name` | Optional display name override on the preview icon. | (held item name) | no |
 | `lore` | Optional lore override on the preview icon. | (held item lore) | no |
 | `cost` | If present, cost for this model (empty list = free). If omitted, uses `model-cost`. | (use `model-cost`) | yes |
-
-Shared base options (cooldown, cast-item, mana, messages, effects, etc.) are documented under [[Spell Configuration]].
 
 # Examples:
 

@@ -4,12 +4,12 @@
 spell-class: ".targeted.GeyserSpell"
 ```
 
-# Description:
-
+# Description
 Targeted spell. Create a block geyser that shoots your enemy into the air.
 
-# Configuration Options:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `damage` | Damage dealt by the geyser. | `0` | yes |

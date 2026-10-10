@@ -4,12 +4,12 @@
 spell-class: ".targeted.StunSpell"
 ```
 
-# Description:
-
+# Description
 A targeted spell that stuns the target both from moving and looking around.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `interval` | Interval of applying the stun, in server ticks. | 5 | no |

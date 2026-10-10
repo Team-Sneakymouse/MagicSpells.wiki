@@ -7,14 +7,15 @@ spell-class: ".buff.SpellHasteSpell"
 # Targeting:
 This spell can be cast by/on all living entities.
 
-# Description:
+# Description
 A buff spell that changes cooldown and cast times.
 
 # [Buff Uses:](Buff-Spell#uses)
 * Buff spell doesn't have **Uses**.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]] and [[Buff Spell]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `cast-time-mod-amt` | As a percentage, the amount to change the cast time. A negative number reduces the cast time, while a positive number will increase it. | -25 | yes |
@@ -23,8 +24,6 @@ A buff spell that changes cooldown and cast times.
 | `power-affects-cooldown-mod-amt` | Whether spell power affects `cooldown-mod-amt`. | true | no |
 
 This spell supports [[Spell Filter]] options (loaded via `getConfigSpellFilter()`).
-
-Shared buff options: [[Buff Spell]]. Shared base options: [[Spell Configuration]].
 
 > This is **SpellHasteSpell** (cast time / cooldown). For sprint speed see [[Haste-Spell]].
 

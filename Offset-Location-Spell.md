@@ -4,12 +4,12 @@
 spell-class: ".targeted.OffsetLocationSpell"
 ```
 
-# Description:
-
+# Description
 A targeted spell that casts other targeted spells at an offset.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `relative-offset` | The offset to use relative to the player. | `0,0,0` | no |

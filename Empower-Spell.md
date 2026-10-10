@@ -7,14 +7,15 @@ spell-class: ".buff.EmpowerSpell"
 # Targeting:
 This spell can be cast by/on all living entities.
 
-# Description:
+# Description
 A buff spell that increases the spell power of spells cast while it's active by a multiplier.
 
 # [Buff Uses:](Buff-Spell#uses)
 Buff spell **Uses** increment whenever a spell's power is modified.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]] and [[Buff Spell]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `power-multiplier` | The amount to multiply spell power by. 1 means the spell power stays the same. | 1.5 | yes |
@@ -22,8 +23,6 @@ Buff spell **Uses** increment whenever a spell's power is modified.
 | `power-affects-multiplier` | Whether spell power affects the multiplier. | true | no |
 
 This spell supports [[Spell Filter]] options (loaded via `getConfigSpellFilter()`).
-
-Shared buff options: [[Buff Spell]]. Shared base options: [[Spell Configuration]].
 
 # Example:
 ```yaml

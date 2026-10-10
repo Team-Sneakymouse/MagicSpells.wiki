@@ -7,19 +7,18 @@ spell-class: ".buff.ManaRegenSpell"
 # Targeting:
 This spell can only be cast by/on players.
 
-# Description:
+# Description
 A buff spell that increases the player's mana regen rate.
 
 # [Buff Uses:](Buff-Spell#uses)
 Buff spell **Uses** increment on mana regen event.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]] and [[Buff Spell]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `regen-mod-amt` | The amount of additional mana to receive each mana regen tick. | 3 | yes |
-
-Shared buff options: [[Buff Spell]]. Shared base options: [[Spell Configuration]].
 
 # Example:
 ```yaml

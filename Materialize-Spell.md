@@ -4,12 +4,12 @@
 spell-class: ".targeted.MaterializeSpell"
 ```
 
-# Description:
-
+# Description
 Materialize a block or pattern of blocks.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `block-type` | The [type of block](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) to materialize. | `stone` | no |

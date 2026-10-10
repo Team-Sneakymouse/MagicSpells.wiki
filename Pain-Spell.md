@@ -4,12 +4,12 @@
 spell-class: ".targeted.PainSpell"
 ```
 
-# Description:
-
+# Description
 Damage spell that deals direct damage to the target.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Type | Default Value | ConfigData |
 |---|---|---|---|---|
 | `spell-damage-type` | This is a custom damage type which can be used together with the resist spell. It's very optional. | String | "" | no |

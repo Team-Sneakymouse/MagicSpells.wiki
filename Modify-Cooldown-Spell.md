@@ -6,10 +6,11 @@ spell-class: ".targeted.ModifyCooldownSpell"
 
 # Description
 
-A targeted spell that changes the cooldown of specified spells. 
+A targeted spell that changes the cooldown of specified spells.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `seconds` | Amount of seconds to remove from cooldowns. This applies before the multiplier is used. | `1` | yes |

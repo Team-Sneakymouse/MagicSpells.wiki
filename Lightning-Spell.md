@@ -4,12 +4,12 @@
 spell-class: ".targeted.LightningSpell"
 ```
 
-# Description:
-
+# Description
 A targeted spell that casts a lightning strike on the targeted block or player.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `additional-damage` | The amount of damage to deal on the secondary hit that comes with vanilla lightning strikes. | `0` | yes |

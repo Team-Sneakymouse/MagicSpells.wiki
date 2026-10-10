@@ -4,15 +4,15 @@
 spell-class: ".targeted.EntitySelectSpell"
 ```
 
-# Description:
-
+# Description
 Stores the looked-at (targeted) living entity for the caster for later retrieval by other code/API (`getTarget`). The selection is cleared when the player quits or the spell turns off.
 
 This class defines no exclusive YAML options beyond shared targeted-spell settings.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
-This spell has no exclusive configuration options. Shared options are documented on [[Spell Configuration]] and [[Spell Effects]].
+# Configuration
+This spell has no exclusive configuration options.
 
 # Example:
 

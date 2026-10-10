@@ -4,12 +4,12 @@
 spell-class: ".targeted.CaptureSpell"
 ```
 
-# Description:
-
+# Description
 A targeted spell that allows the caster to capture a mob and a Mob Egg is dropped in its place
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `item-name` | Name of the spawned egg item. Use `%name%` for the entity name from `entity-names` in general.yml. | `null` | no |

@@ -4,13 +4,13 @@
 spell-class: ".instant.CraftSpell"
 ```
 
-# Description:
-
+# Description
 Instant spell. Opens a workbench without the need of having one.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
-This spell has no exclusive options. See [[Spell Configuration]] for shared options.
+# Configuration
+This spell has no exclusive configuration options.
 
 # Example:
 

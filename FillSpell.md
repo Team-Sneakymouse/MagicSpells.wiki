@@ -4,12 +4,12 @@
 spell-class: ".targeted.FillSpell"
 ```
 
-# Description:
-
+# Description
 A targeted spell that fills up a sphere shape from bottom to top with a flood fill algorithm.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `point-blank` | If `true`, fills at the caster's location instead of a targeted block. | `false` | no |

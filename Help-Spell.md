@@ -4,12 +4,12 @@
 spell-class: ".command.HelpSpell"
 ```
 
-# Description:
-
+# Description
 Shows description and cost text for a spell. Usage: `/cast help <spell name>`.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `require-known-spell` | If true, the caster must already know the spell to view its help. | true | no |

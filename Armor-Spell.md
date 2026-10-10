@@ -7,14 +7,15 @@ spell-class: ".buff.ArmorSpell"
 # Targeting:
 This spell can be cast by/on all living entities.
 
-# Description:
+# Description
 A buff spell that summons armor for the entity.
 
 # [Buff Uses:](Buff-Spell#uses)
 Buff spell **Uses** increment whenever the entity receives damage while wearing the armor buff.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]] and [[Buff Spell]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `permanent` | Whether the armor is permanent, or temporary. If permanent, it will be removable, and if temporary, it will not be able to be taken off for the duration. | false | no |
@@ -26,8 +27,6 @@ Buff spell **Uses** increment whenever the entity receives damage while wearing 
 | `boots` | The boots to conjure to the player. | `""` | yes |
 | `offhand` | The offhand item to conjure to the player. | `""` | yes |
 | `str-has-armor` | String message to send if the caster already has armor on and replace is not set to true. | `You cannot cast this spell if you are wearing armor.` | no |
-
-Shared buff options: [[Buff Spell]]. Shared base options: [[Spell Configuration]].
 
 # Example:
 

@@ -4,12 +4,12 @@
 spell-class: ".targeted.ReplaceSpell"
 ```
 
-# Description:
-
+# Description
 A targeted spell - replaces the targeted block.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `y-offset` | Modifies the start height location. | 0 | yes |

@@ -7,14 +7,15 @@ spell-class: ".buff.ReachSpell"
 # Targeting:
 This spell can only be cast by/on players.
 
-# Description:
+# Description
 A buff spell that lets the player place and (instantly) destroy blocks.
 
 # [Buff Uses:](Buff-Spell#uses)
 Buff spell **Uses** increment whenever the player right clicks or left clicks.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]] and [[Buff Spell]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `drop-blocks` | Whether broken blocks should drop as items. | true | no |
@@ -23,8 +24,6 @@ Buff spell **Uses** increment whenever the player right clicks or left clicks.
 | `disallowed-place-blocks` | A list of [blocks](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) that are not allowed to be placed by this spell. | null | no |
 
 Targeting distance uses the shared Spell `range` option ([[Spell Configuration]]); it is not owned by this class.
-
-Shared buff options: [[Buff Spell]]. Shared base options: [[Spell Configuration]].
 
 # Example:
 ```yml

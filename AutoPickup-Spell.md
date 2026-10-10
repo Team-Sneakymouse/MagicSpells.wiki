@@ -4,14 +4,14 @@
 spell-class: ".AutoPickupSpell"
 ```
 
-# Description:
-
+# Description
 A passive spell that automatically converts picked up items into variable values. When a player picks up configured items, they are converted to variable points based on the configured multiplier, respecting the variable's maximum capacity. Items are partially or fully consumed during the conversion process.
 
 **Note:** This spell cannot be cast directly - it only responds to item pickup events. Players must have the spell in their spellbook for it to activate.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `supress-pickup-sound` | If set to true, suppresses the pickup sound when items are converted. | false | yes |

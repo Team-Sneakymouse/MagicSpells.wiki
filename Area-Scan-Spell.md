@@ -7,8 +7,6 @@ spell-class: ".targeted.AreaScanSpell"
 > [!WARNING]
 > Introduced in 4.0 Beta 13.
 
-
-
 # [`targeting` cast argument values](Cast-arguments#targeting):
 
 | Value | Supported |
@@ -17,16 +15,12 @@ spell-class: ".targeted.AreaScanSpell"
 | `location` | `true` |
 | `entity_from_location` | `false` |
 
-
-
-# Description:
-
+# Description
 Capable of searching for blocks within a certain radius and casting spells on them.
 
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
-
-# Configuration:
-
+# Configuration
 **Since 4.0 Beta 13** some of these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions (see the ConfigData column).
 
 | Option | Description | Type | Default Value | ConfigData |

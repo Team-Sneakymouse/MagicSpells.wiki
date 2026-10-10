@@ -4,9 +4,10 @@
 spell-class: ".ExternalCommandSpell"
 ```
 
-# Description:
-
+# Description
 Spell executes the specified commands. Can be specified to execute as the caster, targeted player, or as the console. Supports up to 10 custom parameters that can be used in commands.
+
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
 # Spell Options:
 
@@ -28,8 +29,6 @@ Spell executes the specified commands. Can be specified to execute as the caster
 | `str-no-target` | Message sent when no player target is found and one is required. | No target found. | no |
 | `str-cant-use-command` | String that gets sent when the player doesn't have permissions to execute specified commands. | &4You don't have permission to do that. | no |
 
-
-
 ## Parameters:
 
 The commands can use these parameters to fill in certain values inside them. The parameters are ordered in the order they are replaced.
@@ -42,8 +41,6 @@ The commands can use these parameters to fill in certain values inside them. The
 | `%1`, `%2`, ..., `%(argsLength - 1)` | This refers to string arguments passed in the cast command `/c (spell) (...args)`. `argsLength` refers to number of arguments passed. |
 | `%a` | Username of the caster. |
 | `%t` | If `require-player-target` is true, it fills out the targeted player's username. |
-
-
 
 # Example:
 ```yaml

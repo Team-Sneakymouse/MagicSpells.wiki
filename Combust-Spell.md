@@ -4,13 +4,13 @@
 spell-class: ".targeted.CombustSpell"
 ```
 
-# Description:
-
+# Description
 A targeted spell that sets the target on fire.
 Spell Power affects the fire duration (the fire-ticks option).
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `fire-ticks` | How long the target should burn (in ticks). | `100` | yes |

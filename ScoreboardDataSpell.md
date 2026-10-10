@@ -4,12 +4,12 @@
 spell-class: ".targeted.ScoreboardDataSpell"
 ```
 
-# Description:
-
+# Description
 Reads the target's score from a main-scoreboard objective and writes it into a MagicSpells variable (string variables get the score as text; numeric variables get the numeric score).
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `variable-name` | Variable that receives the objective score. | "" | no |

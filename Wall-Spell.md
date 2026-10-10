@@ -4,12 +4,12 @@
 spell-class: ".instant.WallSpell"
 ```
 
-# Description:
-
+# Description
 A spell used to create walls.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `wall-types` | List of [block types](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) the wall is made of. | null | no |

@@ -4,14 +4,14 @@
 spell-class: ".targeted.ReplaceBlockDataSpell"
 ```
 
-# Description:
-
+# Description
 A targeted spell - replace specific block data using strings.
 
 > When replacing "open=false" with "open=true" or vice versa, this spell will also force lidded blocks into the open position.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `y-offset` | Modifies the start height location. | 0 | yes |

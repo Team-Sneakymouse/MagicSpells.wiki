@@ -7,14 +7,15 @@ spell-class: ".buff.WindglideSpell"
 # Targeting:
 This spell can be cast by/on all living entities.
 
-# Description:
+# Description
 Elytra flight without visible elytra.
 
 # [Buff Uses:](Buff-Spell#uses)
 Buff spell **Uses** increment on `interval`.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]] and [[Buff Spell]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `spell` | [Sub-spell](Spell-chaining#sub-spells) cast on the interval while gliding. | `""` | no |
@@ -24,8 +25,6 @@ Buff spell **Uses** increment on `interval`.
 | `height` | Vertical component applied while gliding (sink/rise). | 0 | yes |
 | `velocity` | How fast the player moves while gliding. | 20 | yes |
 | `interval` | Ticks between velocity/spell application. | 4 | no |
-
-Shared buff options: [[Buff Spell]]. Shared base options: [[Spell Configuration]].
 
 # Example:
 ```yaml

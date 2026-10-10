@@ -4,12 +4,12 @@
 spell-class: ".RandomSpell"
 ```
 
-# Description:
-
+# Description
 Casts a random spell from the specified options.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `pseudo-random` | When enabled, the same option won't be picked in sequence. | true | no |

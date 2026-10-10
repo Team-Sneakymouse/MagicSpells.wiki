@@ -7,22 +7,21 @@ spell-class: ".buff.ResistSpell"
 # Targeting:
 This spell can be cast by/on all living entities.
 
-# Description:
+# Description
 A buff spell that reduces the amount of damage taken from specified sources.
 
 # [Buff Uses:](Buff-Spell#uses)
 Buff spell **Uses** increment whenever the entity resists a spell.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]] and [[Buff Spell]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `multiplier` | Multiplier applied to matching damage. Values below 1 reduce damage. | 0.5 | yes |
 | `power-affects-multiplier` | Whether spell power affects the multiplier. | true | no |
 | `normal-damage-types` | List of [damage causes](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html) to resist. | null | no |
 | `spell-damage-types` | List of custom spell damage types to resist. | null | no |
-
-Shared buff options: [[Buff Spell]]. Shared base options: [[Spell Configuration]].
 
 # Example:
 ```yaml

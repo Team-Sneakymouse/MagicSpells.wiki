@@ -7,21 +7,20 @@ spell-class: ".buff.ImpactRecordSpell"
 # Targeting:
 This spell can be cast by/on all living entities.
 
-# Description:
+# Description
 While active, the spell saves the internal spell name of spells that the entity gets targeted by in a string variable.
 
 # [Buff Uses:](Buff-Spell#uses)
 Buff spell **Uses** increment whenever the entity is targeted.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]] and [[Buff Spell]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `variable-name` | Name of the string variable that stores the internal name of the recorded spell. | null | no |
 | `record-cancelled` | Whether cancelled spell target events should still be recorded. | false | no |
 | `filter` | [[Spell Filter]] section controlling which spells are recorded. | (empty filter) | no |
-
-Shared buff options: [[Buff Spell]]. Shared base options: [[Spell Configuration]].
 
 # Example:
 ```yml

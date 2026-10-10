@@ -4,14 +4,12 @@
 spell-class: ".instant.LeapSpell"
 ```
 
-# Description:
-
+# Description
 An [[instant spell]] that propels the caster in a certain direction depending on the options set. Compare this to the [[Velocity Spell]].
 
-# Configuration Options:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
-Owned options only; shared base options are on [[Spell Configuration]].
-
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `rotation` | Changes the direction of `forward-velocity` in degrees (Right: 90, left: -90, back: 180, etc.) | 0 | yes |

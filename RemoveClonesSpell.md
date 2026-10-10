@@ -4,12 +4,12 @@
 spell-class: ".targeted.RemoveClonesSpell"
 ```
 
-# Description:
-
+# Description
 A targeted spell that removes marks near a targeted location.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `radius` | Radius of the spell. | `10` | yes |

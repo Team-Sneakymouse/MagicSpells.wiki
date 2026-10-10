@@ -10,9 +10,9 @@ Registers attribute matchers that stamp a `magicitem` PDC name onto legacy stack
 
 See [[Magic Items]] and `enable-update-item-data` in [[General Configuration]].
 
-# Configuration
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
-Owned options only; shared base options are on [[Spell Configuration]].
+# Configuration
 
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|

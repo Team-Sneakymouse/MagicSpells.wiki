@@ -4,15 +4,15 @@
 spell-class: ".instant.VelocitySpell"
 ```
 
-# Description:
-
+# Description
 Instant spell. A spell that sets your velocity upon the direction you are looking at. Spell power affects this spell.
 
 While not officially a targeted spell, VelocitySpell implements "TargetedEntitySpell" and "TargetedEntityFromLocationSpell", so it can
 be casted on entities through the use of other targeted spells.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Variable Type | Default Value | ConfigData |
 |---|---|---|---|---|
 | `speed` | The speed of the velocity. | Double | 40 | yes |

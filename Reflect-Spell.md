@@ -7,14 +7,15 @@ spell-class: ".buff.ReflectSpell"
 # Targeting:
 This spell can be cast by/on all living entities.
 
-# Description:
+# Description
 A buff spell that allows the entity to reflect spells.
 
 # [Buff Uses:](Buff-Spell#uses)
 Buff spell **Uses** increment whenever a spell targets the entity.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]] and [[Buff Spell]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `shield-breakers` | List of spell names which ignore / break the reflect shield. | `[]` | no |
@@ -22,8 +23,6 @@ Buff spell **Uses** increment whenever a spell targets the entity.
 | `reflected-spell-power-multiplier` | Power multiplier for the reflected spell. | 1 | yes |
 | `spell-power-affects-reflected-power` | Whether spell power should affect reflected spell power. | false | no |
 | `delayed-reflection-spells-use-payload-shield-breaker` | Whether delayed reflection spells use the payload shield-breaker check. | true | no |
-
-Shared buff options: [[Buff Spell]]. Shared base options: [[Spell Configuration]].
 
 # Example:
 ```yaml

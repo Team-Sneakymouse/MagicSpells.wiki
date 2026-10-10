@@ -4,12 +4,12 @@
 spell-class: ".targeted.ResourcePackSpell"
 ```
 
-# Description:
-
+# Description
 A targeted spell that sends a resource pack request to the player.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `url` | URL of the resource pack. | null | no |

@@ -4,12 +4,12 @@
 spell-class: ".instant.SteedSpell"
 ```
 
-# Description:
-
+# Description
 Instant Spell that summons a rideable entity.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `type` | Type of the entity. | horse | no |

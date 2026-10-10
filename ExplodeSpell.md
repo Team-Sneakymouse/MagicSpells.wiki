@@ -4,12 +4,12 @@
 spell-class: ".targeted.ExplodeSpell"
 ```
 
-# Description:
-
+# Description
 Targeted Spell. Creates an explosion at the targeted location.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `backfire-chance` | Chance the explosion backfires on the caster. | `0` | yes |

@@ -4,14 +4,12 @@
 spell-class: ".instant.DowseSpell"
 ```
 
-# Description:
-
+# Description
 Instant spell. Finds blocks or entities in a certain radius.
 
-# Configuration Options:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
-Owned options only; shared base options are on [[Spell Configuration]].
-
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `block-type` | The [block type](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html) to find. Overrides entity-type. | `""` | no |

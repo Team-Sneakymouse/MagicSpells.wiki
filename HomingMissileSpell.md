@@ -4,12 +4,12 @@
 spell-class: ".targeted.HomingMissileSpell"
 ```
 
-# Description:
-
+# Description
 A targeted spell that shoots a homing missile made of particles.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `homing-modifiers` | [[Modifiers]] for the missile, if the modifier checks won't pass, the missile will stop flying. | `null` | no |

@@ -94,32 +94,33 @@ For a spell effect to load successfully, it needs to have at least a defined [`p
 The effect types that have a hyperlink include special options that are specific to that effect. Click on the hyperlink to see the configuration of these options.
 
 **Types:**
-* [`armorstand`](Armorstand-Effect)
-* [`actionbartext`](Action-Bar-Text-Effect)
-* [`bossbar`](Boss-Bar-Effect)
-* [`broadcast`](Broadcast-Effect)
-* `cloud`- Creates a cloud of smoke, has the `radius` option.
-* `dragondeath` - Creates the visual of an ender dragon death.
-* `ender` - Plays the effect when an eye of ender is broken.
-* [`entity`](Entity-Effect)
-* `explosion` - Creates a small explosion.
-* [`fireworks`](Firework-Effect)
-* `itemcooldown` - Displays item cooldown (like the ender pearl cooldown) for the set `duration` on the set `item` material type.
-* [`itemspray`](Item-Spray-Effect)
-* `lightning` - Creates a lightning strike.
-* [`nova`](Nova-Effect)
-* [`particles`](Particles-Effect)
-* [`particlespersonal`](Particles-Effect) - Same as the `particles` effect, but it is only played to the player targeted by the effect's spell.
-* [`particlecloud`](Particle-Cloud-Effect)
-* `potion` - Creats a potion effect particles. Has `duration` in ticks and `color` - hex format.
-* `smoketrail` - Creates a trail of smoke. Has the `duration` and `interval` options.
-* `smokeswirl` - Creates an orbiting swirl of smoke. Has the `duration` option.
-* [`sound`](Sound-Effect)
-* [`soundpersonal`](Sound-Effect) - Same as the sound effect, but it is only played to the player targeted by the effect's spell.
-* `spawn` - Plays the effect when a spawner spawns a mob.
-* `splash` - Plays the effect when a splash potion is thrown.
-* [`title`](Title-Effect)
-* [`effectlib`](Effectlib-Effect) - Plays the effect on `position` like normal.
-* `effectlibline` - Use this when you're using `position: line`.
-* `effectlibentity` - Use this effect when you want the effect to follow the entity while playing.
-* [`fontanimation`](FontAnimation-Effect) - Use this effect to play a titlebar animation using a resource pack font.
+* [`armorstand`](Armorstand-Effect) — armor stand that rides a projectile path
+* [`actionbartext`](Action-Bar-Text-Effect) — action-bar message to caster or broadcast
+* [`bossbar`](Boss-Bar-Effect) — temporary boss bar title/progress display
+* [`broadcast`](Broadcast-Effect) — chat message to nearby players or globally
+* `cloud` — smoke cloud over a radius
+* `dragondeath` — ender dragon death explosion visual
+* `ender` — eye-of-ender break visual
+* [`entity`](Entity-Effect) — entity that rides a projectile path
+* `explosion` — small explosion visual (no block damage)
+* [`fireworks`](Firework-Effect) — firework explosion visual
+* [`fontanimation`](FontAnimation-Effect) — resource-pack font frame animation via title/subtitle/actionbar
+* `itemcooldown` — client item-cooldown overlay for a material
+* [`itemspray`](Item-Spray-Effect) — non-pickupable item drop spray
+* `lightning` — lightning strike visual
+* [`nova`](Nova-Effect) — expanding fake-block nova ring/square
+* [`particles`](Particles-Effect) — configurable particle burst
+* [`particlespersonal`](Particles-Effect) — same as `particles`, visible only to the spell’s target player
+* [`particlecloud`](Particle-Cloud-Effect) — lingering expanding particle cloud
+* `potion` — colored potion particle burst (`duration`, hex `color`)
+* `smoketrail` — smoke trail over time (`duration`, `interval`)
+* `smokeswirl` — orbiting smoke swirl (`duration`)
+* [`sound`](Sound-Effect) — play a sound at the effect location
+* [`soundpersonal`](Sound-Effect) — same as `sound`, audible only to the spell’s target player
+* `spawn` — mob-spawner spawn visual
+* `splash` — splash-potion break visual
+* [`title`](Title-Effect) — title/subtitle on screen
+* [`toast`](Toast-Effects) — advancement-style toast popup
+* [`effectlib`](Effectlib-Effect) — EffectLib effect at a normal position
+* `effectlibline` — EffectLib effect along `position: line`
+* `effectlibentity` — EffectLib effect that follows an entity

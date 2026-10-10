@@ -4,12 +4,12 @@
 spell-class: ".targeted.SummonSpell"
 ```
 
-# Description:
-
+# Description
 A targeted spell that summons a player to your location.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `max-accept-delay` | Max accept delay (in ticks). | 90 | no |

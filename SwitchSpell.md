@@ -4,12 +4,12 @@
 spell-class: ".targeted.SwitchSpell"
 ```
 
-# Description:
-
+# Description
 A targeted spell that switches you with your target.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `switch-back` | If greater than `0`, switches the caster and target back after this many ticks. | 0 | yes |

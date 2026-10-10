@@ -4,12 +4,12 @@
 spell-class: ".targeted.LevitateSpell"
 ```
 
-# Description:
-
+# Description
 A targeted spell that levitates the targeted player, following your mouse movements. Can be set to pull the target in as well.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `tick-rate` | How often to pull the target towards the player's mouse. Lower numbers can cause lag, but are more accurate and steady, while higher numbers can cause the target to be thrown around somewhat. | `5` | yes |

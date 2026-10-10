@@ -4,12 +4,12 @@
 spell-class: ".command.TomeSpell"
 ```
 
-# Description:
-
+# Description
 Writes a learnable spell into a held written book (tome). Usage while holding a written book: `/cast tome <spell> [uses]`. Reading/interacting with the tome can teach the spell and consume uses.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `consume-book` | Whether the book is consumed when learning depletes it. | false | no |

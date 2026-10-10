@@ -4,12 +4,12 @@
 spell-class: ".targeted.ShearSpell"
 ```
 
-# Description:
-
+# Description
 Targeted Spell. Shears the targeted sheep.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `wool-color` | Color of the wool. | "" | no |

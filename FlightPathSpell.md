@@ -4,14 +4,12 @@
 spell-class: ".instant.FlightPathSpell"
 ```
 
-# Description:
-
+# Description
 Instant spell. A spell that makes the player mount an entity and travels to the specified location.
 
-# Configuration Options:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
-Owned options only; shared base options are on [[Spell Configuration]].
-
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `speed` | The speed you travel at. | 1.5 | yes |

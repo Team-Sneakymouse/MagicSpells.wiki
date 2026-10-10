@@ -4,12 +4,12 @@
 spell-class: ".targeted.DisarmSpell"
 ```
 
-# Description:
-
+# Description
 Targeted spell that removes the target's held item.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `disarmable-items` | Items disarmable via this spell ([[Cast Items]] format). Omit to allow all items. | `null` | no |

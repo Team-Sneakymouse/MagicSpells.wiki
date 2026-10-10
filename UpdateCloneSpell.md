@@ -4,12 +4,12 @@
 spell-class: ".targeted.UpdateCloneSpell"
 ```
 
-# Description:
-
+# Description
 A targeted spell that updates all fake players that were spawned by the CloneSpell in an area.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `distance-x` | Maximum clone distance across the x-axis. | 1 | yes |

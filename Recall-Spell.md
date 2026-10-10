@@ -4,12 +4,12 @@
 spell-class: ".instant.RecallSpell"
 ```
 
-# Description:
-
+# Description
 An instant spell that teleports the caster to the location they marked with the Mark Spell.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `mark-spell` | The internal name (the config header key name) of the Mark Spell that this spell is associated with. | mark | no |

@@ -4,12 +4,12 @@
 spell-class: ".targeted.AgeSpell"
 ```
 
-# Description:
-
+# Description
 Targeted spell. A spell that sets the age of animals.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `age` | Age to apply. Negative values make a baby. | `0` | yes |

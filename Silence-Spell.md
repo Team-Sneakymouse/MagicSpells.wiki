@@ -4,14 +4,14 @@
 spell-class: ".targeted.SilenceSpell"
 ```
 
-# Description:
-
+# Description
 A targeted spell that takes away the target's ability to cast spells.
 
 This spell depends on the [[Spell Filter]] options.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `str-silenced` | String message sent to any player who is silenced. | "You are silenced!" | no |

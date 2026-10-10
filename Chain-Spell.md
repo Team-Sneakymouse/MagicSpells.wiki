@@ -4,12 +4,12 @@
 spell-class: ".targeted.ChainSpell"
 ```
 
-# Description:
-
+# Description
 A targeted spell that will bounce from target to target.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `bounces` | Number of times this spell should bounce. | `3` | yes |

@@ -4,12 +4,12 @@
 spell-class: ".targeted.TeleportSpell"
 ```
 
-# Description:
-
+# Description
 A targeted spell that teleports the caster to the location they're looking at.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `yaw` | The yaw to set the caster to when teleporting. Does nothing if set to `0`. | 0 | yes |

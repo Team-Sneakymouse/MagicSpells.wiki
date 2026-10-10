@@ -4,12 +4,12 @@
 spell-class: ".targeted.TelekinesisSpell"
 ```
 
-# Description:
-
+# Description
 A targeted spell that allows you to manipulate levers, pressure plates and buttons.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `check-plugins` | Check block-related plugins? | true | no |

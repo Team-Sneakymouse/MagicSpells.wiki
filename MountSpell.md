@@ -4,12 +4,12 @@
 spell-class: ".targeted.MountSpell"
 ```
 
-# Description:
+# Description
+A targeted spell that makes you ride your target.
 
-A targeted spell that makes you ride your target. 
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
-# Configuration:
-
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `duration` | Duration of the spell (in ticks). | `0` | yes |

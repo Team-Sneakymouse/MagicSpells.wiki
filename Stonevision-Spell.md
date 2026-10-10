@@ -7,22 +7,21 @@ spell-class: ".buff.StonevisionSpell"
 # Targeting:
 This spell can only be cast by/on players.
 
-# Description:
+# Description
 A buff spell that turns nearby blocks into any other block, client-side only.
 
 # [Buff Uses:](Buff-Spell#uses)
 Buff spell **Uses** increment whenever the player moves.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]] and [[Buff Spell]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `radius` | The radius that blocks get turned into the replacement material. | 4 | yes |
 | `unobfuscate` | If you are running a plugin that obfuscates ore, set this to true so the player can see the real ores. Leave false if unused to save resources. | false | no |
 | `material` | [Block](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) shown in place of `transparent-types`. | `BARRIER` | no |
 | `transparent-types` | A list of [blocks](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) to replace client-side. | null | no |
-
-Shared buff options: [[Buff Spell]]. Shared base options: [[Spell Configuration]].
 
 # Example:
 ```yml

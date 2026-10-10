@@ -4,14 +4,12 @@
 spell-class: ".instant.ext.WarpSpell"
 ```
 
-# Description:
-
+# Description
 Instant spell. Warps the caster to a CMI warp location. This spell is capable of remembering the casters offset to a nearby warp and applying them to the warp location. This means that you can use it to transport between identical copies of the same structure, and have the caster end up on the exact same spot on the target structure as where they started.
 
-# Configuration Options:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
-Owned options only; shared base options are on [[Spell Configuration]].
-
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `warp-name` | The name of the CMI warp that will be used as the target location. | null | no |

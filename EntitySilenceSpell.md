@@ -4,12 +4,12 @@
 spell-class: ".targeted.EntitySilenceSpell"
 ```
 
-# Description:
-
+# Description
 A targeted spell that toggles mob sounds.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `target-state` | Target state (`on` / `off` / `toggle`). | `toggle` | no |

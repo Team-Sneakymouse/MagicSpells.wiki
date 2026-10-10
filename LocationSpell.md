@@ -4,12 +4,12 @@
 spell-class: ".LocationSpell"
 ```
 
-# Description:
-
+# Description
 The Location Spell casts another spell at a configured location. Rather than use the caster's position or where they are looking, this spell will **always** cast at the configured location and cannot be redirected.
 
-# Configuration Options:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `location` | The location at which the spell will cast, written as `worldname,x,y,z,yaw,pitch`. | `world,0,0,0` | no |

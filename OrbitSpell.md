@@ -4,12 +4,12 @@
 spell-class: ".targeted.OrbitSpell"
 ```
 
-# Description:
-
+# Description
 A targeted spell that creates an orbit rotating around the target.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `can-hit` | [Target list](Valid-Target-List#list-based) | `null` | no |

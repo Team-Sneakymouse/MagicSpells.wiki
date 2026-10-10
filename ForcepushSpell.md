@@ -4,14 +4,12 @@
 spell-class: ".instant.ForcepushSpell"
 ```
 
-# Description:
-
+# Description
 Instant spell. Pushes away nearby entities from the caster.
 
-# Configuration Options:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
-Owned options only; shared base options are on [[Spell Configuration]].
-
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `radius` | Radius of the push. | 3 | yes |

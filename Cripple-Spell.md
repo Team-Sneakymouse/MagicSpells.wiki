@@ -4,12 +4,12 @@
 spell-class: ".targeted.CrippleSpell"
 ```
 
-# Description:
-
+# Description
 A targeted spell that prevents the target from moving. It's a potion effect spell with fewer lines and specifically for slowness effect
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `effect-strength` | Slowness potion amplifier when `use-slowness-effect` is `true`. | `5` | yes |
@@ -19,7 +19,6 @@ A targeted spell that prevents the target from moving. It's a potion effect spel
 | `apply-portal-cooldown` | Whether to set the target's portal cooldown when the new value is longer than the existing one. | `false` | no |
 | `power-affects-duration` | Whether spell power multiplies `effect-duration`. | `true` | no |
 | `power-affects-portal-cooldown` | Whether spell power multiplies `portal-cooldown-ticks`. | `true` | no |
-
 
 ## Example:
 ```yaml

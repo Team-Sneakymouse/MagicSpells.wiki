@@ -4,11 +4,10 @@
 spell-class: ".instant.BeamSpell"
 ```
 
-# Description:
-
+# Description
 Instant spell: A ranged mechanic which shoots in a line that travels instantly to its end destination.
 
-Owned options only; shared base options are on [[Spell Configuration]].
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
 # General Configuration:
 

@@ -4,14 +4,14 @@
 spell-class: ".targeted.HoldRightSpell"
 ```
 
-# Description:
-
+# Description
 Targeted spell. The `HoldRightSpell` allows for the caster to continuously cast a spell at an entity or block location while holding down right click, even despite targeting and line of sight.
 
 **Note**: For `reset-time` values under 500, targeting is not maintained and the `spell` does not continuously cast.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Type | Default Value | ConfigData |
 |---|---|---|---|---|
 | `reset-time` | Time it takes in milliseconds for the caster to be able to target another entity or location with the `spell` after releasing right click. | Integer | `250` | yes |

@@ -4,12 +4,12 @@
 spell-class: ".targeted.MagicBondSpell"
 ```
 
-# Description:
-
+# Description
 Targeted spell, creates a bond between the caster and targeted player which makes the target cast the same spells the caster does.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `duration` | Duration of the spell (in ticks). | `200` | yes |

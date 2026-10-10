@@ -4,20 +4,19 @@
 spell-class: ".buff.InvisibilitySpell"
 ```
 
-# Description:
+# Description
 A buff spell that makes the player completely invisible to all entities.
 
 # [Buff Uses:](Buff-Spell#uses)
 The buff spell doesn't have **Uses**.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]] and [[Buff Spell]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `mob-radius` | If any creature within this radius targets you, its target is cleared. | 30 | yes |
 | `prevent-pickups` | Whether the caster is stopped from picking up items while invisible. | true | no |
-
-Shared buff options: [[Buff Spell]]. Shared base options: [[Spell Configuration]].
 
 # Example:
 ```yaml

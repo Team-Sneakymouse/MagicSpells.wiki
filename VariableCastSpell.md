@@ -4,12 +4,12 @@
 spell-class: ".instant.VariableCastSpell"
 ```
 
-# Description:
-
+# Description
 Casts a spell saved to the variable's name.
 
-# Configuration:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `variable-name` | Name of the variable. | null | no |

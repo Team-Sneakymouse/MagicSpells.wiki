@@ -4,12 +4,12 @@
 spell-class: ".instant.PhaseSpell"
 ```
 
-# Description:
-
+# Description
 Targeted Spell. Phase through blocks.
 
-# Configuration Options:
+> **Shared options:** [[Spell Configuration]]. This page lists only options this type owns.
 
+# Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `phasable-blocks` | A list of [block types](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) that can be phased through. If this option is empty or left out, all blocks can be phased through. | null | no |

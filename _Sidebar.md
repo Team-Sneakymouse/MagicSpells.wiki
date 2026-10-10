@@ -10,6 +10,9 @@
 
 # Spell Configuration:
 * [[Agent Guide]]
+* [[Spell Cookbook]]
+* [[Spell Anti-Patterns]]
+* [[Wiki Conventions]]
 * [[Spell Configuration]]
 * [[No Magic Zones]]
 * [[Spell List]]
@@ -17,6 +20,7 @@
 * [[Cast arguments]]
 * [[Expression]]
 * [[Modifiers]]
+* [[Modifier Condition List]]
 * [[Spell Effects]]
 * [[Variables]]
 * [[Magic Items]]
