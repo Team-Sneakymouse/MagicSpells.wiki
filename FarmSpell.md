@@ -23,7 +23,7 @@ Targeted Spell. Make crops grow around the target location.
 | `grow-potatoes` | Whether the spell grows potatoes. | `true` | no |
 | `grow-beetroot` | Whether the spell grows beetroot. | `false` | no |
 | `grow-pitcher-plants` | Whether the spell grows pitcher plants. | `true` | no |
-| `power-affects-radius` | Whether spell power multiplies `radius`. | `true` | no |
+| `power-affects-radius` | Whether spell power multiplies `radius`. | `true` | yes |
 | `resolve-growth-per-crop` | Resolve `growth` per crop instead of once per cast. | `false` | no |
 
 # Spell Default:

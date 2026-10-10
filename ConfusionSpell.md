@@ -13,7 +13,7 @@ Instant spell. Causes nearby monsters to attack each other.
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `radius` | The radius of the spell. | 10 | yes |
-| `power-affects-radius` | Whether spell power scales the radius. | true | no |
+| `power-affects-radius` | Whether spell power scales the radius. | true | yes |
 
 # Example:
 

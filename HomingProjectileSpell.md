@@ -23,7 +23,7 @@ A targeted spell that shoots a homing missile made of a projectile.
 | `hit-radius` | How far from the center of the missile to look for entities to hit. | `2` | yes |
 | `vertical-hit-radius` | How far vertically from the center of the missile to look for entities to hit. | `2` | yes |
 | `stop-on-modifier-fail` | Whether the missile should disappear if `homing-modifiers` will fail | `true` | no |
-| `power-affects-velocity` | Whether spell power multiplies velocity. | `true` | no |
+| `power-affects-velocity` | Whether spell power multiplies velocity. | `true` | yes |
 | `max-duration` | The maximum duration this missile is allowed to exist. (in seconds) | `10` | yes |
 | `spell` | The default [sub-spell](Spell-chaining#sub-spells) to cast on hit. Must be a targeted spell that can hit the ground or an entity, depending on how the options above are set up. | "" | no |
 | `spell-on-hit-air` | [Sub-spell](Spell-chaining#sub-spells) to cast when it reaches max distance. Must be a targeted spell that can hit the ground or an entity, depending on how the options above are set up. (requires `spell-interval`) | "" | no |

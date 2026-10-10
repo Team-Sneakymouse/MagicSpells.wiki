@@ -18,7 +18,7 @@ be casted on entities through the use of other targeted spells.
 | `speed` | The speed of the velocity. | Double | 40 | yes |
 | `cancel-damage` | Defines if the velocity change should cause fall damage. | Boolean | true | no |
 | `add-velocity-instead` | Whether the velocity should be added instead of set. | Boolean | false | no |
-| `power-affects-speed` | Whether spell power multiplies the speed. | Boolean | true | no |
+| `power-affects-speed` | Whether spell power multiplies the speed. | Boolean | true | yes |
 
 # Example:
 

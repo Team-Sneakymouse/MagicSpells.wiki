@@ -19,7 +19,7 @@ Buff spell **Uses** increment whenever the entity resists a spell.
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `multiplier` | Multiplier applied to matching damage. Values below 1 reduce damage. | 0.5 | yes |
-| `power-affects-multiplier` | Whether spell power affects the multiplier. | true | no |
+| `power-affects-multiplier` | Whether spell power affects the multiplier. | true | yes |
 | `normal-damage-types` | List of [damage causes](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html) to resist. | null | no |
 | `spell-damage-types` | List of custom spell damage types to resist. | null | no |
 

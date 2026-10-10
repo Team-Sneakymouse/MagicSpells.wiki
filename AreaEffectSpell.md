@@ -18,13 +18,13 @@ The 'Area of Effect' spell is used for converting or applying, all spells listed
 | `horizontal-cone` | If greater than `0`, excludes targets whose horizontal angle from the AOE facing exceeds this value (degrees). | Double | `0` | yes |
 | `vertical-radius` | Vertical hit radius for the AOE. | Double | `5` | yes |
 | `horizontal-radius` | Horizontal hit radius for the AOE. | Double | `10` | yes |
-| `point-blank` | If `true`, AOE center is the caster's location. If `false`, center is the targeted block. | Boolean | `true` | no |
-| `circle-shape` | Whether the horizontal radius of the AOE should be circular. | Boolean | `false` | no |
-| `use-proximity` | Select targets by proximity. Only useful with `max-targets`. | Boolean | `false` | no |
-| `pass-targeting` | If `true`, the spell's can-target list is passed down to targeted entity spells in `spells` when casting. | Boolean | `true` | no |
-| `fail-if-no-targets` | If `false`, missing targets still counts as a successful cast for effects. | Boolean | `true` | no |
-| `reverse-proximity` | If `use-proximity` is enabled, prefer farther targets instead of nearer ones. | Boolean | `false` | no |
-| `spell-source-in-center` | If `point-blank` is `false` and this is `true`, sub-spells use the AOE center as their source. | Boolean | `false` | no |
+| `point-blank` | If `true`, AOE center is the caster's location. If `false`, center is the targeted block. | Boolean | `true` | yes |
+| `circle-shape` | Whether the horizontal radius of the AOE should be circular. | Boolean | `false` | yes |
+| `use-proximity` | Select targets by proximity. Only useful with `max-targets`. | Boolean | `false` | yes |
+| `pass-targeting` | If `true`, the spell's can-target list is passed down to targeted entity spells in `spells` when casting. | Boolean | `true` | yes |
+| `fail-if-no-targets` | If `false`, missing targets still counts as a successful cast for effects. | Boolean | `true` | yes |
+| `reverse-proximity` | If `use-proximity` is enabled, prefer farther targets instead of nearer ones. | Boolean | `false` | yes |
+| `spell-source-in-center` | If `point-blank` is `false` and this is `true`, sub-spells use the AOE center as their source. | Boolean | `false` | yes |
 
 # Examples:
 ```yaml

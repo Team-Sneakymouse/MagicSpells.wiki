@@ -17,7 +17,7 @@ A targeted spell that stuns the target both from moving and looking around.
 | `stun-body` | Whether the stun should freeze the target's body movement. | true | no |
 | `stun-monitor` | Whether the stun should freeze the target's look/monitor movement. | true | no |
 | `use-target-location` | If true, the target is held at the location where they were targeted; if false, at the location they moved from. | true | no |
-| `power-affects-duration` | Whether spell power affects duration. | true | no |
+| `power-affects-duration` | Whether spell power affects duration. | true | yes |
 
 # Example:
 

@@ -26,9 +26,9 @@ A spell used to create walls.
 | `always-on-ground` | Whether the wall should always be spawned at the ground. | false | no |
 | `prevent-breaking` | Whether the wall is unable to break. | false | no |
 | `check-plugins-per-block` | Whether it should check world-related plugins per block. Defaults to the same value as `check-plugins`. | same as `check-plugins` | no |
-| `power-affects-wall-width` | Whether spell power multiplies wall width. | true | no |
-| `power-affects-wall-height` | Whether spell power multiplies wall height. | true | no |
-| `power-affects-wall-duration` | Whether spell power multiplies wall duration. | true | no |
+| `power-affects-wall-width` | Whether spell power multiplies wall width. | true | yes |
+| `power-affects-wall-height` | Whether spell power multiplies wall height. | true | yes |
+| `power-affects-wall-duration` | Whether spell power multiplies wall duration. | true | yes |
 
 # Example:
 

@@ -20,8 +20,8 @@ A buff spell that changes cooldown and cast times.
 |---|---|---|---|
 | `cast-time-mod-amt` | As a percentage, the amount to change the cast time. A negative number reduces the cast time, while a positive number will increase it. | -25 | yes |
 | `cooldown-mod-amt` | The amount to change the cooldown by, as a percentage. A negative number reduces the cooldown, while a positive number will increase it. | -25 | yes |
-| `power-affects-cast-time-mod-amt` | Whether spell power affects `cast-time-mod-amt`. | true | no |
-| `power-affects-cooldown-mod-amt` | Whether spell power affects `cooldown-mod-amt`. | true | no |
+| `power-affects-cast-time-mod-amt` | Whether spell power affects `cast-time-mod-amt`. | true | yes |
+| `power-affects-cooldown-mod-amt` | Whether spell power affects `cooldown-mod-amt`. | true | yes |
 
 This spell supports [[Spell Filter]] options (loaded via `getConfigSpellFilter()`).
 

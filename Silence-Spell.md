@@ -21,7 +21,7 @@ This spell depends on the [[Spell Filter]] options.
 | `prevent-commands` | Whether to stop the target from using commands. | false | no |
 | `notify-helper-spells` | Whether denied helper-spell casts should notify the silenced player with `str-silenced`. | false | no |
 | `notify-passive-spells` | Whether denied passive-spell casts should notify the silenced player with `str-silenced`. | false | no |
-| `power-affects-duration` | Whether spell power affects duration. | true | no |
+| `power-affects-duration` | Whether spell power affects duration. | true | yes |
 | `spell-on-denied-cast` | [Sub-spell](Spell-chaining#sub-spells) to cast whenever the target's spell was silenced. | "" | no |
 | `spell-on-denied-chat` | [Sub-spell](Spell-chaining#sub-spells) to cast whenever the target's chat was silenced. | "" | no |
 | `spell-on-denied-command` | [Sub-spell](Spell-chaining#sub-spells) to cast whenever the target's command was silenced. | "" | no |

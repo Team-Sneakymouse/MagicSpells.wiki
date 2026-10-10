@@ -38,7 +38,7 @@ Capable of searching for blocks within a certain radius and casting spells on th
 | `point-blank` | When true, the caster's location is targeted instead. | Boolean | `false` | no |
 | `block-coords` | The blocks scanned when casting the spell are reached by applying an offset to the origin location of the spell. When `block-coords: true`, the origin's coordinates are modified to be block coordinates, eliminating the fractional component of the coordinates. | Boolean | `false` | no |
 | `fail-if-not-found` | If `true`, the cast fails when no matching blocks are found. | Boolean | `true` | no |
-| `power-affects-radius` | Whether spell power multiplies the scan radii. | Boolean | `true` | no |
-| `power-affects-max-blocks` | Whether spell power multiplies `max-blocks`. | Boolean | `true` | no |
+| `power-affects-radius` | Whether spell power multiplies the scan radii. | Boolean | `true` | yes |
+| `power-affects-max-blocks` | Whether spell power multiplies `max-blocks`. | Boolean | `true` | yes |
 | `blocks` | When defined, any blocks scanned must match at least one of the block data specified. | [Block data](Other-Data-Types#block-data) String List | `null` | no |
 | `denied-blocks` | When defined, any blocks scanned must not match any of the block data specified. | [Block data](Other-Data-Types#block-data) String List | `null` | no |

@@ -18,7 +18,7 @@ For undoing an entire PasteSpell cast at once (not a location radius), use [[Und
 |---|---|---|---|
 | `radius` | Radius of the spell. | 10 | yes |
 | `point-blank` | Should the spell search for changed blocks at the caster's location? | true | no |
-| `power-affects-radius` | Should the radius be affected by the spell's power? | true | no |
+| `power-affects-radius` | Should the radius be affected by the spell's power? | true | yes |
 | `apply-physics` | Should a block update be forced when the change is undone? | true | no |
 | `spells` | Internal names of spells whose temporary changes to undo. If omitted or empty, all Altered Block Manager changes in the radius are undone. | null | no |
 

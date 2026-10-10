@@ -24,8 +24,8 @@ Items outside the selection receive no pickup-delay, gravity, movement, teleport
 | `teleport-items` | Whether to teleport the items to you or not (ignores velocity). | false | no |
 | `force-pickup` | Whether to force the pickup of the items or not. | false | no |
 | `remove-item-gravity` | Whether to remove gravity from items or not. | false | no |
-| `power-affects-radius` | Whether spell power scales the radius. | true | no |
-| `power-affects-velocity` | Whether spell power scales velocity. | true | no |
+| `power-affects-radius` | Whether spell power scales the radius. | true | yes |
+| `power-affects-velocity` | Whether spell power scales velocity. | true | yes |
 | `resolve-velocity-per-item` | Whether velocity ConfigData is resolved once per item rather than once per cast. | false | no |
 
 # Example:

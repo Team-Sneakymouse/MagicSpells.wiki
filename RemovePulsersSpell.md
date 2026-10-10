@@ -14,7 +14,7 @@ A targeted spell that removes pulsers near a targeted location.
 |---|---|---|---|
 | `radius` | Radius of the spell. | 10 | yes |
 | `point-blank` | Should the spell search for Pulsers at the caster's location? | true | no |
-| `power-affects-radius` | Should the radius be affected by the spell's power? | true | no |
+| `power-affects-radius` | Should the radius be affected by the spell's power? | true | yes |
 | `owned-pulsers-only` | Should the spell only affect the caster's own pulsers? | false | no |
 | `pulser-spells` | Internal names of the pulser spells. If left blank, it will affect all PulserSpells. | null | no |
 

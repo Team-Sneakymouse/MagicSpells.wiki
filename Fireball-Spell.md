@@ -16,18 +16,18 @@ A targeted spell that launches a fireball from the player.
 | `damage-multiplier` | How much damage the fireball should do. Not a set number, actual amount of damage scales exponentially with the number. | `0` | yes |
 | `no-explosion-damage` | How much damage to do if the explosion has been disabled. | `5` | yes |
 | `no-explosion-damage-range` | The area to deal the damage of the no-explosion-damage option. | `3` | yes |
-| `no-fire` | Whether the fireball should cause fires where it hits. | `true` | no |
-| `no-explosion` | Whether the fireball should cause an explosion where it hits. | `true` | no |
-| `check-plugins` | Whether the spell should check damage related plugins. | `true` | no |
-| `small-fireball` | If true, will use a blaze fireball instead of a ghast fireball. | `false` | no |
-| `gravity` | Whether or not to apply gravity to the fireball. | `false` | no |
-| `no-explosion-effect` | Whether to completely disable the resulting explosion from the fireball. | `true` | no |
-| `require-entity-target` | Whether or not to require a target. | `false` | no |
-| `do-offset-targeting-corrections` | Whether to correct the targeting when using offset. | `true` | no |
-| `power-affects-damage-multiplier` | Whether spell power multiplies `damage-multiplier`. | `true` | no |
-| `power-affects-no-explosion-damage` | Whether spell power multiplies `no-explosion-damage`. | `true` | no |
-| `use-relative-cast-location-offset` | Whether or not to use relative cast position. | `false` | no |
-| `use-absolute-cast-location-offset` | Whether or not to use absolute cast position. | `false` | no |
+| `no-fire` | Whether the fireball should cause fires where it hits. | `true` | yes |
+| `no-explosion` | Whether the fireball should cause an explosion where it hits. | `true` | yes |
+| `check-plugins` | Whether the spell should check damage related plugins. | `true` | yes |
+| `small-fireball` | If true, will use a blaze fireball instead of a ghast fireball. | `false` | yes |
+| `gravity` | Whether or not to apply gravity to the fireball. | `false` | yes |
+| `no-explosion-effect` | Whether to completely disable the resulting explosion from the fireball. | `true` | yes |
+| `require-entity-target` | Whether or not to require a target. | `false` | yes |
+| `do-offset-targeting-corrections` | Whether to correct the targeting when using offset. | `true` | yes |
+| `power-affects-damage-multiplier` | Whether spell power multiplies `damage-multiplier`. | `true` | yes |
+| `power-affects-no-explosion-damage` | Whether spell power multiplies `no-explosion-damage`. | `true` | yes |
+| `use-relative-cast-location-offset` | Whether or not to use relative cast position. | `false` | yes |
+| `use-absolute-cast-location-offset` | Whether or not to use absolute cast position. | `false` | yes |
 | `relative-cast-position-offset` | The offset of the fireball relative to the caster. | `0,0,0` | no |
 | `absolute-cast-position-offset` | The offset to use from the caster(?). | `0,0,0` | no |
 

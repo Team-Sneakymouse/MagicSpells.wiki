@@ -19,7 +19,7 @@ Buff spell **Uses** increment whenever a spell is cast with the buff active.
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `multiplier` | A number to multiply spell costs by. If you want to reduce spell costs, this number should be less than 1. | 0.5 | yes |
-| `power-affects-multiplier` | Whether spell power affects the multiplier. | true | no |
+| `power-affects-multiplier` | Whether spell power affects the multiplier. | true | yes |
 
 This spell supports [[Spell Filter]] options (loaded via `getConfigSpellFilter()`).
 

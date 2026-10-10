@@ -16,7 +16,7 @@ Targeted Spell that heals the target.
 | `heal-percent` | Defines the percentage of health to heal. | `0` | yes |
 | `check-plugins` | Defines if the spell should emit events for other plugins to check. | `true` | no |
 | `cancel-if-full` | Defines if the spell should heal even if full health. | `true` | no |
-| `power-affects-heal-amount` | Whether spell power multiplies `heal-amount`. | `true` | no |
+| `power-affects-heal-amount` | Whether spell power multiplies `heal-amount`. | `true` | yes |
 | `str-max-health` | Defines a message to be sent if the target is at max health. | %t is already at max health. | no |
 
 # Example:

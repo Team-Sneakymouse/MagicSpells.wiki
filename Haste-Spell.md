@@ -25,7 +25,7 @@ Buff spell **Uses** increment whenever the player activates sprint.
 | `acceleration-increase` | Speed increase per acceleration. | 0 | yes |
 | `acceleration-interval` | Interval before each acceleration, in ticks. | 0 | yes |
 | `hidden` | Whether the potion effect particles are hidden. | false | no |
-| `power-affects-strength` | Whether spell power affects effect strength. | true | no |
+| `power-affects-strength` | Whether spell power affects effect strength. | true | yes |
 
 > This is **HasteSpell** (sprint speed). For cast-time/cooldown haste see [[Spell-Haste-Spell]].
 

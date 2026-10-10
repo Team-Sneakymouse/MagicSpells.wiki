@@ -19,7 +19,7 @@ A targeted spell that causes a knockback effect at the targeted location.
 | `max-vertical-force` | The maximum vertical velocity a target can get from this spell. | `20` | yes |
 | `add-y-force-instead` | If true, adds `additional-vertical-force` to vertical velocity instead of replacing it. | `false` | no |
 | `call-target-events` | Whether the spell should call target events. | `true` | no |
-| `power-affects-force` | Whether spell power multiplies force. | `true` | no |
+| `power-affects-force` | Whether spell power multiplies force. | `true` | yes |
 | `add-velocity-instead` | Change the target's velocity in a similar fashion to how they'd be knocked back, rather than just knocking them away. | `false` | no |
 
 # Example:

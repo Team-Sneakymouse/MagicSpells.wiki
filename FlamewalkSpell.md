@@ -22,7 +22,7 @@ Buff spell **Uses** increment on `tick-interval`.
 | `fire-ticks` | How long the fire should last, in ticks. | 80 | yes |
 | `tick-interval` | How often to set new fires, in ticks. | 100 | no |
 | `check-plugins` | Whether to check other plugins before setting entities on fire. | true | no |
-| `power-affects-fire-ticks` | Whether spell power affects fire ticks. | true | no |
+| `power-affects-fire-ticks` | Whether spell power affects fire ticks. | true | yes |
 
 # Example:
 ```yaml

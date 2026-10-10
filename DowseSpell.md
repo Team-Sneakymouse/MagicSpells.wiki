@@ -18,7 +18,7 @@ Instant spell. Finds blocks or entities in a certain radius.
 | `radius` | The search radius. | 4 | yes |
 | `set-compass` | Whether to set the compass target to the found block/entity. | true | no |
 | `rotate-player` | Whether to rotate the player to face the found block/entity. | true | no |
-| `power-affects-radius` | Whether spell power scales the radius. | true | no |
+| `power-affects-radius` | Whether spell power scales the radius. | true | yes |
 
 # Examples:
 

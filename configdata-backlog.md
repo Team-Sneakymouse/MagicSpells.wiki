@@ -15,10 +15,10 @@ High-traffic chain building blocks (Dummy / Multi / Passive / Conjure / …).
 | `.buff.DummySpell` | [DummySpell.md](DummySpell.md) | 1 | 0 | 0.0 | `require-entity-target` |
 | `.MultiSpell` | [MultiSpell.md](MultiSpell.md) | 6 | 0 | 0.0 | `can-cast-by-command`, `can-cast-with-item`, `cast-random-spell-instead`, `enable-custom-spell-cast-chance`, `enable-individual-chances`, `spells` |
 | `.PassiveSpell` | [Passive-Spell.md](Passive-Spell.md) | 14 | 5 | 35.7 | `can-trigger`, `cancel-default-action`, `cancel-default-action-when-cast-fails`, `cast-without-target`, `ignore-cancelled`, `require-cancelled-event`, `send-failure-messages`, `spells`, … (+1) |
-| `.instant.ConjureSpell` | [ConjureSpell.md](ConjureSpell.md) | 26 | 4 | 15.4 | `add-to-bag-of-holding`, `add-to-ender-chest`, `add-to-inventory`, `auto-equip`, `calculate-drops-individually`, `delay`, `drop-if-inventory-full`, `expiration`, … (+14) |
+| `.instant.ConjureSpell` | [ConjureSpell.md](ConjureSpell.md) | 26 | 17 | 65.4 | `auto-equip`, `calculate-drops-individually`, `force-update-inventory`, `gravity`, `ignore-max-stack-size`, `safe-enchants`, `save-conjurer-name`, `soulbound`, … (+1) |
 | `.ExternalCommandSpell` | [External-Command-Spell.md](External-Command-Spell.md) | 15 | 2 | 13.3 | `block-chat-output`, `command-delay`, `command-to-block`, `do-variable-replacement`, `execute-as-target-instead`, `execute-on-console-instead`, `require-player-target`, `str-blocked-output`, … (+5) |
-| `.targeted.AreaEffectSpell` | [AreaEffectSpell.md](AreaEffectSpell.md) | 13 | 5 | 38.5 | `circle-shape`, `fail-if-no-targets`, `pass-targeting`, `point-blank`, `reverse-proximity`, `spell-source-in-center`, `spells`, `use-proximity` |
-| `.TargetedMultiSpell` | [TargetedMultiSpell.md](TargetedMultiSpell.md) | 7 | 1 | 14.3 | `cast-random-spell-instead`, `pass-targeting`, `point-blank`, `require-entity-target`, `spells`, `stop-on-fail` |
+| `.targeted.AreaEffectSpell` | [AreaEffectSpell.md](AreaEffectSpell.md) | 13 | 12 | 92.3 | `spells` |
+| `.TargetedMultiSpell` | [TargetedMultiSpell.md](TargetedMultiSpell.md) | 7 | 6 | 85.7 | `spells` |
 | `.MenuSpell` | [Menu-Spell.md](Menu-Spell.md) | 31 | 5 | 16.1 | `auto-arrange`, `bypass-normal-cast`, `delay`, `filler`, `items`, `min-rows`, `modifiers`, `next-page-item`, … (+18) |
 
 ## Other spells below 25% ConfigData (≥3 owned options)
@@ -60,12 +60,12 @@ High-traffic chain building blocks (Dummy / Multi / Passive / Conjure / …).
 | `.instant.ext.WarpSpell` | [WarpSpell.md](WarpSpell.md) | 3 | 0 | 0.0 |
 | `.targeted.RegrowSpell` | [RegrowSpell.md](RegrowSpell.md) | 3 | 0 | 0.0 |
 | `.buff.MinionSpell` | [Minion-Spell.md](Minion-Spell.md) | 31 | 1 | 3.2 |
-| `.targeted.SilenceSpell` | [Silence-Spell.md](Silence-Spell.md) | 11 | 1 | 9.1 |
 | `.instant.SteedSpell` | [Steed-Spell.md](Steed-Spell.md) | 10 | 1 | 10.0 |
 | `.targeted.MaterializeSpell` | [Materialize-Spell.md](Materialize-Spell.md) | 16 | 2 | 12.5 |
 | `.instant.ConjureBookSpell` | [ConjureBookSpell.md](ConjureBookSpell.md) | 8 | 1 | 12.5 |
 | `.instant.RecallSpell` | [Recall-Spell.md](Recall-Spell.md) | 8 | 1 | 12.5 |
-| … | 20 more | | | |
+| `.targeted.BuildSpell` | [Build-Spell.md](Build-Spell.md) | 7 | 1 | 14.3 |
+| … | 12 more | | | |
 
 ## Opening issues (optional)
 

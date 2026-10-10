@@ -24,8 +24,8 @@ A targeted spell that shoots a large number of arrows at a targeted block.
 | `gravity` | Whether to apply gravity to the arrows. | true | no |
 | `critical` | Should the arrow have a critical effect? | false | no |
 | `no-target` | Whether to require a target for the spell. | false | no |
-| `power-affects-speed` | Whether power should affect the speed the arrows fly at. | false | no |
-| `power-affects-arrow-count` | Whether power should affect how many arrows get fired. | true | no |
+| `power-affects-speed` | Whether power should affect the speed the arrows fly at. | false | yes |
+| `power-affects-arrow-count` | Whether power should affect how many arrows get fired. | true | yes |
 | `add-pitch` | How much extra pitch should be added to the fired arrows. | 0 | no |
 
 # Example:

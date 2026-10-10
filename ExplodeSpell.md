@@ -21,8 +21,8 @@ Targeted Spell. Creates an explosion at the targeted location.
 | `prevent-block-damage` | Whether blocks take explosion damage. | `false` | no |
 | `prevent-player-damage` | Whether players take explosion damage. | `false` | no |
 | `prevent-animal-damage` | Whether animals take explosion damage. | `false` | no |
-| `power-affects-explosion-size` | Whether spell power multiplies `explosion-size`. | `true` | no |
-| `power-affects-damage-multiplier` | Whether spell power multiplies `damage-multiplier`. | `true` | no |
+| `power-affects-explosion-size` | Whether spell power multiplies `explosion-size`. | `true` | yes |
+| `power-affects-damage-multiplier` | Whether spell power multiplies `damage-multiplier`. | `true` | yes |
 
 # Spell Default:
 

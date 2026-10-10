@@ -13,7 +13,7 @@ An instant spell that kills all monsters and animals around you.
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `radius` | Radius of the spell. | 15 | yes |
-| `power-affects-radius` | Whether spell power multiplies the radius. | true | no |
+| `power-affects-radius` | Whether spell power multiplies the radius. | true | yes |
 | `entities` | Entity type list. If null or empty, any living entity in range (subject to the spell's target list) can be purged. | null | no |
 
 # Example:

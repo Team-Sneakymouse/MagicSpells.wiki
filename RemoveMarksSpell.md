@@ -14,7 +14,7 @@ A targeted spell that removes marks near a targeted location.
 |---|---|---|---|
 | `radius` | Radius of the spell. | 10 | yes |
 | `point-blank` | Should the spell search for marks at the caster's location? | false | no |
-| `power-affects-radius` | Should the radius be affected by the spell's power? | true | no |
+| `power-affects-radius` | Should the radius be affected by the spell's power? | true | yes |
 | `mark-spell` | Internal name of the mark spell. | "" | no |
 
 # Example:

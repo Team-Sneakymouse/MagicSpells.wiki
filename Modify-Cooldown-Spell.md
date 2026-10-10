@@ -15,8 +15,8 @@ A targeted spell that changes the cooldown of specified spells.
 |---|---|---|---|
 | `seconds` | Amount of seconds to remove from cooldowns. This applies before the multiplier is used. | `1` | yes |
 | `multiplier` | A number to multiply the cooldown by. Accepts decimal inputs. Applied after the seconds have been removed from the cooldown. | `1` | yes |
-| `power-affects-seconds` | Whether spell power multiplies `seconds`. | `true` | no |
-| `power-affects-multiplier` | Whether spell power multiplies `multiplier`. | `true` | no |
+| `power-affects-seconds` | Whether spell power multiplies `seconds`. | `true` | yes |
+| `power-affects-multiplier` | Whether spell power multiplies `multiplier`. | `true` | yes |
 
 This spell uses [[Spell Filter]] options (`spells`, `denied-spells`, `spell-tags`, `denied-spell-tags`).
 

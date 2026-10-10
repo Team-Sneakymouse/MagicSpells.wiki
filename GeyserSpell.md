@@ -18,7 +18,7 @@ Targeted spell. Create a block geyser that shoots your enemy into the air.
 | `animation-speed` | The animated speed of the geyser. | `2` | yes |
 | `ignore-armor` | Should the spell's damage ignore armor? | `false` | no |
 | `check-plugins` | Should the spell check damage-related plugins? | `true` | no |
-| `power-affects-damage` | Whether spell power multiplies damage. | `true` | no |
+| `power-affects-damage` | Whether spell power multiplies damage. | `true` | yes |
 | `avoid-damage-modification` | Should the spell avoid damage modification? | `false` | no |
 | `geyser-type` | [Block data](Other-Data-Types#block-data) | water | yes |
 

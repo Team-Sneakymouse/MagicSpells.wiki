@@ -15,11 +15,11 @@ Damage spell that deals direct damage to the target.
 | `spell-damage-type` | This is a custom damage type which can be used together with the resist spell. It's very optional. | String | "" | no |
 | `damage-type` | Defines the [damage cause](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html) of this spell. | String | `MAGIC` | no |
 | `damage` | How much damage should be dealt to. | Double | `4` | yes |
-| `ignore-armor` | Whether or not the spell should ignore armor that the target is wearing, ignores resistance as well. | Boolean | `false` | no |
-| `check-plugins` | Checks if plugins are enabled for certain things. | Boolean | `true` | no |
-| `power-affects-damage` | Whether spell power multiplies damage. | Boolean | `true` | no |
-| `avoid-damage-modification` | Defines if the spell should avoid damage modification. | Boolean | `true` | no |
-| `try-avoiding-anticheat-plugins` | Bypasses Anti-Cheat if necessary. | Boolean | `false` | no |
+| `ignore-armor` | Whether or not the spell should ignore armor that the target is wearing, ignores resistance as well. | Boolean | `false` | yes |
+| `check-plugins` | Checks if plugins are enabled for certain things. | Boolean | `true` | yes |
+| `power-affects-damage` | Whether spell power multiplies damage. | Boolean | `true` | yes |
+| `avoid-damage-modification` | Defines if the spell should avoid damage modification. | Boolean | `true` | yes |
+| `try-avoiding-anticheat-plugins` | Bypasses Anti-Cheat if necessary. | Boolean | `false` | yes |
 
 # Example:
 

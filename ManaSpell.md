@@ -13,7 +13,7 @@ Instant spell. A spell that restores mana.
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `mana` | How much mana to restore. Negative value takes mana instead. | 25 | yes |
-| `power-affects-mana` | Whether spell power multiplies the mana amount. | true | no |
+| `power-affects-mana` | Whether spell power multiplies the mana amount. | true | yes |
 
 # Example:
 

@@ -18,7 +18,7 @@ Summon a carpet at the targeted block. When the carpet is temporary (`duration` 
 | `touch-check-interval` | How often to check for players touching the carpet (in ticks). | `3` | no |
 | `circle` | Whether the carpet forms a circle. | `false` | no |
 | `remove-on-touch` | Whether carpet blocks disappear when touched. | `true` | no |
-| `power-affects-radius` | Whether spell power multiplies `radius`. | `true` | no |
+| `power-affects-radius` | Whether spell power multiplies `radius`. | `true` | yes |
 | `spell-on-touch` | [Sub-spell](Spell-chaining#sub-spells) to cast when someone touches the carpet. | `""` | no |
 
 # Example:

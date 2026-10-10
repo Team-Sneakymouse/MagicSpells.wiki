@@ -16,7 +16,7 @@ Instant spell. Pushes away nearby entities from the caster.
 | `pushback-force` | Force of the push. | 30 | yes |
 | `additional-vertical-force` | Additional vertical force of the push. | 15 | yes |
 | `max-vertical-force` | Max vertical force of the push. | 20 | yes |
-| `power-affects-force` | Whether spell power scales the force. | true | no |
+| `power-affects-force` | Whether spell power scales the force. | true | yes |
 | `add-velocity-instead` | Whether the spell should add velocity instead of setting it. | false | no |
 
 # Example:

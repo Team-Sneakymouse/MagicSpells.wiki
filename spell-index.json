@@ -3,14 +3,14 @@
   "coverage": {
     "spells": 198,
     "optionsTotal": 1576,
-    "optionsConfigDataYes": 480,
-    "optionsConfigDataNo": 1096,
-    "pctConfigDataYes": 30.5,
+    "optionsConfigDataYes": 580,
+    "optionsConfigDataNo": 996,
+    "pctConfigDataYes": 36.8,
     "byCategory": {
       "buff": {
         "options": 130,
-        "configDataYes": 37,
-        "pct": 28.5
+        "configDataYes": 43,
+        "pct": 33.1
       },
       "command": {
         "options": 115,
@@ -19,18 +19,18 @@
       },
       "general": {
         "options": 156,
-        "configDataYes": 21,
-        "pct": 13.5
+        "configDataYes": 26,
+        "pct": 16.7
       },
       "instant": {
         "options": 386,
-        "configDataYes": 160,
-        "pct": 41.5
+        "configDataYes": 185,
+        "pct": 47.9
       },
       "targeted": {
         "options": 789,
-        "configDataYes": 262,
-        "pct": 33.2
+        "configDataYes": 326,
+        "pct": 41.3
       }
     }
   },
@@ -820,22 +820,22 @@
       "options": [
         {
           "key": "cast-random-spell-instead",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "pass-targeting",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "point-blank",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "require-entity-target",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
@@ -845,7 +845,7 @@
         },
         {
           "key": "stop-on-fail",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
@@ -1059,7 +1059,7 @@
         },
         {
           "key": "power-affects-multiplier",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         }
       ],
@@ -1169,7 +1169,7 @@
         },
         {
           "key": "power-affects-fire-ticks",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
@@ -1277,7 +1277,7 @@
         },
         {
           "key": "power-affects-strength",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         }
       ],
@@ -1677,7 +1677,7 @@
         },
         {
           "key": "power-affects-multiplier",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
@@ -1750,12 +1750,12 @@
         },
         {
           "key": "power-affects-cast-time-mod-amt",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "power-affects-cooldown-mod-amt",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         }
       ],
@@ -3023,7 +3023,7 @@
       "options": [
         {
           "key": "power-affects-radius",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
@@ -3141,17 +3141,17 @@
       "options": [
         {
           "key": "add-to-bag-of-holding",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "add-to-ender-chest",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "add-to-inventory",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
@@ -3171,12 +3171,12 @@
         },
         {
           "key": "delay",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "drop-if-inventory-full",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
@@ -3186,7 +3186,7 @@
         },
         {
           "key": "expiration",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
@@ -3211,7 +3211,7 @@
         },
         {
           "key": "offhand",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
@@ -3221,32 +3221,32 @@
         },
         {
           "key": "pickup-delay",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "power-affects-chance",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "power-affects-quantity",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "preferred-slot",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "random-velocity",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "required-slot",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
@@ -3302,7 +3302,7 @@
         },
         {
           "key": "power-affects-radius",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
@@ -3462,7 +3462,7 @@
         },
         {
           "key": "power-affects-force",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
@@ -3732,12 +3732,12 @@
         },
         {
           "key": "power-affects-radius",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "power-affects-velocity",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
@@ -3783,7 +3783,7 @@
         },
         {
           "key": "power-affects-mana",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         }
       ],
@@ -4186,7 +4186,7 @@
         },
         {
           "key": "power-affects-max-distance",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
@@ -4474,7 +4474,7 @@
         },
         {
           "key": "power-affects-radius",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
@@ -4940,7 +4940,7 @@
         },
         {
           "key": "power-affects-speed",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
@@ -4981,17 +4981,17 @@
         },
         {
           "key": "power-affects-wall-duration",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "power-affects-wall-height",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "power-affects-wall-width",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
@@ -5109,7 +5109,7 @@
       "options": [
         {
           "key": "circle-shape",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
@@ -5119,7 +5119,7 @@
         },
         {
           "key": "fail-if-no-targets",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
@@ -5139,22 +5139,22 @@
         },
         {
           "key": "pass-targeting",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "point-blank",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "reverse-proximity",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "spell-source-in-center",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
@@ -5164,7 +5164,7 @@
         },
         {
           "key": "use-proximity",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
@@ -5245,12 +5245,12 @@
         },
         {
           "key": "power-affects-max-blocks",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "power-affects-radius",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
@@ -5470,7 +5470,7 @@
         },
         {
           "key": "power-affects-radius",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
@@ -5621,7 +5621,7 @@
       "options": [
         {
           "key": "check-plugins",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
@@ -5636,17 +5636,17 @@
         },
         {
           "key": "power-affects-fire-tick-damage",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "power-affects-fire-ticks",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "prevent-immunity",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         }
       ],
@@ -5759,12 +5759,12 @@
         },
         {
           "key": "power-affects-duration",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "power-affects-portal-cooldown",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
@@ -5964,12 +5964,12 @@
       "options": [
         {
           "key": "avoid-damage-modification",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "check-plugins",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
@@ -5994,7 +5994,7 @@
         },
         {
           "key": "ignore-armor",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
@@ -6004,7 +6004,7 @@
         },
         {
           "key": "power-affects-damage",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
@@ -6014,7 +6014,7 @@
         },
         {
           "key": "try-avoiding-anticheat-plugins",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         }
       ],
@@ -6235,12 +6235,12 @@
         },
         {
           "key": "power-affects-damage-multiplier",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "power-affects-explosion-size",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
@@ -6316,7 +6316,7 @@
         },
         {
           "key": "power-affects-radius",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
@@ -6398,7 +6398,7 @@
         },
         {
           "key": "check-plugins",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
@@ -6408,7 +6408,7 @@
         },
         {
           "key": "do-offset-targeting-corrections",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
@@ -6418,12 +6418,12 @@
         },
         {
           "key": "gravity",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "no-explosion",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
@@ -6438,22 +6438,22 @@
         },
         {
           "key": "no-explosion-effect",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "no-fire",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "power-affects-damage-multiplier",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "power-affects-no-explosion-damage",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
@@ -6463,22 +6463,22 @@
         },
         {
           "key": "require-entity-target",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "small-fireball",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "use-absolute-cast-location-offset",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "use-relative-cast-location-offset",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         }
       ],
@@ -6540,7 +6540,7 @@
         },
         {
           "key": "power-affects-force",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
@@ -6657,7 +6657,7 @@
         },
         {
           "key": "power-affects-damage",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
@@ -6750,7 +6750,7 @@
         },
         {
           "key": "power-affects-heal-amount",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
@@ -6983,7 +6983,7 @@
         },
         {
           "key": "power-affects-velocity",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
@@ -7232,12 +7232,12 @@
       "options": [
         {
           "key": "cancel-on-death",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "cast-random-spell-instead",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
@@ -7277,17 +7277,17 @@
         },
         {
           "key": "pass-targeting",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "point-blank",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "require-entity-target",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
@@ -7332,12 +7332,12 @@
         },
         {
           "key": "stop-on-fail",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "stop-on-success",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
@@ -7352,7 +7352,7 @@
         },
         {
           "key": "targeted",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
@@ -7500,12 +7500,12 @@
         },
         {
           "key": "power-affects-multiplier",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "power-affects-seconds",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
@@ -7775,12 +7775,12 @@
       "options": [
         {
           "key": "avoid-damage-modification",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "check-plugins",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
@@ -7795,12 +7795,12 @@
         },
         {
           "key": "ignore-armor",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "power-affects-damage",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
@@ -7810,7 +7810,7 @@
         },
         {
           "key": "try-avoiding-anticheat-plugins",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         }
       ],
@@ -8508,7 +8508,7 @@
         },
         {
           "key": "power-affects-radius",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
@@ -8539,7 +8539,7 @@
         },
         {
           "key": "power-affects-radius",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
@@ -8570,7 +8570,7 @@
         },
         {
           "key": "power-affects-radius",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
@@ -9020,7 +9020,7 @@
         },
         {
           "key": "power-affects-duration",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
@@ -9426,7 +9426,7 @@
         },
         {
           "key": "power-affects-duration",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
@@ -9806,7 +9806,7 @@
         },
         {
           "key": "power-affects-radius",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
@@ -9939,12 +9939,12 @@
         },
         {
           "key": "power-affects-arrow-count",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
           "key": "power-affects-speed",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         },
         {
@@ -10041,7 +10041,7 @@
         },
         {
           "key": "power-affects-duration",
-          "configData": false,
+          "configData": true,
           "inWiki": true
         }
       ],
