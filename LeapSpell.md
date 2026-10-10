@@ -18,7 +18,7 @@ An [[instant spell]] that propels the caster in a certain direction depending on
 | `client-only` | Whether to use packets or not. | false | no |
 | `cancel-damage` | Whether or not the player should ignore the next instance of fall damage when using this spell. | true | no |
 | `add-velocity-instead` | Whether velocity should be added instead of set. | false | no |
-| `power-affects-velocity` | Whether spell power scales velocity. | true | no |
+| `power-affects-velocity` | Whether spell power scales velocity. | true | yes |
 | `land-spell` | [Sub-spell](Spell-chaining#sub-spells) to cast upon landing. (Only works if you take fall damage). | `""` | no |
 
 # Example:

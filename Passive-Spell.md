@@ -33,12 +33,12 @@ Based on the trigger specified the sub-spells cast are able to target entities t
 | `charges-per-subject` | The amount of times that a spell can be cast before the cooldown locks you out of it. | `0` | yes |
 | `delay` | The amount of time in ticks the passive spell will wait before casting spells. | -1 | yes |
 | `can-trigger` | [Target list](Valid-Target-List#mixed) | `players` | no |
-| `ignore-cancelled` | If true, the passive will not activate when the triggering event is already cancelled. Ignored when `require-cancelled-event` is true. | `true` | no |
-| `cast-without-target` | If the trigger event contains a targeted entity or location, this controls whether the passive's sub-spells should target them. When true, sub-spells are cast without that target. | `false` | no |
-| `send-failure-messages` | If the casting failed due to the passive's cooldown or reagents (cost) missing, this controls whether the `str-on-cooldown`, `str-missing-reagents` & `str-cost` should be sent. | `false` | no |
-| `cancel-default-action` | Cancel the event that activated this passive spell. For example, cancelling a `takedamage` trigger would negate the damage. | `false` | no |
-| `require-cancelled-event` | If enabled the trigger must be cancelled for the passive spell to cast its sub-spells. | `false` | no |
-| `cancel-default-action-when-cast-fails` | Cancels the event even if the passive spell failed. | `false` | no |
+| `ignore-cancelled` | If true, the passive will not activate when the triggering event is already cancelled. Ignored when `require-cancelled-event` is true. | `true` | yes |
+| `cast-without-target` | If the trigger event contains a targeted entity or location, this controls whether the passive's sub-spells should target them. When true, sub-spells are cast without that target. | `false` | yes |
+| `send-failure-messages` | If the casting failed due to the passive's cooldown or reagents (cost) missing, this controls whether the `str-on-cooldown`, `str-missing-reagents` & `str-cost` should be sent. | `false` | yes |
+| `cancel-default-action` | Cancel the event that activated this passive spell. For example, cancelling a `takedamage` trigger would negate the damage. | `false` | yes |
+| `require-cancelled-event` | If enabled the trigger must be cancelled for the passive spell to cast its sub-spells. | `false` | yes |
+| `cancel-default-action-when-cast-fails` | Cancels the event even if the passive spell failed. | `false` | yes |
 | `triggers` | A list of triggers that the passive spell will attach itself to. | Empty | no |
 | `spells` | A list of [sub-spells](Spell-chaining#sub-spells) to cast. | Empty | no |
 

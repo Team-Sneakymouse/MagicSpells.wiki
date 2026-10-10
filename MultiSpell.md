@@ -14,9 +14,9 @@ MultiSpells can be used to combine spells to form new spells, to cast more than 
 |---|---|---|---|
 | `can-cast-with-item` | Whether this spell can be cast with a cast item. | true | no |
 | `can-cast-by-command` | Whether this spell can be cast by command. | true | no |
-| `cast-random-spell-instead` | Whether to cast a random spell from the list instead of casting all the spells. | false | no |
-| `enable-custom-spell-cast-chance` | Whether to use custom spell weighting indicated next to a spell (ex: `Fireball:2`) instead of weighting each spell equally in the random selection. | false | no |
-| `enable-individual-chances` | If this is true, each spell will be handled individually, meaning its random chance will be calculated separately, and it will be possible for each spell to be cast. If this is false, the spells will be handled together, so only one of the spells will be cast. | false | no |
+| `cast-random-spell-instead` | Whether to cast a random spell from the list instead of casting all the spells. | false | yes |
+| `enable-custom-spell-cast-chance` | Whether to use custom spell weighting indicated next to a spell (ex: `Fireball:2`) instead of weighting each spell equally in the random selection. | false | yes |
+| `enable-individual-chances` | If this is true, each spell will be handled individually, meaning its random chance will be calculated separately, and it will be possible for each spell to be cast. If this is false, the spells will be handled together, so only one of the spells will be cast. | false | yes |
 | `spells` | A list of [sub-spells](Spell-chaining#sub-spells) the MultiSpell should cast. By default, spells will all be cast at the same time, but you can use the special “DELAY #” fake spell to add a delay between spell casts (see below). | empty | no |
 
 ## Delays:

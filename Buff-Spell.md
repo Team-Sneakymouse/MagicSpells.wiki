@@ -28,21 +28,21 @@ job-lumber-woodPickupBuff:
 
 # Configuration:
 
-| Option | Description | Variable Type | Default |
-|--------|-------------|---------------|---------|
-| `targeted` | Defines if this spell should become a targeted spell (it will accept [[Targeted Spell]] Configuration options). For versions below **MS 4.0** this option will not be able to target entities other than players. | Boolean | false |
-| `toggle` | Defines whether the spell can be deactivated while it's still active. It will only apply cooldown when its duration fades. | Boolean | true |
-| `duration` | Buff spell duration specified in seconds before the buff expires. Set to 0 to define an infinite duration. | Float | 0 |
-| `power-affects-duration` | Defines whether Spell Power can affect the duration of the spell. | Boolean | true |
-| `cancel-on-give-damage` | Defines whether the buff spell will cancel if the caster deals damage to another entity. | Boolean | false |
-| `cancel-on-take-damage` | Defines whether the buff spell will cancel if the caster receives damage. | Boolean | false |
-| `cancel-on-death` | Defines whether the buff spell will cancel if the caster dies. | Boolean | false |
-| `cancel-on-teleport` | Defines whether the buff spell will cancel if the server emits a teleport event for the caster. | Boolean | false |
-| `cancel-on-change-world` | Defines whether the buff spell will cancel if the caster switches worlds. | Boolean | false |
-| `cancel-on-spell-cast` | Defines whether the buff spell will cancel if the caster casts a spell. | Boolean | false |
-| `cancel-on-logout` | Defines whether the buff spell will cancel if the caster leaves the game. | Boolean | false |
-| `spell-on-end` | [Sub-spell](Spell-chaining#sub-spells) that will be cast whenever the buff spell reaches the end of its duration. | String | null |
-| `spell-on-cost` | [Sub-spell](Spell-chaining#sub-spells) that will be cast whenever the buff spell tries to charge cost. | String | null |
+| Option | Description | Variable Type | Default | ConfigData |
+|--------|-------------|---------------|---------|------------|
+| `targeted` | Defines if this spell should become a targeted spell (it will accept [[Targeted Spell]] Configuration options). For versions below **MS 4.0** this option will not be able to target entities other than players. | Boolean | false | no |
+| `toggle` | Defines whether the spell can be deactivated while it's still active. It will only apply cooldown when its duration fades. | Boolean | true | no |
+| `duration` | Buff spell duration specified in seconds before the buff expires. Set to 0 to define an infinite duration. | Float | 0 | no |
+| `power-affects-duration` | Defines whether Spell Power can affect the duration of the spell. | Boolean | true | yes |
+| `cancel-on-give-damage` | Defines whether the buff spell will cancel if the caster deals damage to another entity. | Boolean | false | no |
+| `cancel-on-take-damage` | Defines whether the buff spell will cancel if the caster receives damage. | Boolean | false | no |
+| `cancel-on-death` | Defines whether the buff spell will cancel if the caster dies. | Boolean | false | no |
+| `cancel-on-teleport` | Defines whether the buff spell will cancel if the server emits a teleport event for the caster. | Boolean | false | no |
+| `cancel-on-change-world` | Defines whether the buff spell will cancel if the caster switches worlds. | Boolean | false | no |
+| `cancel-on-spell-cast` | Defines whether the buff spell will cancel if the caster casts a spell. | Boolean | false | no |
+| `cancel-on-logout` | Defines whether the buff spell will cancel if the caster leaves the game. | Boolean | false | no |
+| `spell-on-end` | [Sub-spell](Spell-chaining#sub-spells) that will be cast whenever the buff spell reaches the end of its duration. | String | null | no |
+| `spell-on-cost` | [Sub-spell](Spell-chaining#sub-spells) that will be cast whenever the buff spell tries to charge cost. | String | null | no |
 
 ## Uses:
 

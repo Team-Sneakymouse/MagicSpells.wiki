@@ -66,7 +66,7 @@ Fires a projectile that aims to hit a target with spells. You can configure it t
 | `stop-on-hit-ground` | Whether the projectile should stop upon hitting the ground. If this is false, it will pass through the ground and will not stop unless `max-distance` or `max-duration` is set. | Boolean | true | no |
 | `stop-on-modifier-fail` | Whether the projectile should disappear if `projectile-modifiers` will fail. | Boolean | true | no |
 | `allow-caster-interact` | Whether the caster can create interactions without other players. | Boolean | true | no |
-| `power-affects-velocity` | Whether the spell power affects the velocity of the projectile. | Boolean | true | no |
+| `power-affects-velocity` | Whether the spell power affects the velocity of the projectile. | Boolean | true | yes |
 | `projectile-modifiers` | [[Modifiers]] for the projectile, if modifier check won't pass, the projectile will stop flying. | String List | null | no |
 | `interactions` | Interaction list (`- projectileToCollideWith spellOnCollision`). | String List | null | no |
 | `spell` | The default [sub-spell](Spell-chaining#sub-spells) to cast on hit. Must be a targeted spell that can hit the ground or an entity, depending on how the options above are set up. Also used as the default for the other `spell-on-*` options below (except `spell-on-entity-location`). | String | "" | no |

@@ -24,7 +24,7 @@ Targeted spell. This spell causes major destruction at the target location by th
 | `resolve-damage-per-block` | Resolve `falling-block-damage` per block instead of once per cast. | `false` | no |
 | `resolve-velocity-per-block` | Resolve `velocity` per block instead of once per cast. | `false` | no |
 | `resolve-max-height-per-block` | Resolve `falling-block-max-height` per block instead of once per cast. | `false` | no |
-| `power-affects-radius` | Whether spell power multiplies the radii. | `false` | no |
+| `power-affects-radius` | Whether spell power multiplies the radii. | `false` | yes |
 | `affects-containers` | If `false` and no material type lists are set, containers are not affected. | `false` | no |
 | `shape` | Destruction volume shape: `cube` or `sphere`. With `sphere`, unequal radii form an ellipsoid. | `cube` | yes |
 | `velocity-type` | `up`, `random`, `randomup` / `random_up`, `down`, `toward`, `away`, or `none`. | `none` | no |

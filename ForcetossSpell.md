@@ -12,14 +12,14 @@ Targeted Spell. Throws your opponent.
 # Configuration
 | Option | Description | Type | Default Value | ConfigData |
 |---|---|---|---|---|
-| `damage` | Defines the damage. | Integer | `0` | no |
+| `damage` | Defines the damage. | Integer | `0` | yes |
 | `vertical-force` | Defines the vertical force. | Double | `10` | yes |
 | `horizontal-force` | Defines horizontal force. | Double | `20` | yes |
 | `rotation` | Defines the degrees to rotate the target. | Float | `0` | yes |
-| `check-plugins` | Defines if events should be registered by other plugins. | Boolean | `true` | no |
-| `power-affects-force` | Defines if spell power should affect force. | Boolean | `true` | no |
+| `check-plugins` | Defines if events should be registered by other plugins. | Boolean | `true` | yes |
+| `power-affects-force` | Defines if spell power should affect force. | Boolean | `true` | yes |
 | `add-velocity-instead` | Defines if the velocity should be added instead of set. | Boolean | `false` | no |
-| `avoid-damage-modification` | Defines if damage should be modified by, for example, held items. | Boolean | `true` | no |
+| `avoid-damage-modification` | Defines if damage should be modified by, for example, held items. | Boolean | `true` | yes |
 
 # Example:
 

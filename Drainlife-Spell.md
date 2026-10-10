@@ -22,7 +22,7 @@ Spell used to drain resources from the target.
 | `ignore-armor` | Whether taken health ignores armor. | Boolean | `false` | no |
 | `check-plugins` | Whether to check other plugins for PvP restrictions. | Boolean | `true` | no |
 | `show-spell-effect` | Whether to show the animated smoke from target to caster. | Boolean | `true` | no |
-| `power-affects-amount` | Whether spell power multiplies `take-amt` / `give-amt`. | Boolean | `true` | no |
+| `power-affects-amount` | Whether spell power multiplies `take-amt` / `give-amt`. | Boolean | `true` | yes |
 | `avoid-damage-modification` | Whether other spells should not modify this damage. | Boolean | `true` | no |
 | `spell-on-animation` | [Sub-spell](Spell-chaining#sub-spells) cast when the animation reaches the caster. | String | `""` | no |
 | `damage-type` | [Damage cause](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html). | String | `MAGIC` | no |

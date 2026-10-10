@@ -41,10 +41,10 @@ Buff spell **Uses** increment whenever the minion changes targets or deals damag
 | `follow-range` | Distance the minion should try to stay from the caster. | 1.5 | no |
 | `follow-speed` | Speed at which the minion runs to the caster when too far. | 1 | no |
 | `max-distance` | Maximum distance from the caster before the minion runs back. | 30 | no |
-| `power-affects-health` | Whether spell power influences health. | false | no |
-| `power-health-factor` | Factor used when applying spell power to health. | 1 | no |
-| `max-health` | Maximum health the minion can have. | 20 | no |
-| `health` | Starting health of the minion on spawn. | 20 | no |
+| `power-affects-health` | Whether spell power influences health. | false | yes |
+| `power-health-factor` | Factor used when applying spell power to health. | 1 | yes |
+| `max-health` | Maximum health the minion can have. | 20 | yes |
+| `health` | Starting health of the minion on spawn. | 20 | yes |
 | `minion-name` | Display name of the minion. If set, the nameplate always shows. | `""` | no |
 | `gravity` | Whether the minion should follow gravity. | true | no |
 | `baby` | Whether the minion should be a baby version of the mob. | false | no |

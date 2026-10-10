@@ -13,16 +13,16 @@ A spell that opens a GUI with options.
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `title` | The title of the menu. Supports variable replacement. | "Window Title \<spellName\>" | no |
-| `delay` | Delay the open event by server ticks. You should set this to at least 1 when chaining menu spells. | 1 | no |
-| `require-entity-target` | If set to true targets entities to cast the spell on. | false | no |
-| `require-location-target` | If set to true targets locations to cast the spell at. | false | no |
-| `target-opens-menu-instead` | If set to true, open the GUI for the targeted entity if `require-entity-target` is true. | false | no |
-| `bypass-normal-cast` | If set to false, all sub-spells in all options will not be cast as a [sub-spell](Spell-chaining#sub-spells), but as a [main spell](Spell-chaining#main-spells). By default, sub-spells are cast in [partial mode](Cast-arguments#mode), ignoring cooldowns and other things listed. Using this spell option ignores all other [cast arguments](Cast-arguments), and it is the equivalent of configuring all sub-spells to be cast in [full mode](Cast-arguments#mode). When false it will check for Reagents/Modifiers/Messages/Cooldowns. | true | no |
+| `delay` | Delay the open event by server ticks. You should set this to at least 1 when chaining menu spells. | 1 | yes |
+| `require-entity-target` | If set to true targets entities to cast the spell on. | false | yes |
+| `require-location-target` | If set to true targets locations to cast the spell at. | false | yes |
+| `target-opens-menu-instead` | If set to true, open the GUI for the targeted entity if `require-entity-target` is true. | false | yes |
+| `bypass-normal-cast` | If set to false, all sub-spells in all options will not be cast as a [sub-spell](Spell-chaining#sub-spells), but as a [main spell](Spell-chaining#main-spells). By default, sub-spells are cast in [partial mode](Cast-arguments#mode), ignoring cooldowns and other things listed. Using this spell option ignores all other [cast arguments](Cast-arguments), and it is the equivalent of configuring all sub-spells to be cast in [full mode](Cast-arguments#mode). When false it will check for Reagents/Modifiers/Messages/Cooldowns. | true | yes |
 | `filler` | An item to fill slots without items. Uses the [[Cast Items]] format. | null | no |
-| `stay-open-non-option` | If set to true, when empty slots or fillers are clicked, the menu will stay open. | true | no |
+| `stay-open-non-option` | If set to true, when empty slots or fillers are clicked, the menu will stay open. | true | yes |
 | `min-rows` | Minimum number of inventory rows (1–6) when `auto-arrange` is false. Ignored when `auto-arrange` is true (fixed 54-slot inventory). | 1 | no |
 | `options` | It's a section with multiple [menu option](#option-configuration) sections. The key can be named whatever. | | no |
-| `auto-arrange` | When this is true, the slot config on your options will be ignored and the menu is automatically squished into the smallest space (ignoring options that fail their modifiers). This also adds page buttons if the MenuSpell wants to show more than 50 options. | false | no |
+| `auto-arrange` | When this is true, the slot config on your options will be ignored and the menu is automatically squished into the smallest space (ignoring options that fail their modifiers). This also adds page buttons if the MenuSpell wants to show more than 50 options. | false | yes |
 | `previous-page-item` | The item that is used to display the "Previous Page" button in auto-arrange mode. | green wool "Previous Page" | no |
 | `next-page-item` | The item that is used to display the "Next Page" button in auto-arrange mode. | green wool "Next Page" | no |
 | `spacer-item` | The item that is shown in slot 51 in auto-arrange mode. Used to add UI elements or other tooltips. | | no |

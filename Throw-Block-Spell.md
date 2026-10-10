@@ -26,7 +26,7 @@ Instant spell. Throws a block of the given type, which turns into a regular bloc
 | `check-plugins` | Whether to attempt to alert other plugins that this damage is actually being caused by the casting player. | true | no |
 | `ensure-spell-cast` | If this is true, the plugin will constantly monitor the thrown block to make sure the spell goes off. This may have a negative effect on performance, so if you don't need this feature you can turn it off. | true | no |
 | `sticky-blocks` | If this is true, it will cause blocks to “stick” to walls, rather than hit them and fall down. | false | no |
-| `power-affects-damage` | Whether spell power affects damage dealt by the thrown block. | true | no |
+| `power-affects-damage` | Whether spell power affects damage dealt by the thrown block. | true | yes |
 | `remove-block-on-land-success` | Whether to remove the placed block after a successful land and `spell-on-land` cast. | false | no |
 | `spell-on-land` | [Sub-spell](Spell-chaining#sub-spells) to cast when the block lands. | "" | no |
 

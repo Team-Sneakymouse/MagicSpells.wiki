@@ -22,7 +22,7 @@ A targeted spell - replaces the targeted block.
 | `apply-physics` | Should a block update be forced when the replace occurs or is undone? | false | no |
 | `check-is-supported` | Should a check be made for whether the location is a valid position for this block? | same as `apply-physics` | no |
 | `replace-random` | Should it replace blocks with random blocks from `replace-with`? | true | no |
-| `power-affects-radius` | Should spell power affect radius? | false | no |
+| `power-affects-radius` | Should spell power affect radius? | false | yes |
 | `resolve-duration-per-block` | If true, `duration` ConfigData is resolved separately for each replaced block. | false | no |
 | `circle-shape` | Whether the horizontal radius of the AOE should be circular. | false | no |
 | `merge-block-data` | Should the new block take over some of the block data from the original block? This may prevent you from setting block data manually. | true | no |

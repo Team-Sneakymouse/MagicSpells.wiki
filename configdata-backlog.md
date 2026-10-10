@@ -10,16 +10,16 @@ High-traffic chain building blocks (Dummy / Multi / Passive / Conjure / …).
 
 | spell-class | wiki | options | ConfigData yes | % | Static keys (sample) |
 |---|---|---:|---:|---:|---|
-| `.instant.DummySpell` | [DummySpell.md](DummySpell.md) | 1 | 0 | 0.0 | `require-entity-target` |
-| `.targeted.DummySpell` | [DummySpell.md](DummySpell.md) | 1 | 0 | 0.0 | `require-entity-target` |
-| `.buff.DummySpell` | [DummySpell.md](DummySpell.md) | 1 | 0 | 0.0 | `require-entity-target` |
-| `.MultiSpell` | [MultiSpell.md](MultiSpell.md) | 6 | 0 | 0.0 | `can-cast-by-command`, `can-cast-with-item`, `cast-random-spell-instead`, `enable-custom-spell-cast-chance`, `enable-individual-chances`, `spells` |
-| `.PassiveSpell` | [Passive-Spell.md](Passive-Spell.md) | 14 | 5 | 35.7 | `can-trigger`, `cancel-default-action`, `cancel-default-action-when-cast-fails`, `cast-without-target`, `ignore-cancelled`, `require-cancelled-event`, `send-failure-messages`, `spells`, … (+1) |
+| `.instant.DummySpell` | [DummySpell.md](DummySpell.md) | 1 | 1 | 100.0 | — |
+| `.targeted.DummySpell` | [DummySpell.md](DummySpell.md) | 1 | 1 | 100.0 | — |
+| `.buff.DummySpell` | [DummySpell.md](DummySpell.md) | 1 | 1 | 100.0 | — |
+| `.MultiSpell` | [MultiSpell.md](MultiSpell.md) | 6 | 3 | 50.0 | `can-cast-by-command`, `can-cast-with-item`, `spells` |
+| `.PassiveSpell` | [Passive-Spell.md](Passive-Spell.md) | 14 | 11 | 78.6 | `can-trigger`, `spells`, `triggers` |
 | `.instant.ConjureSpell` | [ConjureSpell.md](ConjureSpell.md) | 26 | 17 | 65.4 | `auto-equip`, `calculate-drops-individually`, `force-update-inventory`, `gravity`, `ignore-max-stack-size`, `safe-enchants`, `save-conjurer-name`, `soulbound`, … (+1) |
 | `.ExternalCommandSpell` | [External-Command-Spell.md](External-Command-Spell.md) | 15 | 2 | 13.3 | `block-chat-output`, `command-delay`, `command-to-block`, `do-variable-replacement`, `execute-as-target-instead`, `execute-on-console-instead`, `require-player-target`, `str-blocked-output`, … (+5) |
 | `.targeted.AreaEffectSpell` | [AreaEffectSpell.md](AreaEffectSpell.md) | 13 | 12 | 92.3 | `spells` |
 | `.TargetedMultiSpell` | [TargetedMultiSpell.md](TargetedMultiSpell.md) | 7 | 6 | 85.7 | `spells` |
-| `.MenuSpell` | [Menu-Spell.md](Menu-Spell.md) | 31 | 5 | 16.1 | `auto-arrange`, `bypass-normal-cast`, `delay`, `filler`, `items`, `min-rows`, `modifiers`, `next-page-item`, … (+18) |
+| `.MenuSpell` | [Menu-Spell.md](Menu-Spell.md) | 31 | 12 | 38.7 | `filler`, `items`, `min-rows`, `modifiers`, `next-page-item`, `power`, `previous-page-item`, `spacer-item`, … (+11) |
 
 ## Other spells below 25% ConfigData (≥3 owned options)
 
@@ -46,7 +46,6 @@ High-traffic chain building blocks (Dummy / Multi / Passive / Conjure / …).
 | `.targeted.FillSpell` | [FillSpell.md](FillSpell.md) | 6 | 0 | 0.0 |
 | `.buff.ext.DisguiseSpell` | [Disguise-Spell.md](Disguise-Spell.md) | 5 | 0 | 0.0 |
 | `.command.HelpSpell` | [Help-Spell.md](Help-Spell.md) | 5 | 0 | 0.0 |
-| `.targeted.CaptureSpell` | [Capture-Spell.md](Capture-Spell.md) | 5 | 0 | 0.0 |
 | `.targeted.ResourcePackSpell` | [ResourcePackSpell.md](ResourcePackSpell.md) | 5 | 0 | 0.0 |
 | `.targeted.ext.PlaceholderAPIDataSpell` | [Placeholder-API-Data-Spell.md](Placeholder-API-Data-Spell.md) | 5 | 0 | 0.0 |
 | `.RandomSpell` | [RandomSpell.md](RandomSpell.md) | 4 | 0 | 0.0 |
@@ -59,13 +58,14 @@ High-traffic chain building blocks (Dummy / Multi / Passive / Conjure / …).
 | `.instant.CastAtMarkSpell` | [CastAtMarkSpell.md](CastAtMarkSpell.md) | 3 | 0 | 0.0 |
 | `.instant.ext.WarpSpell` | [WarpSpell.md](WarpSpell.md) | 3 | 0 | 0.0 |
 | `.targeted.RegrowSpell` | [RegrowSpell.md](RegrowSpell.md) | 3 | 0 | 0.0 |
-| `.buff.MinionSpell` | [Minion-Spell.md](Minion-Spell.md) | 31 | 1 | 3.2 |
 | `.instant.SteedSpell` | [Steed-Spell.md](Steed-Spell.md) | 10 | 1 | 10.0 |
 | `.targeted.MaterializeSpell` | [Materialize-Spell.md](Materialize-Spell.md) | 16 | 2 | 12.5 |
 | `.instant.ConjureBookSpell` | [ConjureBookSpell.md](ConjureBookSpell.md) | 8 | 1 | 12.5 |
 | `.instant.RecallSpell` | [Recall-Spell.md](Recall-Spell.md) | 8 | 1 | 12.5 |
 | `.targeted.BuildSpell` | [Build-Spell.md](Build-Spell.md) | 7 | 1 | 14.3 |
-| … | 12 more | | | |
+| `.TransmogrifyMenuSpell` | [TransmogrifyMenuSpell.md](TransmogrifyMenuSpell.md) | 20 | 3 | 15.0 |
+| `.targeted.TotemSpell` | [TotemSpell.md](TotemSpell.md) | 26 | 4 | 15.4 |
+| … | 11 more | | | |
 
 ## Opening issues (optional)
 

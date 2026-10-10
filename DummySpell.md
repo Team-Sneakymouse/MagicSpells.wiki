@@ -8,7 +8,7 @@
 # Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
-| `require-entity-target` | Whether this spell requires the caster to target an entity. This is only on the targeted dummy spell (`.targeted.DummySpell`). | true | no |
+| `require-entity-target` | Whether this spell requires the caster to target an entity. Owned only by `.targeted.DummySpell` (not `.instant.DummySpell` or `.buff.DummySpell`). | true | yes |
 
 ## Variable Example:
 ```yaml
