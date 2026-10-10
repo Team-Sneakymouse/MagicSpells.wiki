@@ -290,7 +290,7 @@ magic-items:
 |---|---|---|
 | `potion-effects` | A string list of status effects from. Format: `<potion effect type> (level) [duration] [ambient] [particles] [icon]`. Duration is in ticks (600 by default). A list of potion effect types can be found [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionEffectType.html). | List |
 | `potion-color` | Color (hex code) of the potion. | String |
-| `potion-data` | Base potion data of the potion. Format: `<potion type> [extended/upgraded]`. A list of potion types can be found [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionType.html). | String |
+| `potion-data` | Base potion type. Accepts legacy `<type> [extended\|upgraded]` (e.g. `swiftness extended`) and modern names (`long_swiftness`, `strong_healing`). Serialized forms prefer the modern name. See [PotionType](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionType.html). | String |
 
 ```yml
 magic-items:
