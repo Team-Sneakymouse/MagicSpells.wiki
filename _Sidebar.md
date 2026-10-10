@@ -9,6 +9,7 @@
 
 
 # Spell Configuration:
+* [[Agent Guide]]
 * [[Spell Configuration]]
 * [[No Magic Zones]]
 * [[Spell List]]
