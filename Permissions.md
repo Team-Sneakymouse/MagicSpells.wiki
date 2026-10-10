@@ -17,7 +17,7 @@ By default, normal users do not know any spells when they first log in, other th
 ```yaml
 magicspells.noreagents - Allows the player to cast without needing or consuming reagents (default op-only)
 magicspells.nocooldown - The player is not affected by spell cooldowns (default op-only)
-magicspells.notarget - The player cannot be targeted by any spells (default false)
+magicspells.notarget - The player cannot be targeted by other casters' spells (default false). Self-targeting (`target-self`, self buffs/menus) is still allowed.
 magicspells.silent - The player will not broadcast the cast messages (str-cast-self, str-cast-others, etc) when casting spells (default false)
 ```
 
