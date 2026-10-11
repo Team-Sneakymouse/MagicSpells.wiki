@@ -30,13 +30,14 @@ Here's a list of MS placeholders:
 | `%casterpapi:<placeholder>%` | **Since Beta 13.** Same as above, but the recipient is always the caster. |
 | `%targetpapi:<placeholder>%` | **Since Beta 13.** Same as above, but the recipient is always the target. |
 | `%playerpapi:<player>:<placeholder>%` | `player` can be the username of a player. |
+| `%cast_item%` | Magic-item internal name of the item that initiated the cast (`SpellData.castItem`), from the stack's `magicitem` PDC. Empty / unresolved when the cast was not started from an item. Usable in string ConfigData (including magic-item options that resolve via `%cast_item%`). |
 
 
 
 ---
 # String:
 
-String expressions support [placeholder](#placeholders) text replacement. Additional placeholders used in string expressions are `%a` for the caster's name, and `%t` for the target's.
+String expressions support [placeholder](#placeholders) text replacement. Additional placeholders used in string expressions are `%a` for the caster's name, `%t` for the target's, and `%cast_item%` for the casting magic-item name (when present).
 
 
 

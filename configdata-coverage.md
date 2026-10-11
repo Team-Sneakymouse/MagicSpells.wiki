@@ -1,6 +1,6 @@
 # ConfigData coverage
 
-Generated `2026-10-10` from spell Java + wiki pages. Regenerate with `python3 scripts/wiki/generate-all.py` from the workspace root (or `python3 scripts/wiki/generate-spell-index.py`).
+Generated `2026-10-11` from spell Java + wiki pages. Regenerate with `python3 scripts/wiki/generate-all.py` from the workspace root (or `python3 scripts/wiki/generate-spell-index.py`).
 
 ## Totals
 

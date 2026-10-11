@@ -7,6 +7,8 @@ Cast items are basically [[Magic Items]] defined in a single string line. Due to
 item: magicItemName
 ```
 
+Spell cast-item lists (`cast-item(s)`, `left-click-cast-item(s)`, `right-click-cast-item(s)`, `consume-cast-item(s)`) also accept `#tag` entries. Those match any magic item that has that tag in config / on the ItemStack PDC (see [[Magic Items#tags]]). Exact magic-item / cast-item matches are tried first, then tags.
+
 
 
 # Configuration:

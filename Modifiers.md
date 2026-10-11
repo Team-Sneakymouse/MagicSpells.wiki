@@ -78,7 +78,11 @@ Some conditions don't require a condition variable. If they do it will be specif
 | `griefpreventionisowner` | If the claim the player is in recognises them as its owner. |
 | `hasitem` | Passes if the entity is holding the item specified in **ConditionVar**. Format: `material:durability\|customName`. `material` refers to [Material](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html), `durability` can be omitted or you can put `*`. If `customName` has spaces, replace them with `__`. |
 | `hasitemamount` | Checks the entity's item quantity of an item using the [[Cast Items]] format specified in **ConditionVar**. Format: [`[operator]`](#operator)`[number];[magicItem]`. |
+| `hasitempdc` | Passes if the slotted item has the given magic-item PDC key. **ConditionVar**: `slot;key`. Slots: `cast` (item that started the cast), `mainhand`, `offhand`. Key is the short `pdc` / `persistent-data` name (`charges` → `magicspelldata_charges`); prefix with `permanent:` for permanent-data keys. |
 | `hasitemprecise` | If the entity has the [[Cast Items]] specified in **ConditionVar** in their inventory. |
+| `itempdccontains` | Passes if the slotted item's PDC string value contains the right-hand string. **ConditionVar**: `slot;key;right` where `right` is a [string expression](Expression) or `"literal"`. |
+| `itempdcequals` | Passes if the slotted item's PDC string value equals the right-hand string. **ConditionVar**: `slot;key;right` (same shape as `itempdccontains`). |
+| `itempdcexpression` | Numeric compare of a slotted PDC value. **ConditionVar**: `slot;key`[`[operator]`](#operator)`[expression]` — e.g. `cast;charges>3` or `cast;charges;%var:x%`. |
 | `hasmark` | If the player has a mark set specified in **ConditionVar** as the mark's internal spell name. |
 | `hasscoreboardtag` | Passes if the entity has the scoreboard tag specified in **ConditionVar** - supports variable replacement. |
 | `hasspell` | Passes if the player has the spell defined by its internal name in **ConditionVar**. |

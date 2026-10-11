@@ -94,12 +94,14 @@ You can also make something called "mini spell config", but it's highly restrict
 
 | Option | Description | Variable Type | Default Value |
 |--------|-------------|---------------|---------------|
-| `cast-item` | Item Type that would make the spell cast whenever it is left-clicked. This option accepts one item or multiple of them separated by commas. Learn more about cast items [[here\|Cast-Items]]. | String | null |
-| `cast-items` | Same as above, but each Item Type is defined as an element of the string list. | String List | null |
-| `right-click-cast-item` | Item Type that would make the spell cast whenever it is right-clicked. This option accepts one item or multiple of them separated by commas. | String | null |
-| `right-click-cast-items` | Same as above, but each Item Type is defined as an element of the string list. | String List | null |
-| `consume-cast-item` | Item Type that would make the spell cast whenever it is consumed. This option accepts one Item Type or multiple of them separated by commas. Examples of these items are potions, food, etc. | String | null |
-| `consume-cast-items` | Same as above, but defined as a list of strings. | String List | null |
+| `cast-item` | Item Type that would make the spell cast whenever it is used as the bound / cycling cast item. Accepts one item or multiple separated by commas, or `#tag` to match magic items with that [[Magic Items#tags\|tag]]. Learn more about cast items [[here\|Cast-Items]]. | String | null |
+| `cast-items` | Same as above, but each Item Type / `#tag` is defined as an element of the string list. | String List | null |
+| `left-click-cast-item` | Item Type (or `#tag`) that casts the spell on left-click. One item or multiple separated by commas. | String | null |
+| `left-click-cast-items` | Same as above, as a string list. | String List | null |
+| `right-click-cast-item` | Item Type (or `#tag`) that casts the spell on right-click. One item or multiple separated by commas. | String | null |
+| `right-click-cast-items` | Same as above, as a string list. | String List | null |
+| `consume-cast-item` | Item Type (or `#tag`) that casts the spell when consumed. One or multiple separated by commas. Examples: potions, food. | String | null |
+| `consume-cast-items` | Same as above, as a string list. | String List | null |
 | `cast-with-left-click` | Defines whether the spell is castable on left click with the cast item thereof or on the bound item. | Boolean | Defined in `general.yml` |
 | `cast-with-right-click` | Defines whether the spell is castable on right-click with the cast item thereof. | Boolean | Defined in `general.yml` |
 | `dance-cast-sequence` | Series of characters that represent actions for the dance casting sequence. This isn't documented entirely because the feature is broken and unmaintained. | String | null |

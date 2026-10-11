@@ -47,6 +47,7 @@ When options specify a format, arguments indicated with angle brackets (`<>`) ar
 | `soulbound` | When the item is given to a player (via `/ms magicitem`, [[ConjureSpell]], menus, crafting, etc.), it is bound to that player. Other players cannot pick up or use it. Requires a player receiver at give time. | Boolean | false |
 | `expiration` | When the item is given to a player, an expiration timer is started (milliseconds). The item is removed when the timer runs out. An "Expires in …" line is added to lore. | Double | - |
 | `attributes` | A list of strings representing [attribute modification](Other-Data-Types#attributes). | List | - |
+| `tags` | String list (or comma-separated string) of tag names written onto the item PDC and usable as `#tag` in [[Cast Items]] / cast-item lists. See [Tags](#tags). | List / String | - |
 | `ignored-attributes` | As defined [here](Magic-Items#ignored-attributes). Can also be defined when using [Spigot's ItemStack serialization format](Magic-Items#spigots-itemstack-serialization-format). | List | - |
 | `blacklisted-attributes` | As defined [here](Magic-Items#blacklisted-attributes). Can also be defined when using [Spigot's ItemStack serialization format](Magic-Items#spigots-itemstack-serialization-format). | List | - |
 
@@ -243,6 +244,20 @@ magic-items:
 ```
 
 Would only match redstone items that do **not** have a custom name, lore or enchantments.
+
+#### Tags
+
+`tags` assigns one or more string labels to a magic item. When the item is created, those tags are written to the ItemStack PDC under the MagicSpells namespace key `tags` as a comma-separated string (e.g. `food,weapon`).
+
+Spells can match any item that carries a tag by using `#tagname` in `cast-item(s)`, `left-click-cast-item(s)`, `right-click-cast-item(s)`, or `consume-cast-item(s)` (see [[Spell Configuration#cast-item-options]]). Matching reads the stack PDC first; if absent, it falls back to the loaded magic-item definition named by the stack's `magicitem` PDC entry.
+
+```yml
+magic-items:
+    apple-of-power:
+        type: apple
+        name: "&cApple of Power"
+        tags: [food, consumable]
+```
 
 #### Persistent Data
 

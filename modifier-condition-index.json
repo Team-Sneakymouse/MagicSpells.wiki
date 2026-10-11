@@ -1,5 +1,5 @@
 {
-  "generated": "2026-10-10",
+  "generated": "2026-10-11",
   "conditions": [
     {
       "name": "advancement",
@@ -780,6 +780,30 @@
       "class": "ExpressionStringEqualsCondition",
       "inWikiDetail": true,
       "oneLiner": "left expression string equals right expression string"
+    },
+    {
+      "name": "hasitempdc",
+      "class": "HasItemPdcCondition",
+      "inWikiDetail": true,
+      "oneLiner": "slotted item has a magic-item PDC key (`slot;key`)"
+    },
+    {
+      "name": "itempdcequals",
+      "class": "ItemPdcEqualsCondition",
+      "inWikiDetail": true,
+      "oneLiner": "slotted PDC string equals value (`slot;key;right`)"
+    },
+    {
+      "name": "itempdccontains",
+      "class": "ItemPdcContainsCondition",
+      "inWikiDetail": true,
+      "oneLiner": "slotted PDC string contains value (`slot;key;right`)"
+    },
+    {
+      "name": "itempdcexpression",
+      "class": "ItemPdcExpressionCondition",
+      "inWikiDetail": true,
+      "oneLiner": "slotted PDC numeric compare (`slot;key[op]right`)"
     },
     {
       "name": "locationmatchesschematic",
