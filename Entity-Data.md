@@ -20,6 +20,9 @@ Entity-specific rows in the matrix below say which options apply to each type.
 | `pattern-color` | Tropical fish pattern color |
 | `style` | Horse style |
 | `entity` | Entity type string |
+| `scoreboard-tags` | Scoreboard tags added on spawn |
+| `glowing` | Glow outline |
+| `visible-by-default` | Client visibility |
 
 | Option | Description | Default Value |
 |---|---|---|
@@ -37,6 +40,9 @@ Entity-specific rows in the matrix below say which options apply to each type.
 | `pattern-color` | Defines the pattern color. | "" |
 | `style` | Defines the entity style | "" |
 | `entity` | Defines the entity type | "" |
+| `scoreboard-tags` | List of scoreboard tags applied when the entity is spawned. Each entry supports string expressions. | (empty) |
+| `glowing` | Whether the entity glows. | (unset) |
+| `visible-by-default` | Whether the entity is visible by default. | (unset) |
 
 **Supported entities and how options affect them:**
 

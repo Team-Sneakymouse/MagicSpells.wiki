@@ -30,4 +30,7 @@ can-target: [element1,element2,element3]
 - `castermount` or `selfmount`
 - `casterpassenger` or `selfpassenger`
 - `entitytarget` or `mobtarget`
+- `nonliving`, `nonlivingentities`, or `nonlivingentity` — allow non-living entities (armor stands, item displays, projectiles, etc.). Listing a non-living [Entity Type](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/EntityType.html) also enables this automatically.
 - [Entity Type](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/EntityType.html)
+
+Non-living targeting is opt-in. Default `can-target` / `target-players` / `target-non-players` only select living entities. Spells that need non-living targets (for example [Remove Entity Spell](RemoveEntitySpell)) should include `nonliving` and/or specific entity types.

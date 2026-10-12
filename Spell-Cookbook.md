@@ -294,3 +294,29 @@ helper_dmg:
 ```
 
 Using plain `.MultiSpell` here often drops the entity target for later helpers — see [[Spell Anti-Patterns]].
+
+---
+
+## 9. Spawn tagged entity, then remove by tag
+
+**When to use:** Spawn a temporary non-living entity with a scoreboard tag, then clean it up with [Remove Entity Spell](RemoveEntitySpell) (or filter with `hasscoreboardtag`).
+
+**spell-classes:** `.targeted.SpawnEntitySpell`, `.targeted.RemoveEntitySpell`
+
+```yaml
+spawn_marker:
+    spell-class: ".targeted.SpawnEntitySpell"
+    entity:
+        entity: armor_stand
+        marker: true
+        visible: false
+        scoreboard-tags:
+            - ms_temp_marker
+
+remove_marker:
+    spell-class: ".targeted.RemoveEntitySpell"
+    can-target: armor_stand,nonliving
+    range: 8
+    target-modifiers:
+        - hasscoreboardtag ms_temp_marker
+```

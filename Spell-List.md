@@ -171,6 +171,7 @@ Skim the one-liners to pick a type, then open the spell page. Agents: start at [
 * [[Pulser Spell]] (`.targeted.PulserSpell`) — place a block that periodically casts spells until removed
 * [Regrow Spell](RegrowSpell) (`.targeted.RegrowSpell`) — regrow wool on a sheep
 * [Remove Clones Spell](RemoveClonesSpell) (`.targeted.RemoveClonesSpell`) — remove CloneSpell fakes near a location
+* [Remove Entity Spell](RemoveEntitySpell) (`.targeted.RemoveEntitySpell`) — remove the targeted entity (supports non-living via can-target)
 * [Remove Marks Spell](RemoveMarksSpell) (`.targeted.RemoveMarksSpell`) — clear Mark locations near a point
 * [Remove Pulsers Spell](RemovePulsersSpell) (`.targeted.RemovePulsersSpell`) — remove pulsers near a location
 * [Replace Spell](ReplaceSpell) (`.targeted.ReplaceSpell`) — replace the targeted block material (optionally temporary)

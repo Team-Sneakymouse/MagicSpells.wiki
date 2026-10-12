@@ -1,10 +1,10 @@
 {
-  "generated": "2026-10-11",
+  "generated": "2026-10-12",
   "coverage": {
-    "spells": 198,
-    "optionsTotal": 1576,
+    "spells": 199,
+    "optionsTotal": 1577,
     "optionsConfigDataYes": 616,
-    "optionsConfigDataNo": 960,
+    "optionsConfigDataNo": 961,
     "pctConfigDataYes": 39.1,
     "byCategory": {
       "buff": {
@@ -28,9 +28,9 @@
         "pct": 49.0
       },
       "targeted": {
-        "options": 789,
+        "options": 790,
         "configDataYes": 336,
-        "pct": 42.6
+        "pct": 42.5
       }
     }
   },
@@ -8514,6 +8514,22 @@
         {
           "key": "radius",
           "configData": true,
+          "inWiki": true
+        }
+      ],
+      "wikiMissingOptions": [],
+      "javaOnlyOptions": [],
+      "undocumented": false
+    },
+    {
+      "class": "RemoveEntitySpell",
+      "spellClass": ".targeted.RemoveEntitySpell",
+      "wiki": "RemoveEntitySpell.md",
+      "category": "targeted",
+      "options": [
+        {
+          "key": "allow-players",
+          "configData": false,
           "inWiki": true
         }
       ],
