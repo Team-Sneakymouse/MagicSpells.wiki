@@ -7,10 +7,10 @@ Generated `2026-10-12` from spell Java + wiki pages. Regenerate with `python3 sc
 | Metric | Value |
 |---|---|
 | Spells | 199 |
-| Options total | 1577 |
+| Options total | 1578 |
 | ConfigData yes | 616 |
-| ConfigData no | 961 |
-| % ConfigData yes | 39.1 |
+| ConfigData no | 962 |
+| % ConfigData yes | 39.0 |
 
 ## By category
 
@@ -20,5 +20,5 @@ Generated `2026-10-12` from spell Java + wiki pages. Regenerate with `python3 sc
 | `command` | 115 | 0 | 0.0 |
 | `general` | 156 | 42 | 26.9 |
 | `instant` | 386 | 189 | 49.0 |
-| `targeted` | 790 | 336 | 42.5 |
+| `targeted` | 791 | 336 | 42.5 |
 

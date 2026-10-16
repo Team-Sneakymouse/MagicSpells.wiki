@@ -113,7 +113,7 @@ Magic items support common modern Java [data components](https://minecraft.wiki/
 | `glider` | Whether the item grants gliding. | Boolean |
 | `max-damage` | Maximum durability. | Integer |
 | `food` | Food component section (`nutrition`, `saturation`, `can-always-eat`). | Map |
-| `use-cooldown` | Use cooldown section (`seconds`, optional `cooldown-group`). | Map |
+| `use-cooldown` | Use cooldown section (`seconds`, optional `cooldown-group`). `seconds` must be positive; `0` or negative skips the component (item still loads). | Map |
 | `equippable` | Equippable section (`slot` required; optional `equip-sound`, `model`, `camera-overlay`, `dispensable`, `swappable`, `damage-on-hurt`). | Map |
 | `jukebox-playable` | Song key string, or section with `song` and optional `show-in-tooltip`. | String / Map |
 | `components` | Raw Minecraft item-component string (give-argument syntax), applied on top of other options. Useful for components without a first-class key. | String |

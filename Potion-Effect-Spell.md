@@ -54,3 +54,7 @@ test:
       hidden: false
       icon: true
 ```
+
+## Legacy effect names
+
+Effect names accept modern registry keys (`slowness`, `instant_health`, …) and the older Bukkit names that differ from those keys: `slow`, `heal`, `harm`, `jump`, `confusion`, `fast_digging`, `slow_digging`, `increase_damage`, `damage_resistance`. Prefer modern keys in new configs.

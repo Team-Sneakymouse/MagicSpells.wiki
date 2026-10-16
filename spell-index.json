@@ -2,10 +2,10 @@
   "generated": "2026-10-12",
   "coverage": {
     "spells": 199,
-    "optionsTotal": 1577,
+    "optionsTotal": 1578,
     "optionsConfigDataYes": 616,
-    "optionsConfigDataNo": 961,
-    "pctConfigDataYes": 39.1,
+    "optionsConfigDataNo": 962,
+    "pctConfigDataYes": 39.0,
     "byCategory": {
       "buff": {
         "options": 130,
@@ -28,7 +28,7 @@
         "pct": 49.0
       },
       "targeted": {
-        "options": 790,
+        "options": 791,
         "configDataYes": 336,
         "pct": 42.5
       }
@@ -9205,6 +9205,11 @@
         },
         {
           "key": "entity",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "entity-type",
           "configData": false,
           "inWiki": true
         },

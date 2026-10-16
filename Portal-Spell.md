@@ -12,8 +12,8 @@ Instant Spell that opens a portal to your marked location for a short time, whic
 # Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
-| `mark-spell` | Internal name of the mark spell. | "" | no |
-| `second-mark-spell` | Internal name of the second mark spell. If empty, the caster's current location is used. | "" | no |
+| `mark-spell` | Internal name of the mark spell. Blank/omitted means no mark spell (no invalid-spell warning). | "" | no |
+| `second-mark-spell` | Internal name of the second mark spell. If blank/empty, the caster's current location is used. | "" | no |
 | `teleport-cost` | Cost of each teleportation, [reagent list](Other-Data-Types#reagents). | null | no |
 | `duration` | Duration of the portal (in ticks). | 400 | yes |
 | `min-distance` | Minimum distance between the marks. | 10 | yes |

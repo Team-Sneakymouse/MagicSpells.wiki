@@ -13,6 +13,7 @@ Targeted Spell. Spawns an entity at the targeted location.
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
 | `entity` | [[Entity Data]] config section. | null | no |
+| `entity-type` | Legacy flat alternative to `entity.entity` when `entity` is omitted. Common Entity Data scalars on the spell root (`tamed`, `baby`, `color`, …) are copied into a synthetic section. Prefer `entity:`. | "" | no |
 | `main-hand` | Item in the main hand. | "" | no |
 | `off-hand` | Item in the off-hand. | "" | no |
 | `helmet` | Helmet item. | "" | no |
