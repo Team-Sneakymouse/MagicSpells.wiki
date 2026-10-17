@@ -21,6 +21,7 @@
 * [[Spell chaining]]
 * [[Cast arguments]]
 * [[Expression]]
+* [[PlaceholderAPI Expansion]]
 * [[Modifiers]]
 * [[Modifier Condition List]]
 * [[Spell Effects]]
