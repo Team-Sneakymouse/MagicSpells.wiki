@@ -4,21 +4,24 @@ The fork provides bounded server-thread measurements by configured spell name. C
 
 [Execution source](https://github.com/Team-Sneakymouse/MagicSpells/blob/DvZ/core/src/main/java/com/nisovin/magicspells/util/performance/PerformanceExecution.java)
 
-## Commands
+## Capture through SneakyDiagnostics
+
+The instrumented build replaces `/ms perf` with a provider registered in SneakyDiagnostics. Install the rebuilt MagicSpells and SneakyDiagnostics plugin JARs; the original `2026.10.16-b462388fcc10` release does not expose this provider. No separate API JAR is installed. MagicSpells can still run without SneakyDiagnostics; measurements remain disabled.
 
 ```text
-/ms perf start 60
-/ms perf status
-/ms perf stop
+/diagnostics plugins status
+/diagnostics plugins start 60
+/diagnostics plugins stop
+/diagnostics all start 60
 ```
 
-`start` defaults to 60 seconds and accepts 1–300 seconds. It refuses to replace an active capture. All commands require `magicspells.command.profilereport`.
+`plugins start` defaults to 60 seconds and accepts 1–1800 seconds. It requires `sneakydiagnostics.plugins`; `all` requires `sneakydiagnostics.all`. Both default to operators. `all` captures entities, tick timeline, scheduler and registered plugin measurements under one ID and monotonic deadline. World filters affect only the entity collector.
 
-`stop` finishes early and queues a JSON report under `plugins/MagicSpells/performance/`. The player or console that started the capture receives `[MS-PERF] Saved` and the path after writing succeeds, or a failure message if writing fails. Detailed write errors also go to the console. The recipient remains the capture initiator even if another operator stops it. A queued message does not mean writing has finished. Files remain until removed manually.
+SneakyDiagnostics owns capture control and writes `plugins/SneakyDiagnostics/reports/<capture-id>/plugins-1.json`. Its `providers` array includes a MagicSpells entry with plugin/instrumentation versions, completion reason, coverage and measurements. It logs the report path after writing succeeds. There are no new files under `plugins/MagicSpells/performance/`; old reports remain untouched.
 
-Tab completion suggests `start`, `stop`, and `status`. After `start`, it suggests `15`, `30`, `60`, `120`, and `300` seconds; any integer from 1 through 300 is accepted. With no action, `/ms perf` shows the current status.
+The provider joins captures started after it registers. Reload/unload closes its registration before clearing state, preserving measurements so far and marking that provider incomplete with `provider_unregistered`. Other providers continue. The reloaded provider participates in the next capture. Failed starts roll back, and probe errors appear explicitly in the diagnostics report.
 
-Collection expires against a monotonic wall clock; a subsequent server tick stops the capture and queues its export. In-flight operations may finish after the deadline. Reload/unload writes an active capture and drains queued exports, waiting for any write already in progress.
+Collection expires against the shared monotonic wall clock; new scopes are refused at the deadline even when the next tick is delayed. SneakyDiagnostics stops and writes at tick end. In-flight scopes may finish after the deadline.
 
 ## Measurements
 
@@ -43,7 +46,7 @@ Do not sum inclusive rows. Casts include execution rows, events/tasks can includ
 
 `INVENTORY_SLOTS` is summed across inventory scans. `MATCH_CALLS` counts the three-argument `MagicItems.matches` entry in the innermost measured operation. Outside measured operations, calls appear in `unattributedMatchCalls`. No timer surrounds each comparison. Inventory-scan duration is a matching-cost proxy, not isolated matching time.
 
-Reports include timestamps, elapsed time, server ticks, server/plugin versions, and start/end rolling average MSPT. They contain no player identities or inventory contents. Runnable class labels, especially lambda names, may change between builds; compare spell and operation totals first.
+The capture envelope includes timestamps, the shared start tick, duration and server/plugin versions. Provider measurements include the capture ID, actual collection offsets and elapsed time from the shared monotonic origin. Rolling MSPT belongs to the other diagnostics collectors. They contain no player identities or inventory contents. Runnable class labels, especially lambda names, may change between builds; compare spell and operation totals first.
 
 ## Coverage limits
 
@@ -65,4 +68,4 @@ At most 4,096 operation/spell/detail keys are retained. Further new keys increme
 
 Disabled measurement reads no clock and allocates no recording scope. Ownership uses thread-local frames allocated on first use of each nesting depth and reused afterwards. Scheduling allocates a wrapper and metadata per registration, even while idle. Enabled recording adds clock reads, aggregation, and allocations. Compare captures with each other and also collect an uninstrumented baseline.
 
-The legacy `/ms profilereport` remains unchanged for compatibility. Avoid enabling both profilers when measuring overhead.
+The legacy `/ms profilereport` remains unchanged. Avoid enabling both profilers when measuring overhead.
