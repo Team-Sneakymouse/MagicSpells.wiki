@@ -25,7 +25,20 @@ Collection expires against the shared monotonic wall clock; new scopes are refus
 
 ## Measurements
 
-Reports group measurements by operation, spell owner, and operation detail:
+Instrumentation version `magicspells-execution-2` records independent views of the same scopes:
+
+| Report field | Use |
+| --- | --- |
+| `totals` | All admitted scope calls, inclusive/self/max wall time and counters |
+| `spellTotals` | Per-loaded-spell aggregates, sorted by self time, independent of detailed-key overflow |
+| `operationTotals` | Fixed operation aggregates, independent of detailed-key overflow |
+| `unattributedSpellTotals` | Unowned work and owners outside the loaded-spell snapshot |
+| `omittedSpellTotals` | Combined aggregates for spell rows that cannot fit in the report |
+| `rows` | Optional operation/spell/detail attribution, retaining the original row layout |
+
+These views overlap. Do not add them together. Rank spells using `spellTotals.selfNanos`; a late expensive spell remains visible even after detail capacity is exhausted. Calls and counters in all aggregate views include scopes omitted from `rows`.
+
+Detailed rows identify these operations:
 
 | Operation | Owner | Included work |
 | --- | --- | --- |
@@ -58,13 +71,21 @@ The capture envelope includes timestamps, the shared start tick, duration and se
 
 ## Using a report
 
-1. Capture representative activity. Group self time by spell to find measured cost without adding nested inclusive totals twice.
+1. Capture representative activity. Rank `spellTotals` by self time. Check `totalsComplete`, `spellTotalsComplete`, `operationTotalsComplete` and `detailComplete` separately; detail loss does not invalidate complete aggregate views.
 2. Inspect `task`, `event`, and `passive` rows. Passive ticker task details include `TicksListener$Ticker` and the interval.
 3. Inspect `reagents` and `inventory_scan` for expensive spells. Compare scan duration, matching counts, and invocation volume.
 4. For migration scans, inspect MagicSpells item-updater event rows (`PersistentDataUpdater` / `ChunkMagicItemListener`) rather than a per-spell inventory-open handler — [[ItemTagSpell]] registers mappings into that shared tag-then-update path. Capture ordinary chests, spell menus, and vault interfaces separately under controlled actions; reports do not classify inventory sources.
 5. Repeat a matched test after changing one variable. Verify overall MSPT and stack-level costs separately with Spark.
 
-At most 4,096 operation/spell/detail keys are retained. Further new keys increment `droppedScopes`; their counters are discarded rather than assigned to another spell. Reports with drops have incomplete timing and attribution.
+The old 4,096-key cap was a defensive budget with no documented workload-based sizing. It no longer controls aggregate recording. Each admitted scope always updates global, operation and spell aggregates, even when its detail key is omitted. Counters belong to the innermost scope; an omitted child never charges its counters to its parent. Self time subtracts measured children regardless of detail retention.
+
+Aggregate memory is bounded by the actual loaded spell-name snapshot plus the fixed operation set. Names outside that snapshot share `unattributedSpellTotals` and increment `unknownOwnerScopes`; arbitrary names cannot create unbounded aggregate keys. Unknown operations share `[other]` and increment `unknownOperationScopes`. Reload refreshes the snapshot.
+
+Detail capacity is computed from the existing SneakyDiagnostics protocol-1 allowance of 250,000 values per provider. The calculation reserves worst-case room for metadata, all operation rows, all configured spell rows and both counters before admitting detail keys. `limits.maxDetailKeys` reports the effective capacity; there is no replacement fixed key count or new configuration option. More loaded spells leave less room for detail. Existing keys continue accumulating after capacity is reached; omitted detail scopes increment `detailOverflowScopes`.
+
+If the spell set alone exceeds the export allowance, the report keeps the highest-self-time spell rows and combines the remainder into `omittedSpellTotals`. `omittedSpellRows` exposes that loss of names. Global/operation totals remain available. `omittedDetailRows` and `omittedDetailCalls` describe export omissions; legacy `droppedScopes` is detail-overflow scopes plus omitted detail calls. Labels over the protocol's 1,024-character allowance are truncated and flagged in `truncatedLabels`, `truncatedSpellLabels` and `truncatedDetailLabels` instead of causing the whole provider report to fail.
+
+`totalsComplete` describes admitted, naturally finished server-thread scopes, not every method or all MagicSpells work. `spellTotalsComplete` also requires no unknown owners, omitted spell rows or truncated spell labels; `operationTotalsComplete` also requires no unknown operations. `detailComplete` requires no detail overflow, omitted rows or truncated detail labels. Forced scope closure at stop is counted in `unfinishedScopesAtStop` and marks the views incomplete. The provider's outer `complete` is false if any view is incomplete; inspect the individual flags to use the reliable views.
 
 Disabled measurement reads no clock and allocates no recording scope. Ownership uses thread-local frames allocated on first use of each nesting depth and reused afterwards. Scheduling allocates a wrapper and metadata per registration, even while idle. Enabled recording adds clock reads, aggregation, and allocations. Compare captures with each other and also collect an uninstrumented baseline.
 
