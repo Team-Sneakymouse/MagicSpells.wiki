@@ -29,6 +29,19 @@ The variable name (`varName`) should follow a naming convention:
 
 Built-in `meta_*` names (entity/player/server state) are listed under [Meta variables](#meta-variables); they are not declared with `type:`.
 
+### Persistence and lifecycle
+
+Permanent variables are considered for routine saving every **1,200 server ticks** (not necessarily 60 wall-clock seconds at low TPS). Capture is spread across ticks, with at most 256 variable/map entries visited per capture step. One ordered background writer performs file reads for merging, text formatting, atomic replacement and file synchronization. Slow storage does not build an unbounded queue: there is at most one capture or outstanding write; repeated triggers coalesce and changes remain dirty.
+
+- Mutations during capture or writing remain pending unless their exact dirty generation was saved successfully. Failed writes remain dirty and retry on a subsequent save cycle.
+- Existing `GLOBAL.txt`, `PLAYER_<id>.txt` / legacy player-name files, character keys and `LOC_<variable>.txt` formats are retained. Player saves preserve unknown keys and character values outside the captured in-memory subset. Existing legacy-name files retain their save-path precedence.
+- Explicit save calls, player quit saves and reads that must observe outstanding writes remain **blocking durability barriers**. Joining may therefore wait for a pending write. Routine saves do not wait for storage.
+- Reload checks the final flush before destructive teardown; disable drains the writer before clearing variables. If a final flush fails, MagicSpells reports the failure and refuses to discard unsaved state. There is no flush timeout; hung storage can delay these lifecycle operations. Storage failures or forced process termination cannot guarantee durability.
+- Offline player saves use cached/online identity resolution, not blocking offline lookups. Unresolved identities remain dirty and prevent a successful final flush; the error does not expose player names.
+- At debug level 2, identity-free persistence messages report capture duration, maximum capture-step duration, outstanding/queued work, write duration, failure count and remaining dirty scope counts. No variable values are logged by these messages.
+
+Plugin integrations must mutate/capture variables on the server thread. Persistence writers never traverse live variable maps, regions, players or Bukkit objects. Direct mutations that bypass `VariableManager` still require the integration to mark the appropriate data dirty.
+
 ### General Configuration:
 
 | Option | Description | Variable Type | Default Value |
