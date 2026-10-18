@@ -1,4 +1,4 @@
-**This section details the `mana.yml` file and all the options within it. The default `mana.yml` can be found [here](https://github.com/Team-Sneakymouse/MagicSpells/blob/DvZ/core/src/main/resources/mana.yml).**
+**This section details the `mana.yml` file and all the options within it. The default `mana.yml` can be found [here](https://github.com/Team-Sneakymouse/MagicSpells/blob/main/core/src/main/resources/mana.yml).**
 
 | Option | Description | Default Value |
 |---|---|---|

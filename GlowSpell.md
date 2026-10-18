@@ -1,4 +1,4 @@
-[Source Code](https://github.com/Team-Sneakymouse/MagicSpells/blob/DvZ/core/src/main/java/com/nisovin/magicspells/spells/targeted/ext/GlowSpell.java)
+[Source Code](https://github.com/Team-Sneakymouse/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/ext/GlowSpell.java)
 
 ```yml
 spell-class: ".targeted.ext.GlowSpell"

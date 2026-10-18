@@ -1,4 +1,4 @@
-[Source Code](https://github.com/Team-Sneakymouse/MagicSpells/blob/DvZ/core/src/main/java/com/nisovin/magicspells/spells/command/TomeSpell.java)
+[Source Code](https://github.com/Team-Sneakymouse/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/command/TomeSpell.java)
 
 ```yml
 spell-class: ".command.TomeSpell"

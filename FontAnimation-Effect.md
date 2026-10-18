@@ -1,6 +1,6 @@
 **Description:** Play an animation on the player's screen using a resource pack font and a rapidly updating Title effect.
 
-[Source Code](https://github.com/Team-Sneakymouse/MagicSpells/blob/DvZ/core/src/main/java/com/nisovin/magicspells/spelleffects/effecttypes/FontAnimationEffect.java)
+[Source Code](https://github.com/Team-Sneakymouse/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spelleffects/effecttypes/FontAnimationEffect.java)
 
 ### Configuration:
 

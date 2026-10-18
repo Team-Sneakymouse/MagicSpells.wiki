@@ -1,4 +1,4 @@
-[Source Code](https://github.com/Team-Sneakymouse/MagicSpells/blob/DvZ/core/src/main/java/com/nisovin/magicspells/spells/PassiveSpell.java)
+[Source Code](https://github.com/Team-Sneakymouse/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/PassiveSpell.java)
 
 ```yml
 spell-class: ".PassiveSpell"
@@ -102,7 +102,7 @@ triggers:
 | `leftclickitem` | Fires whenever a player left-clicks. | `item1\|item2\|...` where `item` follows the [[Cast Items]] format. | `true` | `false` | `false` |
 | `loadcharacter` | Requires **SneakyCharacterManager**. Fires whenever a player loads a character. | `true` to only trigger when a characters save file is first created or `false` to only trigger when the characters save file already existed. Leave empty to trigger in both cases. | `true` | `false` | `false` |
 | `magicspellsloaded` | Fires whenever the plugin finishes loading. | | `false` | `false` | `false` |
-| `manachange` | Fires whenever a player's mana changes. | Comma-separated list of [mana change reasons](https://github.com/Team-Sneakymouse/MagicSpells/blob/DvZ/core/src/main/java/com/nisovin/magicspells/mana/ManaChangeReason.java) | `true` | `false` | `false` |
+| `manachange` | Fires whenever a player's mana changes. | Comma-separated list of [mana change reasons](https://github.com/Team-Sneakymouse/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/mana/ManaChangeReason.java) | `true` | `false` | `false` |
 | `missarrow` | Fires whenever an entity misses an arrow shot. | `item1\|item2\|...` where `item` follows the [[Cast Items]] format. | `false` | `true` | `false` |
 | `mount` | Fires whenever the caster mounts an entity. | | `true` | `false` | `false` |
 | `offhandswap` | Fires whenever a player swaps their items between their main hand and offhand. | | `true` | `false` | `false` |

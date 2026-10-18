@@ -2,7 +2,7 @@
 
 The fork provides bounded server-thread measurements by configured spell name. Collection is disabled by default and independent of `enable-profiling` and debug logging. It measures shared execution paths, not every Java method or all server work.
 
-[Execution source](https://github.com/Team-Sneakymouse/MagicSpells/blob/DvZ/core/src/main/java/com/nisovin/magicspells/util/performance/PerformanceExecution.java)
+[Execution source](https://github.com/Team-Sneakymouse/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/util/performance/PerformanceExecution.java)
 
 ## Capture through SneakyDiagnostics
 

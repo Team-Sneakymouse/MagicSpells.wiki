@@ -15,8 +15,8 @@ GitHub wiki URLs use spaces as hyphens in page names; link with `[[Page Title]]`
 
 Mirror strong examples such as [[ConjureSpell]] or [[DummySpell]]:
 
-1. **Source (DvZ)** — link to this fork’s Java on the `DvZ` branch, e.g.  
-   `https://github.com/Team-Sneakymouse/MagicSpells/blob/DvZ/core/src/main/java/.../YourSpell.java`
+1. **Source (main)** — link to this fork’s Java on the `main` branch, e.g.  
+   `https://github.com/Team-Sneakymouse/MagicSpells/blob/main/core/src/main/java/.../YourSpell.java`
 2. **spell-class fence** — fenced YAML with the exact `spell-class` (or effect `effect:` name).
 3. **Description** — short intent paragraph.
 4. **Shared-options callout** — use the text below (buff types also mention Buff Spell).
@@ -41,7 +41,7 @@ When a class, option, or page is deprecated or removed, put this near the top of
 
 - Name what was removed and why in one short clause.
 - Link the preferred replacement page.
-- Point `Last source:` at a blob or commit URL for the last revision that still contained the type (not necessarily `DvZ` HEAD).
+- Point `Last source:` at a blob or commit URL for the last revision that still contained the type (not necessarily `main` HEAD).
 
 Example shape:
 

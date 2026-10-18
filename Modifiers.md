@@ -2,7 +2,7 @@
 
 Modifiers allow an action to take place when a condition is met upon a spell being cast. For example, spells can require a condition to pass to be cast successfully.
 
-[Source Code](https://github.com/Team-Sneakymouse/MagicSpells/tree/DvZ/core/src/main/java/com/nisovin/magicspells/castmodifiers)
+[Source Code](https://github.com/Team-Sneakymouse/MagicSpells/tree/main/core/src/main/java/com/nisovin/magicspells/castmodifiers)
 
 
 
@@ -208,6 +208,6 @@ When `[operator]` is mentioned in the **ConditionVar**, the following operators 
 | `variable` | If the condition passes, the variable modification specified in **Value** will be done. Example: - variable test=1 variable test;=2 | [[VarMod\|Variable-Modification#variable-modifier-action]] |
 | `string` | If the condition passes, the string variable specified in **Value** will be set to the value also specified there. This action is a shorthand for: `variable stringVar;=newValue` | Format: `stringVar newValue`. |
 
-[Source Code](https://github.com/Team-Sneakymouse/MagicSpells/blob/DvZ/core/src/main/java/com/nisovin/magicspells/castmodifiers/ModifierType.java)
+[Source Code](https://github.com/Team-Sneakymouse/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/castmodifiers/ModifierType.java)
 
 #### [**Back To Top**](#configuration)

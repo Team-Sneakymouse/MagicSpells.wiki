@@ -1,4 +1,4 @@
-**This section details the [`general.yml`](https://github.com/Team-Sneakymouse/MagicSpells/blob/DvZ/core/src/main/resources/general.yml) file and all the options within it.**
+**This section details the [`general.yml`](https://github.com/Team-Sneakymouse/MagicSpells/blob/main/core/src/main/resources/general.yml) file and all the options within it.**
 
 | Option | Description | Default Value |
 |---|---|---|

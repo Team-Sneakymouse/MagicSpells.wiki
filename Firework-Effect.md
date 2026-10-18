@@ -1,6 +1,6 @@
 **Description:** Plays a firework explosion¸.
 
-[Source Code](https://github.com/Team-Sneakymouse/MagicSpells/blob/DvZ/core/src/main/java/com/nisovin/magicspells/spelleffects/effecttypes/FireworksEffect.java)
+[Source Code](https://github.com/Team-Sneakymouse/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spelleffects/effecttypes/FireworksEffect.java)
 
 ### Configuration:
 

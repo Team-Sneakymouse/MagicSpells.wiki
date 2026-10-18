@@ -1,4 +1,4 @@
-[Source Code](https://github.com/Team-Sneakymouse/MagicSpells/blob/DvZ/core/src/main/java/com/nisovin/magicspells/util/compat/placeholderapi/MagicSpellsPlaceholderExpansion.java)
+[Source Code](https://github.com/Team-Sneakymouse/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/util/compat/placeholderapi/MagicSpellsPlaceholderExpansion.java)
 
 # Description
 

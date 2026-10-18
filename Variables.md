@@ -66,7 +66,7 @@ Plugin integrations must mutate/capture variables on the server thread. Persiste
 ---
 
 ### Meta variables:
-Meta variables are special variables that help you access or modify special data regarding an entity, player, server, or other. An example is getting the server's player count, setting a player's compass target location, etc. A list of these variables can be found [here](https://github.com/Team-Sneakymouse/MagicSpells/blob/DvZ/core/src/main/java/com/nisovin/magicspells/util/managers/VariableManager.java#L89), but note that they have to start with `meta_` (e.g. `meta_location_x`).
+Meta variables are special variables that help you access or modify special data regarding an entity, player, server, or other. An example is getting the server's player count, setting a player's compass target location, etc. A list of these variables can be found [here](https://github.com/Team-Sneakymouse/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/util/managers/VariableManager.java#L89), but note that they have to start with `meta_` (e.g. `meta_location_x`).
 
 ---
 ### Variable Types:
