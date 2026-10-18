@@ -14,7 +14,7 @@ Here's a list of MS placeholders:
 - For documentation, required parameters are in `<>`, optional are in `[]`.
 - PAPI placeholders can be resolved by non-player entities - the expansion does its own logic for such cases.
 - Variable placeholders do not work for non-player entities unless the variable is of a global type.
-- You cannot put MS placeholders inside each other (e.g. `%var:%arg:1:0%:0%`). One must end before another is specified. You can however put PAPI's inner placeholders inside each other (e.g. `%a_{b_{c}}%`). [MS has a PAPI Expansion](https://github.com/JasperLorelai/Expansion-MagicSpells) with which you can do something like: `str-cast-self: %papi:ms_cooldown_now_{ms_selectedspell},0% seconds left`
+- You cannot put MS placeholders inside each other (e.g. `%var:%arg:1:0%:0%`). One must end before another is specified. You can however put PAPI's inner placeholders inside each other (e.g. `%a_{b_{c}}%`). MagicSpells ships a built-in [[PlaceholderAPI Expansion]] (`%ms_...%`); e.g. `str-cast-self: %papi:ms_cooldown_now_{ms_selectedspell},0% seconds left`
 
 | Format | Description |
 |--------|-------------|
