@@ -1976,13 +1976,13 @@
       "category": "buff",
       "options": [
         {
-          "key": "effects",
-          "configData": false,
+          "key": "preset",
+          "configData": true,
           "inWiki": true
         },
         {
-          "key": "preset",
-          "configData": true,
+          "key": "voice-effects",
+          "configData": false,
           "inWiki": true
         }
       ],
