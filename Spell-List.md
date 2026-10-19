@@ -215,6 +215,7 @@ Skim the one-liners to pick a type, then open the spell page. Agents: start at [
 
 ## External:
 * [[Disguise Spell]] (`.buff.ext.DisguiseSpell`) — disguise as another entity (requires LibsDisguises)
+* [[Voice Effect Spell]] (`.buff.ext.VoiceEffectSpell`) — apply a SneakyConfigurableVoice preset or effect chain while the buff is active
 
 ## Internal:
 * [[Armor Spell]] (`.buff.ArmorSpell`) — equip temporary summoned armor for the duration

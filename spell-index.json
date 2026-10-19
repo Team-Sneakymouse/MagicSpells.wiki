@@ -1,16 +1,16 @@
 {
-  "generated": "2026-10-12",
+  "generated": "2026-10-19",
   "coverage": {
-    "spells": 199,
-    "optionsTotal": 1578,
-    "optionsConfigDataYes": 616,
-    "optionsConfigDataNo": 962,
-    "pctConfigDataYes": 39.0,
+    "spells": 200,
+    "optionsTotal": 1580,
+    "optionsConfigDataYes": 617,
+    "optionsConfigDataNo": 963,
+    "pctConfigDataYes": 39.1,
     "byCategory": {
       "buff": {
-        "options": 130,
-        "configDataYes": 49,
-        "pct": 37.7
+        "options": 132,
+        "configDataYes": 50,
+        "pct": 37.9
       },
       "command": {
         "options": 115,
@@ -1962,6 +1962,27 @@
         {
           "key": "skin-name",
           "configData": false,
+          "inWiki": true
+        }
+      ],
+      "wikiMissingOptions": [],
+      "javaOnlyOptions": [],
+      "undocumented": false
+    },
+    {
+      "class": "VoiceEffectSpell",
+      "spellClass": ".buff.ext.VoiceEffectSpell",
+      "wiki": "Voice-Effect-Spell.md",
+      "category": "buff",
+      "options": [
+        {
+          "key": "effects",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "preset",
+          "configData": true,
           "inWiki": true
         }
       ],

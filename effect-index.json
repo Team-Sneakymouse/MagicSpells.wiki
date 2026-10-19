@@ -1,5 +1,5 @@
 {
-  "generated": "2026-10-12",
+  "generated": "2026-10-19",
   "effects": [
     {
       "name": "armorstand",
@@ -513,6 +513,11 @@
       "wiki": "Particles-Effect.md",
       "options": [
         {
+          "key": "argb-color",
+          "configData": true,
+          "inWiki": true
+        },
+        {
           "key": "arrival-time",
           "configData": true,
           "inWiki": true
@@ -573,6 +578,16 @@
           "inWiki": true
         },
         {
+          "key": "spell.color",
+          "configData": true,
+          "inWiki": true
+        },
+        {
+          "key": "spell.power",
+          "configData": true,
+          "inWiki": true
+        },
+        {
           "key": "static-destination",
           "configData": false,
           "inWiki": true
@@ -584,6 +599,36 @@
         },
         {
           "key": "to-color",
+          "configData": true,
+          "inWiki": true
+        },
+        {
+          "key": "trail.color",
+          "configData": true,
+          "inWiki": true
+        },
+        {
+          "key": "trail.duration",
+          "configData": true,
+          "inWiki": true
+        },
+        {
+          "key": "trail.origin",
+          "configData": true,
+          "inWiki": true
+        },
+        {
+          "key": "trail.target",
+          "configData": true,
+          "inWiki": true
+        },
+        {
+          "key": "trail.target-offset",
+          "configData": true,
+          "inWiki": true
+        },
+        {
+          "key": "trail.target-relative-offset",
           "configData": true,
           "inWiki": true
         },
@@ -635,6 +680,11 @@
       "wiki": "Particles-Effect.md",
       "options": [
         {
+          "key": "argb-color",
+          "configData": true,
+          "inWiki": true
+        },
+        {
           "key": "arrival-time",
           "configData": true,
           "inWiki": true
@@ -695,6 +745,16 @@
           "inWiki": true
         },
         {
+          "key": "spell.color",
+          "configData": true,
+          "inWiki": true
+        },
+        {
+          "key": "spell.power",
+          "configData": true,
+          "inWiki": true
+        },
+        {
           "key": "static-destination",
           "configData": false,
           "inWiki": true
@@ -706,6 +766,36 @@
         },
         {
           "key": "to-color",
+          "configData": true,
+          "inWiki": true
+        },
+        {
+          "key": "trail.color",
+          "configData": true,
+          "inWiki": true
+        },
+        {
+          "key": "trail.duration",
+          "configData": true,
+          "inWiki": true
+        },
+        {
+          "key": "trail.origin",
+          "configData": true,
+          "inWiki": true
+        },
+        {
+          "key": "trail.target",
+          "configData": true,
+          "inWiki": true
+        },
+        {
+          "key": "trail.target-offset",
+          "configData": true,
+          "inWiki": true
+        },
+        {
+          "key": "trail.target-relative-offset",
           "configData": true,
           "inWiki": true
         },
