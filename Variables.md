@@ -35,12 +35,15 @@ Permanent variables are considered for routine saving every **1,200 server ticks
 
 - Mutations during capture or writing remain pending unless their exact dirty generation was saved successfully. Failed writes remain dirty and retry on a subsequent save cycle.
 - Existing `GLOBAL.txt`, `PLAYER_<id>.txt` / legacy player-name files, character keys and `LOC_<variable>.txt` formats are retained. Player saves preserve unknown keys and character values outside the captured in-memory subset. Existing legacy-name files retain their save-path precedence.
-- Explicit save calls, player quit saves and reads that must observe outstanding writes remain **blocking durability barriers**. Joining may therefore wait for a pending write. Routine saves do not wait for storage.
+- Player quit requests saving without waiting for storage. Until that save completes, the latest values remain in memory; disconnect is not itself a durability barrier, so a process crash can lose pending changes. A quick rejoin uses dirty in-memory values instead of overwriting them with older disk data.
+- Joining waits only for conflicting work for that player, not an unrelated player/global/location save. A name change sharing the same UUID first persists any dirty old-name state. Unrelated joins do not cancel captures. Explicit public save calls and final reload/disable flushes remain **blocking durability barriers**; routine saves and quit requests do not wait for storage.
 - Reload checks the final flush before destructive teardown; disable drains the writer before clearing variables. If a final flush fails, MagicSpells reports the failure and refuses to discard unsaved state. There is no flush timeout; hung storage can delay these lifecycle operations. Storage failures or forced process termination cannot guarantee durability.
 - Offline player saves use cached/online identity resolution, not blocking offline lookups. Unresolved identities remain dirty and prevent a successful final flush; the error does not expose player names.
-- At debug level 2, identity-free persistence messages report capture duration, maximum capture-step duration, outstanding/queued work, write duration, failure count and remaining dirty scope counts. No variable values are logged by these messages.
+- At debug level 2, identity-free persistence messages report capture duration, maximum capture-step duration, in-flight work, write duration, failure count and remaining dirty scope count. No variable values are logged by these messages.
 
-Plugin integrations must mutate/capture variables on the server thread. Persistence writers never traverse live variable maps, regions, players or Bukkit objects. Direct mutations that bypass `VariableManager` still require the integration to mark the appropriate data dirty.
+Plugin integrations must mutate/capture variables on the server thread. Persistence writers never traverse live variable maps, regions, players or Bukkit objects. Direct mutations that bypass manager setters require `VariableManager.markDirty(variable, playerName)` afterward. `getDirtyPlayerVariables()` is a read-only snapshot; do not modify it to request persistence.
+
+Player/global string files preserve historical newline flattening: an actual newline becomes literal `n`; literal backslash-plus-`n` text is unchanged. This is not reversible multiline storage.
 
 ### General Configuration:
 
