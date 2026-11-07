@@ -9,11 +9,11 @@ This spell can be cast by/on all living entities.
 
 # Description
 While this buff is active, the target's outgoing Simple Voice Chat audio is processed by
-[SneakyConfigurableVoice](https://github.com/Team-Sneakymouse/SneakyConfigurableVoice): either a **named preset**
+[SneakyVoiceChat](https://github.com/Team-Sneakymouse/SneakyVoiceChat): either a **named preset**
 from that plugin's `config.yml` (`presets:`), or an inline **voice-effect chain**. When the buff ends, those effects are
 cleared for the target.
 
-**SneakyConfigurableVoice is required for this spell!**
+**SneakyVoiceChat is required for this spell!**
 
 Assignments are last-writer-wins on the voice plugin (same UUID). Another plugin or spell that also sets voice effects
 for the same player can overwrite or clear this buff's chain.
@@ -29,8 +29,8 @@ The buff spell doesn't have **Uses**.
 # Configuration
 | Option | Description | Default Value | ConfigData |
 |---|---|---|---|
-| `preset` | Name of a SneakyConfigurableVoice config preset (e.g. `radio`). Ignored when `voice-effects` is set. | `""` | yes |
-| `voice-effects` | Ordered list of voice effect stages (same shape as SneakyConfigurableVoice presets). Each entry needs `type` plus typed params (`cutoffHz`/`hz`, `ratio`, `drive`, `bits`/`downsample`, `rateHz`/`depth`, `delayMs`/`feedback`/`mix`, `room`/`damping`/`mix`, or `p0`/`p1`/`p2`). | null | no |
+| `preset` | Name of a SneakyVoiceChat config preset (e.g. `radio`). Ignored when `voice-effects` is set. | `""` | yes |
+| `voice-effects` | Ordered list of voice effect stages (same shape as SneakyVoiceChat presets). Each entry needs `type` plus typed params (`cutoffHz`/`hz`, `ratio`, `drive`, `bits`/`downsample`, `rateHz`/`depth`, `delayMs`/`feedback`/`mix`, `room`/`damping`/`mix`, or `p0`/`p1`/`p2`). | null | no |
 
 Supported `type` values: `HIGH_PASS`, `LOW_PASS`, `GAIN`, `DISTORTION`, `BITCRUSH`, `TREMOLO`, `ECHO`, `REVERB`, `PITCH`.
 
