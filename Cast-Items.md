@@ -11,6 +11,15 @@ Spell cast-item lists (`cast-item(s)`, `left-click-cast-item(s)`, `right-click-c
 
 
 
+## Click-item activation
+
+- `right-click-cast-item(s)` also activates when right-clicking an entity, using the item in the hand reported by the interaction event.
+- `left-click-cast-item(s)` also activates on direct player melee hits, using the main-hand item. Projectile and sweep damage are not additional triggers.
+- When a matching entity click passes the existing learned-spell, permission and global-cooldown checks and queues a cast, the entity event is cancelled. This prevents the normal entity interaction or melee damage; it does not guarantee that the deferred spell cast succeeds.
+- Exact-item and `#tag` matching use the same rules as air/block clicks. A handled melee cast also suppresses the associated bound-spell cast through the existing short suppression window.
+
+For passive `leftclickitem`, `rightclickitem`, and `playeranimate` triggers, a supplied item list remains a restriction even when its entries cannot be resolved. If no entries resolve, the trigger does not activate with any item. Mixed valid/invalid lists match only the valid entries. Omitting the trigger variable, or supplying an empty variable, retains unrestricted behavior.
+
 # Configuration:
 
 The cast-item format is very simple (JSON stringified): `itemType{itemData, itemData,...}`. Here's what can you type in `itemData`:
