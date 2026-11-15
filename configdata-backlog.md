@@ -1,6 +1,6 @@
 # ConfigData backlog
 
-_Generated 2026-10-19 from [`spell-index.json`](spell-index.json). Regenerate: `python3 scripts/wiki/report-configdata-backlog.py`._
+_Generated 2026-11-15 from [`spell-index.json`](spell-index.json). Regenerate: `python3 scripts/wiki/report-configdata-backlog.py`._
 
 Use this list when deciding which spell options should gain `getConfigData*` / `ConfigDataUtil` support. Do **not** flip wiki ConfigData cells without Java changes.
 

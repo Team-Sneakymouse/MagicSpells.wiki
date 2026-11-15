@@ -67,6 +67,7 @@ You can also make something called "mini spell config", but it's highly restrict
 | `prerequisites` | A list of spells that the caster is required to already know in order to **learn** this spell. | String List | null |
 | `replaces` | Define a list of spells that this spell would replace upon when it gets learned by the caster. | String List | null |
 | `precludes` | A list of spells the player can no longer **learn** if they know this spell. | String List | null |
+| `block-causes` | Causes recorded on the temporary block changes this spell makes (spells that use the Altered Block Manager: Replace, Destroy, Wall, Pulser, ThrowBlock, Entomb, Bomb, Materialize, Carpet, Fireball, Paste, Walkway, Lilywalk, Frostwalk). One name or a list from SneakyUtils' fixed set: `damage`, `explosion`, `fire`, `decoration`. `explosion` and `fire` also count as `damage`, so give only the most specific one. Tools such as [[UndoSpell]]'s `causes` and the SneakyPaladins wrench mend by cause. Unknown names are reported on load and ignored. | String or String List | none |
 | `restrict-to-worlds` | List of worlds this spell would be restricted to. It would not be castable in any other world. | String List | null |
 | `sound-on-cooldown` | Plays the sound by defined if the spell is currently on cooldown, at a constant volume and pitch value of 1. | String | Defined in `general.yml` |
 | `sound-missing-reagents` | Plays the sound by defined if the caster is missing the reagents required, at a constant volume and pitch value of 1. | String | Defined in `general.yml` |

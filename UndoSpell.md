@@ -21,6 +21,7 @@ For undoing an entire PasteSpell cast at once (not a location radius), use [[Und
 | `power-affects-radius` | Should the radius be affected by the spell's power? | true | yes |
 | `apply-physics` | Should a block update be forced when the change is undone? | true | no |
 | `spells` | Internal names of spells whose temporary changes to undo. If omitted or empty, all Altered Block Manager changes in the radius are undone. | null | no |
+| `causes` | Only undo changes with one of these causes (`damage`, `explosion`, `fire`, `decoration`; see `block-causes` in [[Spell Configuration]]). `damage` also matches `explosion` and `fire`. Combined with `spells`, a change must match both. If omitted or empty, causes are not checked; if every entry is invalid, the spell undoes nothing. | null | no |
 
 # Example:
 
@@ -31,4 +32,15 @@ undo:
     radius: 5
     spells:
         - replace1
+```
+
+Mend damage of any kind (including explosions and fire) instead of listing spells:
+
+```yaml
+wrench-undo:
+    spell-class: ".targeted.UndoSpell"
+    point-blank: false
+    radius: 3
+    causes:
+        - damage
 ```

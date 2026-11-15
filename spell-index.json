@@ -1,10 +1,10 @@
 {
-  "generated": "2026-10-19",
+  "generated": "2026-11-15",
   "coverage": {
-    "spells": 200,
-    "optionsTotal": 1580,
+    "spells": 199,
+    "optionsTotal": 1579,
     "optionsConfigDataYes": 617,
-    "optionsConfigDataNo": 963,
+    "optionsConfigDataNo": 962,
     "pctConfigDataYes": 39.1,
     "byCategory": {
       "buff": {
@@ -23,14 +23,14 @@
         "pct": 26.9
       },
       "instant": {
-        "options": 386,
+        "options": 384,
         "configDataYes": 189,
-        "pct": 49.0
+        "pct": 49.2
       },
       "targeted": {
-        "options": 791,
+        "options": 792,
         "configDataYes": 336,
-        "pct": 42.5
+        "pct": 42.4
       }
     }
   },
@@ -3656,27 +3656,6 @@
         {
           "key": "y-offset",
           "configData": true,
-          "inWiki": true
-        }
-      ],
-      "wikiMissingOptions": [],
-      "javaOnlyOptions": [],
-      "undocumented": false
-    },
-    {
-      "class": "ItemTagSpell",
-      "spellClass": ".instant.ItemTagSpell",
-      "wiki": "ItemTagSpell.md",
-      "category": "instant",
-      "options": [
-        {
-          "key": "internal-name",
-          "configData": false,
-          "inWiki": true
-        },
-        {
-          "key": "mapping",
-          "configData": false,
           "inWiki": true
         }
       ],
@@ -9838,6 +9817,11 @@
       "options": [
         {
           "key": "apply-physics",
+          "configData": false,
+          "inWiki": true
+        },
+        {
+          "key": "causes",
           "configData": false,
           "inWiki": true
         },
