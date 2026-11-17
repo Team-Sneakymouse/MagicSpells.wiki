@@ -39,7 +39,8 @@ Stored variable types are registered with **SneakyVariables** and read/written o
 
 - `permanent: true` (default) stores values in the shared database; `permanent: false` keeps values in this server's memory only.
 - Reloading MagicSpells re-registers definitions (`undefineAll` then `define`) but does **not** flush or clear stored values.
-- Offline reads (`/ms variable show` for an offline player, PlaceholderAPI `%ms_offlinevar_...%`) use SneakyVariables' offline API. PAPI fills a small async cache on first miss (returns `""` until filled), refreshes after quit, and drops the cache on join.
+- Offline reads (`/ms variable show` for an offline player) use SneakyVariables' offline API.
+- PlaceholderAPI: variables are `%sneakyvariables_<name>%` (SneakyVariables), not `%ms_variable_...%` / `%ms_offlinevar_...%`.
 - Variable access is main-thread only. Boss bars, exp bars, scoreboard objectives and CoreProtect logging react to `VariableChangeEvent` (CoreProtect only for `ChangeCause.API` on the server where the change happened).
 - For **global** number variables, `+` / `-` mods use SneakyVariables' atomic `add`, so concurrent adds from different servers both count. Other operations (`=`, `*`, `/`, …) remain last-write-wins sets.
 

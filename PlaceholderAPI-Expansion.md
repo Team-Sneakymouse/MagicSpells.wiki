@@ -17,12 +17,11 @@ Use these from other plugins as `%ms_...%`, or inside MagicSpells strings/expres
 
 ## Placeholders
 
+Variable placeholders moved to **SneakyVariables**: `%ms_variable_[varName]%` is now `%sneakyvariables_[varName]%`, with the same `max_`, `min_`, `debug_` prefixes and `,(precision)`; `%ms_offlinevar_[varName]%` is now `%sneakyvariables_offline_[varName]%`. See the SneakyVariables README.
+
+
 | Placeholder | Description | Requires target |
 |-------------|-------------|-----------------|
-| `%ms_variable_[varName],(precision)%` | Variable value (string or number). | If the variable is not global. |
-| `%ms_variable_max_[varName],(precision)%` | Variable maximum. | No |
-| `%ms_variable_min_[varName],(precision)%` | Variable minimum. | No |
-| `%ms_offlinevar_...%` | Same shapes as `%ms_variable_...%`, including offline players (permanent player variables). | See description |
 | `%ms_cooldown_[spellName],(precision)%` | Configured spell cooldown. | No |
 | `%ms_cooldown_now_[spellName],(precision)%` | Remaining cooldown for the target. | Yes |
 | `%ms_charges_[spellName]%` | Configured spell charges. | No |
