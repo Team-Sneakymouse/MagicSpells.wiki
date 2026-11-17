@@ -16,14 +16,18 @@ The variable name (`varName`) should follow a naming convention:
 
 | type | When to use | Java kind |
 |---|---|---|
-| [`global`](#global-type) | Shared numeric value for the whole server (no owner) | Double |
+| [`global`](#global-type) | Shared numeric value across the network (no owner) | Double |
 | [`player`](#player-type) | Per-player numeric value | Double |
-| [`globalstring`](#globalstring-type) | Shared string for the whole server (no owner) | String |
+| [`globalstring`](#globalstring-type) | Shared string across the network (no owner) | String |
 | [`playerstring`](#playerstring-type) | Per-player string | String |
-| [`character`](#character-type) | Per-character numeric value (SneakyCharacterManager) | Double |
-| [`characterstring`](#characterstring-type) | Per-character string (SneakyCharacterManager) | String |
-| [`locationvariable`](#locationvariable-type) | Numeric value keyed by block/region location | Double |
-| [`locationstringvariable`](#locationstringvariable-type) | String value keyed by block/region location | String |
+| [`character`](#character-type) | Per-character numeric value (via SneakyVariables / SneakyCharacterManager) | Double |
+| [`characterstring`](#characterstring-type) | Per-character string | String |
+| [`location`](#location-type) | Global numeric value keyed by block position | Double |
+| [`locationstring`](#locationstring-type) | Global string value keyed by block position | String |
+| [`playerlocation`](#playerlocation-type) | Per-player numeric value keyed by block position | Double |
+| [`playerlocationstring`](#playerlocationstring-type) | Per-player string value keyed by block position | String |
+| [`characterlocation`](#characterlocation-type) | Per-character numeric value keyed by block position | Double |
+| [`characterlocationstring`](#characterlocationstring-type) | Per-character string value keyed by block position | String |
 | [`distancetolocation`](#distancetolocation-type) | Read-only distance from a player to a fixed location | Double |
 | [`squareddistancetolocation`](#squareddistancetolocation-type) | Same as distance, but squared (cheaper comparisons) | Double |
 
@@ -31,27 +35,21 @@ Built-in `meta_*` names (entity/player/server state) are listed under [Meta vari
 
 ### Persistence and lifecycle
 
-Permanent variables are considered for routine saving every **1,200 server ticks** (not necessarily 60 wall-clock seconds at low TPS). Capture is spread across ticks, with at most 256 variable/map entries visited per capture step. One ordered background writer performs file reads for merging, text formatting, atomic replacement and file synchronization. Slow storage does not build an unbounded queue: there is at most one capture or outstanding write; repeated triggers coalesce and changes remain dirty.
+Stored variable types are registered with **SneakyVariables** and read/written only through it. MagicSpells no longer reads or writes `plugins/MagicSpells/vars/`.
 
-- Mutations during capture or writing remain pending unless their exact dirty generation was saved successfully. Failed writes remain dirty and retry on a subsequent save cycle.
-- Existing `GLOBAL.txt`, `PLAYER_<id>.txt` / legacy player-name files, character keys and `LOC_<variable>.txt` formats are retained. Player saves preserve unknown keys and character values outside the captured in-memory subset. Existing legacy-name files retain their save-path precedence.
-- Player quit requests saving without waiting for storage. Until that save completes, the latest values remain in memory; disconnect is not itself a durability barrier, so a process crash can lose pending changes. A quick rejoin uses dirty in-memory values instead of overwriting them with older disk data.
-- Joining waits only for conflicting work for that player, not an unrelated player/global/location save. A name change sharing the same UUID first persists any dirty old-name state. Unrelated joins do not cancel captures. Explicit public save calls and final reload/disable flushes remain **blocking durability barriers**; routine saves and quit requests do not wait for storage.
-- Reload checks the final flush before destructive teardown; disable drains the writer before clearing variables. If a final flush fails, MagicSpells reports the failure and refuses to discard unsaved state. There is no flush timeout; hung storage can delay these lifecycle operations. Storage failures or forced process termination cannot guarantee durability.
-- Offline player saves use cached/online identity resolution, not blocking offline lookups. Unresolved identities remain dirty and prevent a successful final flush; the error does not expose player names.
-- At debug level 2, identity-free persistence messages report capture duration, maximum capture-step duration, in-flight work, write duration, failure count and remaining dirty scope count. No variable values are logged by these messages.
-
-Plugin integrations must mutate/capture variables on the server thread. Persistence writers never traverse live variable maps, regions, players or Bukkit objects. Direct mutations that bypass manager setters require `VariableManager.markDirty(variable, playerName)` afterward. `getDirtyPlayerVariables()` is a read-only snapshot; do not modify it to request persistence.
-
-Player/global string files preserve historical newline flattening: an actual newline becomes literal `n`; literal backslash-plus-`n` text is unchanged. This is not reversible multiline storage.
+- `permanent: true` (default) stores values in the shared database; `permanent: false` keeps values in this server's memory only.
+- Reloading MagicSpells re-registers definitions (`undefineAll` then `define`) but does **not** flush or clear stored values.
+- Offline reads (`/ms variable show` for an offline player, PlaceholderAPI `%ms_offlinevar_...%`) use SneakyVariables' offline API. PAPI fills a small async cache on first miss (returns `""` until filled), refreshes after quit, and drops the cache on join.
+- Variable access is main-thread only. Boss bars, exp bars, scoreboard objectives and CoreProtect logging react to `VariableChangeEvent` (CoreProtect only for `ChangeCause.API` on the server where the change happened).
+- For **global** number variables, `+` / `-` mods use SneakyVariables' atomic `add`, so concurrent adds from different servers both count. Other operations (`=`, `*`, `/`, …) remain last-write-wins sets.
 
 ### General Configuration:
 
 | Option | Description | Variable Type | Default Value |
 |---|---|---|---|
-| `type` | Defines the information the variable can contain. Valid types: [`global`](#global-type), [`player`](#player-type), [`globalstring`](#globalstring-type), [`playerstring`](#playerstring-type), [`character`](#character-type), [`characterstring`](#characterstring-type), [`locationvariable`](#locationvariable-type), [`locationstringvariable`](#locationstringvariable-type), [`distancetolocation`](#distancetolocation-type), and [`squareddistancetolocation`](#squareddistancetolocation-type). | String | global |
-| `permanent` | Defines if this variable's value should be saved during reloads/restarts. | Boolean | `true` |
-| `log-in-coreprotect` | Defines whether changes to this variable are logged as command usage in Coreprotect. | Boolean | `true` |
+| `type` | Defines the information the variable can contain. See the [type index](#type-index). | String | global |
+| `permanent` | When true, values are stored by SneakyVariables (database). When false, values stay in this server's memory only. | Boolean | `true` |
+| `log-in-coreprotect` | Defines whether local API changes to this variable are logged as command usage in CoreProtect. | Boolean | `true` |
 | `scoreboard-title` | If not defined, this feature will remain being disabled. The scoreboard feature only works for `player` and `character` type variables. Now supports color codes. | String | "" |
 | `scoreboard-position` | Defines the position of the scoreboard display. Valid positions: `sidebar`, `nameplate`, or `playerlist`. | String | "" |
 | `exp-bar` | Defines whether to display this variable on the experience bar. This does not modify the real experience. The feature only works for `global`, `player`, and `character` variable types. | Boolean | `false` |
@@ -69,7 +67,7 @@ Player/global string files preserve historical newline flattening: an actual new
 ---
 
 ### Meta variables:
-Meta variables are special variables that help you access or modify special data regarding an entity, player, server, or other. An example is getting the server's player count, setting a player's compass target location, etc. A list of these variables can be found [here](https://github.com/Team-Sneakymouse/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/util/managers/VariableManager.java#L89), but note that they have to start with `meta_` (e.g. `meta_location_x`).
+Meta variables are special variables that help you access or modify special data regarding an entity, player, server, or other. An example is getting the server's player count, setting a player's compass target location, etc. A list of these variables can be found [here](https://github.com/Team-Sneakymouse/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/util/managers/VariableManager.java), but note that they have to start with `meta_` (e.g. `meta_location_x`). They are never stored in SneakyVariables.
 
 ---
 ### Variable Types:
@@ -77,12 +75,13 @@ Meta variables are special variables that help you access or modify special data
 #### `global` type
 * The `global` variable type has no defined owner. If you're modifying it through the `ms variable modify` command, you can specify the `<player>` parameter as `-` or any string which isn't a valid player name.
 * The Java variable type of this variable is Double.
+* Numeric `+` / `-` mods are applied with atomic `add` so concurrent changes across servers both count.
 
 | Option | Description | Variable Type | Default Value |
 |---|---|---|---|
 | `default` | Defines the default variable value. | Double | `0` |
-| `min` | Defines min bounds. | Double | `0` |
-| `max` | Defines max bounds. | Double | `Double.MAX_VALUE` |
+| `min` | Defines min bounds (constant or expression). | Double / expression | `0` |
+| `max` | Defines max bounds (constant or expression). | Double / expression | `Double.MAX_VALUE` |
 
 ---
 #### `player` type
@@ -92,20 +91,18 @@ The `player` variable type is bound to players. All other properties of this var
 #### `globalstring` type
 * The `globalstring` variable type is a **global** type too - with no defined owner. When using the `ms variable modify`, use `-` as the `<player>` argument.
 * The Java variable type of this variable is String.
-* This variable type only has the `default-value` property.
+* This variable type only has the `default-value` property. Reset restores `default-value`.
 
 ---
 #### `playerstring` type
-The `playerstring` is player-bound. All other properties are shared with the [`globalstring` variable type](#globalstring-type).
+The `playerstring` is player-bound. All other properties are shared with the [`globalstring` variable type](#globalstring-type). When read as a number, the string is parsed; non-numeric strings yield `0`.
 
 ---
 #### `character` type
-* The `character` variable type is bound to individual characters when using the **SneakyCharacterManager** plugin.
-* Each character a player creates will have its own independent value for this variable.
-* **Requires:** SneakyCharacterManager plugin must be installed and enabled. If not available, MagicSpells will print an error and refuse to load the variable.
+* The `character` variable type is bound to the player's active character (resolved by SneakyVariables via SneakyCharacterManager).
+* Each character has its own independent value. Without an active character, reads return the default and writes no-op.
 * The Java variable type of this variable is Double.
 * All other properties are shared with the [`player` variable type](#player-type).
-* **Storage:** Character variables are stored in player files (`PLAYER_<uuid>.txt`) using composite keys: `varName:characterUUID=value`
 
 **Example configuration:**
 ```yaml
@@ -120,19 +117,11 @@ character_level:
     color: GREEN
 ```
 
-**How it works:**
-- Automatically resolves the player's active character using the SneakyCharacterManager API
-- When a player switches characters, variable values automatically switch
-- Each character maintains completely independent values
-- Uses reflection for soft dependency (no hard dependency on SneakyCharacterManager)
-
 ---
 #### `characterstring` type
-* The `characterstring` variable type is bound to individual characters when using the **SneakyCharacterManager** plugin.
-* Each character a player creates will have its own independent string value.
-* **Requires:** SneakyCharacterManager plugin must be installed and enabled.
+* The `characterstring` variable type is bound to the player's active character.
 * The Java variable type of this variable is String.
-* All other properties are shared with the [`character` variable type](#character-type).
+* All other properties are shared with the [`character` variable type](#character-type) / [`globalstring`](#globalstring-type).
 
 **Example configuration:**
 ```yaml
@@ -143,24 +132,40 @@ character_class:
 ```
 
 ---
-#### `locationvariable` type
-* The `locationvariable` type stores numeric values associated with specific block-level regions.
-* Regions are typically defined at runtime using a [[Location Variable Spell]].
+#### `location` type
+* Stores an independent numeric value per block position (global owner). There is no shared region model: each block is its own value.
+* Blocks are typically written at runtime with a [[Location Variable Spell]] (sets each selected block).
 * The Java variable type is Double.
 * All other properties are shared with the [`global` variable type](#global-type).
-* **Storage:** Data is saved to `vars/LOC_varname.txt` in `world,x,y,z=value` format.
 
 ---
-#### `locationstringvariable` type
-* The `locationstringvariable` type stores string values associated with specific block-level regions.
+#### `locationstring` type
+* Stores an independent string value per block position (global owner).
 * The Java variable type is String.
 * All other properties are shared with the [`globalstring` variable type](#globalstring-type).
-* **Storage:** Data is saved to `vars/LOC_varname.txt` in `world,x,y,z=value` format.
+
+---
+#### `playerlocation` type
+* Like [`location`](#location-type), but each player has their own per-block values.
+* Location mods that need an owner take the caster as the owner.
+
+---
+#### `playerlocationstring` type
+* Per-player per-block strings. Same owner rules as [`playerlocation`](#playerlocation-type).
+
+---
+#### `characterlocation` type
+* Like [`location`](#location-type), but each character has their own per-block values.
+* Requires an active character for the caster; otherwise writes no-op.
+
+---
+#### `characterlocationstring` type
+* Per-character per-block strings. Same owner rules as [`characterlocation`](#characterlocation-type).
 
 ---
 #### `distancetolocation` type
 * This variable cannot be modified. It returns distance calculated by the defined configuration.
-* The Java variable type of this variable is String.
+* The Java variable type of this variable is Double.
 
 | Option | Description | Variable Type | Default Value |
 |---|---|---|---|
